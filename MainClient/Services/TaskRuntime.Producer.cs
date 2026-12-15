@@ -72,6 +72,12 @@ namespace MainClient.Services
                     await pause.Resume.Task.WaitAsync(token);
                     continue;
                 }
+                // 拉取前检查，已返回的一批任务照常入队。每次重查前仍处理停止和重启交接。
+                if (globalPages.PauseIntake)
+                {
+                    await Task.Delay(200, token);
+                    continue;
+                }
                 var taskItems = taskApi.ReadBatch();
                 if (taskItems != null && taskItems.Count > 0)
                 {

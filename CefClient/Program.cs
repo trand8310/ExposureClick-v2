@@ -15,6 +15,7 @@ namespace CefClient
         public static int Main(string[] args)
         {
             // 在 CEF 初始化之前加入作业，确保随后创建的所有 Chromium 子进程自动受管。
+            SharedCacheClient.Initialize();
             string jobError = null;
             if (args.Any(x => x.StartsWith("hwnd=", StringComparison.OrdinalIgnoreCase)) &&
                 args.Any(x => x.StartsWith("clientId=", StringComparison.OrdinalIgnoreCase)))

@@ -387,6 +387,25 @@ if (location.search === '?early') openPopup();
         var secondary = new System.Drawing.Rectangle(-1280, 32, 1280, 688);
         var oversized = new System.Drawing.Rectangle(-1500, 0, 1920, 1080);
         Assert(SharedUi.WindowLayout.Constrain(oversized, secondary) == secondary, "working area clamp failed");
+        foreach (bool hidden in new[] { false, true })
+        foreach (bool mobile in new[] { false, true })
+        using (var host = new BrowserHostWindow(hidden))
+        using (var browser = new Panel { Size = new System.Drawing.Size(200, 100) })
+        {
+            var viewport = mobile ? new System.Drawing.Size(360, 640) : new System.Drawing.Size(800, 600);
+            var firstBounds = System.Drawing.Rectangle.Empty;
+            host.VisibleChanged += (_, _) =>
+            {
+                if (host.Visible && firstBounds.IsEmpty) firstBounds = host.Bounds;
+            };
+            host.AttachBrowser(browser);
+            host.ShowBrowser(viewport, mobile, 1.25f);
+            Application.DoEvents();
+            Assert(firstBounds == host.Bounds && browser.Width > 300, "host resized after its first appearance");
+            Assert(SystemInformation.VirtualScreen.IntersectsWith(firstBounds) != hidden, "unexpected first host position");
+            AssertHostSize(host, browser, hidden);
+            host.Close();
+        }
         foreach (bool hidden in new[] { true, false })
         using (var host = new BrowserHostWindow(hidden))
         using (var browser = new Panel { Size = new System.Drawing.Size(320, 480) })
@@ -426,6 +445,7 @@ if (location.search === '?early') openPopup();
         Label label = null;
         foreach (Control control in host.Controls) if (control is Label) label = (Label)control;
         Assert(hidden ? label == null : label != null, "unexpected address bar for host mode");
+        if (hidden) Assert(!SystemInformation.VirtualScreen.IntersectsWith(host.Bounds), "hidden host overlaps desktop");
         Assert(browser.Left == 0 && browser.Top == (label == null ? 0 : label.Bottom), "browser position incorrect");
         Assert(host.ClientSize.Width == browser.Right && host.ClientSize.Height == browser.Bottom, "host client area does not fit browser control");
     }
@@ -582,6 +602,9 @@ if (location.search === '?early') openPopup();
         }, IntPtr.Zero);
         Assert(visible > 0, "visible mode did not show a browser window");
     }
+    [StructLayout(LayoutKind.Sequential)]
+    private struct WindowRect { public int Left, Top, Right, Bottom; }
+    [DllImport("user32.dll")] private static extern bool GetWindowRect(IntPtr hwnd, out WindowRect rect);
     private static void AssertHiddenHosts(int processId) {
         int browserWindows = 0;
         EnumWindows((window, value) => {
@@ -592,6 +615,8 @@ if (location.search === '?early') openPopup();
                 if (title.ToString() == "BrowserHostWindow") {
                     uint key, flags; byte alpha;
                     Assert(GetLayeredWindowAttributes(window, out key, out alpha, out flags) && alpha == 0, "browser host is not transparent");
+                    Assert(GetWindowRect(window, out var rect) && !SystemInformation.VirtualScreen.IntersectsWith(
+                        System.Drawing.Rectangle.FromLTRB(rect.Left, rect.Top, rect.Right, rect.Bottom)), "transparent browser overlaps desktop");
                     browserWindows++;
                 }
             }

@@ -16,6 +16,16 @@ internal static class Program
     private static int Main(string[] args)
     {
         if (args.Length > 0 && args[0] == "child") { Application.Run(new Receiver()); return 0; }
+        if (args.Length == 1 && args[0] == "--cache-buffer")
+        {
+            CacheBufferTest.RunAsync().GetAwaiter().GetResult();
+            return 0;
+        }
+        if (args.Length == 2 && args[0] == "--shared-cache")
+        {
+            MainWindowTest.Run(args[1], sharedCache: true);
+            return 0;
+        }
         if (args.Length == 2 && args[0] == "--visible-exit")
         {
             MainWindowTest.Run(args[1], visibleExit: true);
@@ -69,28 +79,35 @@ internal static class Program
     }
     private static async Task TestLimitsAsync()
     {
-        using var global = new SemaphoreSlim(1, 1);
-        var a = new ProcessItem { PageSlots = new SemaphoreSlim(1, 1), GlobalPageSlots = global };
-        var b = new ProcessItem { PageSlots = new SemaphoreSlim(1, 1), GlobalPageSlots = global };
+        var global = new PageActivity(1);
+        var a = new ProcessItem { PageSlots = new SemaphoreSlim(1, 1), GlobalPages = global };
+        var b = new ProcessItem { PageSlots = new SemaphoreSlim(1, 1), GlobalPages = global };
         await a.AcquirePageAsync(default);
         a.Pending.TryAdd("a", new TaskCompletionSource<bool>());
         a.TrackDispatchPage("a");
         Assert(a.HasOverduePage(TimeSpan.Zero), "missing page timer");
         Assert(a.TryReserveCache("a", 1, out var clean) && clean, "first cache use");
+        Assert(global.PauseIntake && global.Active == 1, "new tasks should pause at threshold");
+        await b.AcquirePageAsync(default).WaitAsync(TimeSpan.FromSeconds(1));
+        b.Pending.TryAdd("other", new TaskCompletionSource<bool>());
+        Assert(global.Active == 2 && global.PauseIntake, "in-flight tasks must be able to exceed threshold");
         using var cancel = new CancellationTokenSource();
         var waiting = b.AcquirePageAsync(cancel.Token);
-        Assert(!waiting.IsCompleted, "global limit not enforced");
+        Assert(!waiting.IsCompleted, "per-process limit not enforced");
         cancel.Cancel();
         try { await waiting; throw new Exception("canceled wait acquired a page"); }
         catch (OperationCanceledException) { }
-        Assert(b.PageSlots.CurrentCount == 1 && global.CurrentCount == 0, "failed wait leaked local slot");
+        Assert(b.PageSlots.CurrentCount == 0 && global.Active == 2, "canceled wait changed active count");
+        b.FailAll();
+        b.Complete("other", false, true);
+        Assert(b.PageSlots.CurrentCount == 1 && global.Active == 1 && global.PauseIntake, "early resume or duplicate release");
         a.Complete("a", true, true);
-        Assert(!a.HasOverduePage(TimeSpan.Zero) && global.CurrentCount == 1, "completed page retained resources");
+        Assert(!a.HasOverduePage(TimeSpan.Zero) && global.Active == 0 && !global.PauseIntake, "intake did not resume");
         await a.AcquirePageAsync(default);
         a.Pending.TryAdd("b", new TaskCompletionSource<bool>());
         Assert(a.TryReserveCache("b", 1, out clean) && !clean, "live cache files must not be deleted");
         a.FailAll();
-        Assert(global.CurrentCount == 1 && a.PageSlots.CurrentCount == 1, "exit leaked page permits");
+        Assert(global.Active == 0 && a.PageSlots.CurrentCount == 1, "exit leaked page permits");
         var concurrent = new ProcessItem();
         foreach (var id in new[] { "first", "second" }) concurrent.Pending.TryAdd(id, new TaskCompletionSource<bool>());
         Assert(concurrent.TryReserveCache("first", 1, out _) && !concurrent.TryReserveCache("second", 1, out _), "shared cache path");

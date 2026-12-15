@@ -16,7 +16,7 @@ public partial class SystemSettingsView : UserControl
         try
         {
             var dialog = new AdvancedSettingsWindow(model.Settings.OpenAdvanced()) { Owner = owner };
-            dialog.ShowDialog();
+            if (dialog.ShowDialog() == true) model.ReloadSharedCache();
         }
         catch (Exception ex)
         {

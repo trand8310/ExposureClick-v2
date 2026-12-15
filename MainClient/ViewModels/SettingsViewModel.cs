@@ -1,4 +1,5 @@
 using MainClient.Common;
+using SharedCommunication;
 using MainClient.Services;
 using System;
 using Prism.Mvvm;
@@ -39,7 +40,80 @@ internal sealed class SettingsViewModel(SettingsStore store, RunLog log) : Binda
     public int SendSmsTimeout { get => Data.SendSmsTimeout; set { Data.SendSmsTimeout = value; Changed(); } }
 
     public bool IsHiddenMode { get => Data.IsHiddenMode; set { Data.IsHiddenMode = value; Changed(); } }
-    public bool EnableCache { get => Data.EnableCache; set { Data.EnableCache = value; Changed(); } }
+    internal event Action CacheModeChanged;
+    internal void NotifyCacheMode() => RaisePropertyChanged(nameof(EnableCache));
+    public bool EnableCache
+    {
+        get => Data.EnableCache;
+        set
+        {
+            if (value == Data.EnableCache) return;
+            Data.EnableCache = value;
+            Changed();
+            CacheModeChanged?.Invoke();
+        }
+    }
+
+    internal event Action CacheTypesChanged;
+    public bool AllowSameCookieCache
+    {
+        get => Data.AllowSameCookieCache;
+        set
+        {
+            if (Data.AllowSameCookieCache == value) return;
+            Data.AllowSameCookieCache = value;
+            CacheTypesChanged?.Invoke();
+            Changed();
+        }
+    }
+
+    public bool UseDefaultJsCacheDuration
+    {
+        get => Data.UseDefaultJsCacheDuration;
+        set
+        {
+            if (Data.UseDefaultJsCacheDuration == value) return;
+            Data.UseDefaultJsCacheDuration = value;
+            CacheTypesChanged?.Invoke();
+            Changed();
+        }
+    }
+
+    public int DefaultJsCacheMinutes
+    {
+        get => Data.DefaultJsCacheMinutes;
+        set
+        {
+            value = Math.Clamp(value, 1, CacheProtocol.MaxJsMinutes);
+            if (Data.DefaultJsCacheMinutes == value) return;
+            Data.DefaultJsCacheMinutes = value;
+            CacheTypesChanged?.Invoke();
+            Changed();
+        }
+    }
+
+    private bool HasType(CacheTypes type) => (Data.SharedCacheTypes & type) != 0;
+    private void SetType(CacheTypes type, bool on, [CallerMemberName] string property = null)
+    {
+        if (HasType(type) == on) return;
+        Data.SharedCacheTypes = on ? Data.SharedCacheTypes | type : Data.SharedCacheTypes & ~type;
+        CacheTypesChanged?.Invoke();
+        Changed(property);
+    }
+
+    public bool CacheImages { get => HasType(CacheTypes.Images); set => SetType(CacheTypes.Images, value); }
+    public bool CacheScript { get => HasType(CacheTypes.Script); set => SetType(CacheTypes.Script, value); }
+    public bool CacheStyle { get => HasType(CacheTypes.Style); set => SetType(CacheTypes.Style, value); }
+    public bool CacheFont { get => HasType(CacheTypes.Font); set => SetType(CacheTypes.Font, value); }
+    public bool CacheVideo { get => HasType(CacheTypes.Video); set => SetType(CacheTypes.Video, value); }
+    public bool CacheGif { get => HasType(CacheTypes.Gif); set => SetType(CacheTypes.Gif, value); }
+    public bool CacheJpg { get => HasType(CacheTypes.Jpg); set => SetType(CacheTypes.Jpg, value); }
+    public bool CacheJpeg { get => HasType(CacheTypes.Jpeg); set => SetType(CacheTypes.Jpeg, value); }
+    public bool CachePng { get => HasType(CacheTypes.Png); set => SetType(CacheTypes.Png, value); }
+    public bool CacheBmp { get => HasType(CacheTypes.Bmp); set => SetType(CacheTypes.Bmp, value); }
+    public bool CacheWebp { get => HasType(CacheTypes.Webp); set => SetType(CacheTypes.Webp, value); }
+    public bool CacheOtherImage { get => HasType(CacheTypes.OtherImage); set => SetType(CacheTypes.OtherImage, value); }
+
     public bool OnceClick { get => Data.OnceClick; set { Data.OnceClick = value; Changed(); } }
     public bool UsingSystemDevs { get => Data.UsingSystemDevs; set { Data.UsingSystemDevs = value; Changed(); } }
     public bool IsProxyMode { get => Data.IsProxyMode; set { Data.IsProxyMode = value; Changed(); } }

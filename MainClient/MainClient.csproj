@@ -23,6 +23,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\CacheService\CacheService.csproj" ReferenceOutputAssembly="false" Private="false" />
     <ProjectReference Include="..\CefClient\CefClient.csproj" ReferenceOutputAssembly="false" Private="false" />
     <Compile Include="..\Shared\*.cs" Exclude="..\Shared\WindowLayout.cs" Link="Common\%(Filename)%(Extension)" />
     <Resource Include="Fonts\SourceHanSansCN-*.otf" />

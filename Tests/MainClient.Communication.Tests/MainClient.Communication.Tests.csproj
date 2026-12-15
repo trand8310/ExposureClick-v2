@@ -6,6 +6,7 @@
     <UseWindowsForms>true</UseWindowsForms>
   </PropertyGroup>
   <ItemGroup>
+    <ProjectReference Include="..\..\CacheService\CacheService.csproj" />
     <Compile Include="..\..\Shared\CopyDataMessage.cs" Link="CopyDataMessage.cs" />
     <Compile Include="..\..\Shared\BrowserStartupTiming.cs" Link="BrowserStartupTiming.cs" />
     <Compile Include="..\..\MainClient\Common\BrowserStartupPhaseSample.cs" Link="BrowserStartupPhaseSample.cs" />

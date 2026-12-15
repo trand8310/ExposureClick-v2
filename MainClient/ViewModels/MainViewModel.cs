@@ -45,6 +45,8 @@ internal sealed class MainViewModel : BindableBase
         this.store = store;
         this.log = log;
         Settings = settings;
+        Settings.CacheTypesChanged += runtime.UpdateCacheTypes;
+        Settings.CacheModeChanged += ReloadSharedCache;
         Toggle = new AsyncDelegateCommand(() => RunExclusiveAsync(true), () => !busy).Catch(Report);
         Clear = new AsyncDelegateCommand(() => RunExclusiveAsync(false), CanOperate).Catch(Report);
         TestSms = new AsyncDelegateCommand(() =>
@@ -102,6 +104,24 @@ internal sealed class MainViewModel : BindableBase
         RaisePropertyChanged(nameof(IsRunning));
     }
 
+    private CacheState lastCache;
+    public CacheStatistics Cache { get; private set; }
+
+    internal void ReloadSharedCache()
+    {
+        Settings.NotifyCacheMode();
+        runtime.ReloadSharedCache();
+        UpdateCache(runtime.CacheStatus);
+    }
+
+    internal void UpdateCache(CacheState current)
+    {
+        if (ReferenceEquals(lastCache, current)) return;
+        lastCache = current;
+        Cache = current == null ? null : new CacheStatistics(current);
+        RaisePropertyChanged(nameof(Cache));
+    }
+
     public string Refresh()
     {
         if (restarting != runtime.IsRestarting || lastRunning != runtime.IsRunning)
@@ -110,6 +130,7 @@ internal sealed class MainViewModel : BindableBase
             restarting = runtime.IsRestarting;
             RefreshCommands();
         }
+        UpdateCache(runtime.CacheStatus);
         var previous = stats;
         stats = runtime.Statistics;
         if (previous.Submitted != stats.Submitted) RaisePropertyChanged(nameof(Submitted));

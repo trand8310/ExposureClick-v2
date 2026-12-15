@@ -36,6 +36,7 @@ internal sealed class SettingsStore
             ? $"{uri.Scheme}://{uri.Authority}" : null;
         if (string.IsNullOrWhiteSpace(s.DevApiUrl)) s.DevApiUrl = DefaultDeviceUrl;
         s.UsingDevIndex = s.UsingDevIndex == 2 ? 2 : 1;
+        s.DefaultJsCacheMinutes = Math.Clamp(s.DefaultJsCacheMinutes, 1, SharedCommunication.CacheProtocol.MaxJsMinutes);
         s.MaxParallel = Math.Clamp(s.MaxParallel, 1, 100);
         s.GetTaskInterval = Math.Clamp(s.GetTaskInterval, 100, 60000);
         s.UVInterval = Math.Clamp(s.UVInterval, 100, 99999);

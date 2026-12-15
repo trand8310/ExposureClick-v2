@@ -38,7 +38,9 @@ try {
         Invoke-DotnetCheck run --project "Tests\$project" -c $Configuration --no-build
     }
     Invoke-DotnetCheck run --project Tests\MainClient.Communication.Tests -c $Configuration --no-build -- $main
+    Invoke-DotnetCheck run --project Tests\MainClient.Communication.Tests -c $Configuration --no-build -- --cache-buffer
     if (!$SkipBrowser) {
+        Invoke-DotnetCheck run --project Tests\MainClient.Communication.Tests -c $Configuration --no-build -- --shared-cache $main
         Invoke-DotnetCheck run --project Tests\MainClient.Communication.Tests -c $Configuration --no-build -- --visible-exit $main
         Invoke-DotnetCheck run --project Tests\CefClient.Runtime.Tests -c $Configuration --no-build -- $cef
     }

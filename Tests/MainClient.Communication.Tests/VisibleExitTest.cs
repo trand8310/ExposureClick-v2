@@ -13,7 +13,7 @@ using System.Xml.Linq;
 
 internal static class VisibleExitTest
 {
-    public static void Run(string source, DirectoryInfo root, string exe)
+    public static void Run(string source, DirectoryInfo root, string exe, bool sharedCache)
     {
         var cef = root.CreateSubdirectory("CefClient");
         var origin = new DirectoryInfo(Path.Combine(source, "CefClient"));
@@ -22,6 +22,11 @@ internal static class VisibleExitTest
         foreach (var file in origin.GetDirectories("locales").Single().EnumerateFiles())
             file.CopyTo(Path.Combine(locales.FullName, file.Name));
 
+        if (sharedCache)
+        {
+            StaticCacheTest.RunAsync(root.FullName, exe).GetAwaiter().GetResult();
+            return;
+        }
         var config = Path.ChangeExtension(exe, ".dll.config");
         var doc = XDocument.Load(config);
         // 先验证随程序发布的配置会等待第一条任务结束，再关闭等待验证连续投递。
@@ -31,6 +36,13 @@ internal static class VisibleExitTest
         wait.SetAttributeValue("value", "false");
         doc.Save(config);
         CheckAsync(exe, cef.FullName, waitingForSlot: true, timing: Timing.Dispatch).GetAwaiter().GetResult();
+        // 全局阈值 1，任务完成等待关闭。三个 UV 可以重叠，但下一条任务等活动页面降至 0。
+        var threshold = doc.Descendants("add").Single(x => (string)x.Attribute("key") == "CefMaxActivePages");
+        var originalThreshold = threshold.Attribute("value").Value;
+        threshold.SetAttributeValue("value", "1");
+        doc.Save(config);
+        CheckAsync(exe, cef.FullName, waitingForSlot: true, timing: Timing.PageThreshold).GetAwaiter().GetResult();
+        threshold.SetAttributeValue("value", originalThreshold);
         var waitUv = doc.Descendants("add").Single(x => (string)x.Attribute("key") == "WaitForUvCompletion");
         waitUv.SetAttributeValue("value", "true");
         doc.Save(config);
@@ -57,7 +69,7 @@ internal static class VisibleExitTest
         CheckAsync(exe, cef.FullName, waitingForSlot: true, hidden: true, waitForCompletion: true).GetAwaiter().GetResult();
     }
 
-    private enum Timing { Wait, Dispatch, OneSlot, UvInterval, UvSerial }
+    private enum Timing { Wait, Dispatch, OneSlot, UvInterval, UvSerial, PageThreshold }
 
     private static async Task CheckAsync(string exe, string cef, bool waitingForSlot, bool hidden = false,
         bool waitForCompletion = false, Timing? timing = null)
@@ -68,7 +80,8 @@ internal static class VisibleExitTest
         var hits = new ConcurrentQueue<string>();
         int batches = 0, devices = 0;
         var clock = Stopwatch.StartNew();
-        var uvTiming = timing is Timing.UvInterval or Timing.UvSerial;
+        var uvTiming = timing is Timing.UvInterval or Timing.UvSerial or Timing.PageThreshold;
+        var pollTimes = new ConcurrentQueue<long>();
         var deviceTimes = new ConcurrentQueue<long>();
         var pageTimes = new ConcurrentQueue<long>();
         object Job(int id) => new { id, title = "local-" + id, client = "7",
@@ -79,7 +92,9 @@ internal static class VisibleExitTest
         {
             if (path == "/task")
             {
+                pollTimes.Enqueue(clock.ElapsedMilliseconds);
                 var n = Interlocked.Increment(ref batches);
+                if (timing == Timing.PageThreshold && n > 1) return """{"task":[]}""";
                 if (hidden)
                     return JsonSerializer.Serialize(new { task = n == 1 ?
                         new object[] { new { id = 0, client = "7", uv = 1 }, Job(1), Job(2), Job(3), Job(4) } : Array.Empty<object>() });
@@ -106,7 +121,7 @@ internal static class VisibleExitTest
         var root = Path.GetDirectoryName(exe);
         File.WriteAllText(Path.Combine(root, "appSetting.json"), JsonSerializer.Serialize(new {
             TaskApiUrl = origin + "/task", DevApiUrl = origin + "/device", UsingSystemDevs = true,
-            IsHiddenMode = hidden, EnableCache = hidden, GetTaskInterval = 60000, MaxParallel = 1,
+            IsHiddenMode = hidden, EnableCache = hidden, GetTaskInterval = timing == Timing.PageThreshold ? 200 : 60000, MaxParallel = 1,
             // 串行模式不应使用已禁用的间隔，包括最后一个 UV 与下一条任务之间。
             UVInterval = timing == Timing.UvSerial ? 30000 : timing != null ? 1000 : waitingForSlot ? 100 : 60000
         }));
@@ -136,7 +151,7 @@ internal static class VisibleExitTest
                 var requests = deviceTimes.ToArray();
                 if (uvTiming)
                 {
-                    // 3 个 UV，页面各停留 4 秒。两组分别只开启任务等待或 UV 等待。
+                    // 3 个 UV，页面各停留 4 秒。检查 UV 顺序和下一条任务的领取时机。
                     var serial = timing == Timing.UvSerial;
                     Console.WriteLine($"{timing}: page order {string.Join(", ", hits)}");
                     if (worker.HasExited || requests.Length != 4 || pages.Length != 3 || hits.Count != 4 ||
@@ -144,6 +159,8 @@ internal static class VisibleExitTest
                         throw new Exception($"Lost or replayed UV: {timing}, devices={requests.Length}");
                     var gaps = Enumerable.Range(1, 3).Select(i => requests[i] - pages[i - 1]).ToArray();
                     Console.WriteLine($"{timing}: UV=3, next device after each page (ms): {string.Join(", ", gaps)}");
+                    if (timing == Timing.PageThreshold && pollTimes.Any(t => t > pages[0] + 500 && t < pages[2] + 3800))
+                        throw new Exception("Producer fetched another batch above the page threshold");
                     if ((gaps[0] >= 4000) != serial || (gaps[1] >= 4000) != serial || (gaps[2] >= 4000) == serial ||
                         (!serial && (requests[1] - requests[0] < 900 || requests[2] - requests[1] < 900)))
                         throw new Exception($"UV and task wait modes are not independent: {timing}");
@@ -242,7 +259,8 @@ internal static class VisibleExitTest
         throw new Exception("Visible CefClient not found in the isolated test directory");
     }
 
-    private static async Task ServeAsync(TcpListener server, Func<string, string> serve, CancellationToken token)
+    internal static async Task ServeAsync(TcpListener server, Func<string, string> serve, CancellationToken token,
+        Func<string, string, string, byte[]> customReply = null)
     {
         // Chromium 可能预建空闲连接，不能让它阻塞主程序的下一次请求。
         var requests = new System.Collections.Generic.List<Task>();
@@ -266,9 +284,18 @@ internal static class VisibleExitTest
             using var reader = new StreamReader(stream);
             var request = await reader.ReadLineAsync(token);
             if (request == null) return;
-            while (!string.IsNullOrEmpty(await reader.ReadLineAsync(token))) { }
-            var path = request.Split(' ')[1].Split('?')[0];
+            string header, cookie = null;
+            while (!string.IsNullOrEmpty(header = await reader.ReadLineAsync(token)))
+                if (header.StartsWith("Cookie:", StringComparison.OrdinalIgnoreCase))
+                    cookie = header["Cookie:".Length..].Trim();
+            var target = request.Split(' ')[1];
+            var path = target.Split('?')[0];
             var body = serve(path);
+            if (customReply != null)
+            {
+                await stream.WriteAsync(customReply(target, cookie, body), token);
+                return;
+            }
             var type = path == "/task" || path == "/device" ? "application/json" : "text/html";
             var reply = $"HTTP/1.1 200 OK\r\nContent-Type: {type}\r\nContent-Length: {Encoding.UTF8.GetByteCount(body)}\r\nConnection: close\r\n\r\n{body}";
             await stream.WriteAsync(Encoding.UTF8.GetBytes(reply), token);

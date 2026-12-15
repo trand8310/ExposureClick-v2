@@ -20,7 +20,8 @@ namespace CefClient
             AutoScaleDimensions = new SizeF(96F, 96F);
             AutoScaleMode = AutoScaleMode.Dpi;
             StartPosition = FormStartPosition.Manual;
-            Location = Screen.PrimaryScreen.WorkingArea.Location;
+            // 透明窗口及其子窗口首次绘制时也不能覆盖桌面。用整个虚拟桌面的下边界，兼容多屏和负坐标。
+            Location = hidden ? HiddenLocation() : Screen.PrimaryScreen.WorkingArea.Location;
             Text = "BrowserHostWindow";
             ShowInTaskbar = !hidden;
             if (!hidden)
@@ -38,8 +39,31 @@ namespace CefClient
                 addressLabel.SizeChanged += (sender, e) => FitToBrowser();
             }
             Shown += (sender, e) => FitToBrowser();
-            DpiChanged += (_, _) => BeginInvoke(ApplyViewport);
+            DpiChanged += (_, _) => BeginInvoke(() =>
+            {
+                if (hidden) Location = HiddenLocation();
+                ApplyViewport();
+            });
             if (hidden) Opacity = 0;
+        }
+
+        private static Point HiddenLocation() => new Point(0, SystemInformation.VirtualScreen.Bottom + 64);
+
+        internal void ShowBrowser(Size viewport, bool isMobile, float scaleFactor)
+        {
+            // Load 时边框和 DPI 已确定，窗口尚未可见。先让 FitToBrowser 同步宿主尺寸。
+            Load += (_, _) =>
+            {
+                var frame = Size - ClientSize;
+                var width = isMobile ? viewport.Width : (viewport.Width - frame.Width / scaleFactor) / scaleFactor;
+                var height = isMobile ? viewport.Height - frame.Height / scaleFactor
+                    : (viewport.Height - frame.Height / scaleFactor) / scaleFactor;
+                browserControl.ClientSize = new Size(
+                    (int)Math.Ceiling(width * scaleFactor), (int)Math.Ceiling(height * scaleFactor));
+                // Windows 创建句柄时可能调整手动指定的位置，在首次显示前复核。
+                if (hidden) Location = HiddenLocation();
+            };
+            Show();
         }
 
         // 移动端输入是 CSS 尺寸，桌面输入是物理分辨率。以宿主当前的 DPI 为准。

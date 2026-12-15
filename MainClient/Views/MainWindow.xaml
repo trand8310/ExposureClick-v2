@@ -68,9 +68,84 @@
                 </Border>
                 <TabControl x:Name="SettingsTabs" DockPanel.Dock="Top" Style="{StaticResource NavigationTabs}" VerticalAlignment="Top">
                     <TabItem Header="任务设置" Tag="ClipboardListOutline">
-                        <ScrollViewer Style="{x:Null}" Focusable="False" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
-                            <views:TaskSettingsView/>
-                        </ScrollViewer>
+                        <DockPanel>
+                            <md:Card x:Name="MetricCard" DockPanel.Dock="Top" Style="{StaticResource SectionCard}" Padding="0,8" Margin="0,0,0,12">
+                                <UniformGrid x:Name="Metrics" Columns="6">
+                                    <Border Style="{StaticResource MetricCell}" BorderThickness="0">
+                                        <StackPanel HorizontalAlignment="Stretch">
+                                            <ContentControl Content="提交数量" Tag="SendCheckOutline" Style="{StaticResource MetricCaption}"/>
+                                            <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                                <TextBlock Text="{Binding Submitted}" Style="{StaticResource MetricValue}"/>
+                                            </Viewbox>
+                                        </StackPanel>
+                                    </Border>
+                                    <Border Style="{StaticResource MetricCell}">
+                                        <StackPanel HorizontalAlignment="Stretch">
+                                            <ContentControl Content="UV" Tag="AccountMultipleOutline" Style="{StaticResource MetricCaption}"/>
+                                            <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                                <TextBlock Text="{Binding Uv}" Style="{StaticResource MetricValue}" Foreground="{StaticResource Accent}"/>
+                                            </Viewbox>
+                                        </StackPanel>
+                                    </Border>
+                                    <Border Style="{StaticResource MetricCell}">
+                                        <StackPanel HorizontalAlignment="Stretch">
+                                            <ContentControl Content="PV" Tag="EyeOutline" Style="{StaticResource MetricCaption}"/>
+                                            <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                                <TextBlock Text="{Binding Pv}" Style="{StaticResource MetricValue}" Foreground="{StaticResource Turquoise}"/>
+                                            </Viewbox>
+                                        </StackPanel>
+                                    </Border>
+                                    <Border Style="{StaticResource MetricCell}" BorderThickness="0" x:Name="ProcessMetric">
+                                        <StackPanel HorizontalAlignment="Stretch">
+                                            <ContentControl Content="活动进程" Tag="LayersTripleOutline" Style="{StaticResource MetricCaption}"/>
+                                            <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                                <TextBlock Text="{Binding Processes}" Style="{StaticResource MetricValue}"/>
+                                            </Viewbox>
+                                        </StackPanel>
+                                    </Border>
+                                    <Border Style="{StaticResource MetricCell}" ToolTip="当前进程可用的逻辑处理器数量">
+                                        <StackPanel HorizontalAlignment="Stretch">
+                                            <ContentControl Content="CPU" Tag="Memory" Style="{StaticResource MetricCaption}"/>
+                                            <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                                <TextBlock Text="{Binding Cpu}" Style="{StaticResource MetricValue}"/>
+                                            </Viewbox>
+                                        </StackPanel>
+                                    </Border>
+                                    <Border Style="{StaticResource MetricCell}">
+                                        <StackPanel HorizontalAlignment="Stretch">
+                                            <ContentControl Content="运行时间" Tag="ClockOutline" Style="{StaticResource MetricCaption}"/>
+                                            <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                                <TextBlock Style="{StaticResource MetricValue}"><Run Text="{Binding Minutes, Mode=OneWay}"/><Run
+                                                    Text=" 分钟" FontSize="12" FontWeight="Normal" FontFamily="{StaticResource BodyFont}"/></TextBlock>
+                                            </Viewbox>
+                                        </StackPanel>
+                                    </Border>
+                                </UniformGrid>
+                            </md:Card>
+                            <Grid SizeChanged="ResizeSettings">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="*"/>
+                                </Grid.RowDefinitions>
+                                <ScrollViewer x:Name="TaskScroller" Style="{x:Null}" Focusable="False" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                                    <views:TaskSettingsView/>
+                                </ScrollViewer>
+                                <md:Card x:Name="LogCard" Grid.Row="1" Style="{StaticResource SectionCard}" Margin="0,12,0,0" Padding="16,11">
+                                    <DockPanel>
+                                        <DockPanel x:Name="LogHeader" DockPanel.Dock="Top" Margin="0,0,0,9">
+                                            <ContentControl Style="{StaticResource Section}" Tag="ConsoleLine" Content="运行日志" Margin="0"/>
+                                            <CheckBox x:Name="AutoScroll" Content="自动滚动" HorizontalAlignment="Right" IsChecked="True"
+                                                      Foreground="{StaticResource Muted}" FontSize="12" ToolTip="有新日志时自动滚动至最后一行"/>
+                                        </DockPanel>
+                                        <Border DockPanel.Dock="Top" Height="1" Background="{StaticResource Edge}" Margin="0,0,0,8"/>
+                                        <TextBox x:Name="LogBox" Style="{x:Null}" IsReadOnly="True" IsUndoEnabled="False"
+                                                 Foreground="#374463" BorderThickness="0" Padding="0" TextWrapping="Wrap"
+                                                 FontFamily="{StaticResource BodyFont}" FontSize="13" Background="Transparent"
+                                                 VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"/>
+                                    </DockPanel>
+                                </md:Card>
+                            </Grid>
+                        </DockPanel>
                     </TabItem>
                     <TabItem Header="设备与代理" Tag="MonitorCellphone">
                         <ScrollViewer Style="{x:Null}" Focusable="False" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
@@ -80,6 +155,20 @@
                     <TabItem Header="系统与通知" Tag="CogOutline">
                         <ScrollViewer Style="{x:Null}" Focusable="False" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
                             <views:SystemSettingsView/>
+                        </ScrollViewer>
+                    </TabItem>
+                    <TabItem x:Name="CacheTab" Header="共享缓存" Tag="DatabaseOutline" IsVisibleChanged="CacheTabVisibilityChanged">
+                        <TabItem.Style>
+                            <Style TargetType="TabItem" BasedOn="{StaticResource RailItem}">
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding Cache}" Value="{x:Null}">
+                                        <Setter Property="Visibility" Value="Collapsed"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </TabItem.Style>
+                        <ScrollViewer Style="{x:Null}" Focusable="False" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                            <views:CacheStatisticsView/>
                         </ScrollViewer>
                     </TabItem>
                 </TabControl>
@@ -142,83 +231,8 @@
                 </DockPanel>
             </Border>
 
-            <DockPanel x:Name="Workspace" Margin="16,14">
-                <md:Card x:Name="MetricCard" DockPanel.Dock="Top" Style="{StaticResource SectionCard}" Padding="0,8" Margin="0,0,0,12">
-                    <UniformGrid x:Name="Metrics" Columns="6">
-                        <Border Style="{StaticResource MetricCell}" BorderThickness="0">
-                            <StackPanel HorizontalAlignment="Stretch">
-                                <ContentControl Content="提交数量" Tag="SendCheckOutline" Style="{StaticResource MetricCaption}"/>
-                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
-                                    <TextBlock Text="{Binding Submitted}" Style="{StaticResource MetricValue}"/>
-                                </Viewbox>
-                            </StackPanel>
-                        </Border>
-                        <Border Style="{StaticResource MetricCell}">
-                            <StackPanel HorizontalAlignment="Stretch">
-                                <ContentControl Content="UV" Tag="AccountMultipleOutline" Style="{StaticResource MetricCaption}"/>
-                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
-                                    <TextBlock Text="{Binding Uv}" Style="{StaticResource MetricValue}" Foreground="{StaticResource Accent}"/>
-                                </Viewbox>
-                            </StackPanel>
-                        </Border>
-                        <Border Style="{StaticResource MetricCell}">
-                            <StackPanel HorizontalAlignment="Stretch">
-                                <ContentControl Content="PV" Tag="EyeOutline" Style="{StaticResource MetricCaption}"/>
-                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
-                                    <TextBlock Text="{Binding Pv}" Style="{StaticResource MetricValue}" Foreground="{StaticResource Turquoise}"/>
-                                </Viewbox>
-                            </StackPanel>
-                        </Border>
-                        <Border Style="{StaticResource MetricCell}" BorderThickness="0" x:Name="ProcessMetric">
-                            <StackPanel HorizontalAlignment="Stretch">
-                                <ContentControl Content="活动进程" Tag="LayersTripleOutline" Style="{StaticResource MetricCaption}"/>
-                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
-                                    <TextBlock Text="{Binding Processes}" Style="{StaticResource MetricValue}"/>
-                                </Viewbox>
-                            </StackPanel>
-                        </Border>
-                        <Border Style="{StaticResource MetricCell}" ToolTip="当前进程可用的逻辑处理器数量">
-                            <StackPanel HorizontalAlignment="Stretch">
-                                <ContentControl Content="CPU" Tag="Memory" Style="{StaticResource MetricCaption}"/>
-                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
-                                    <TextBlock Text="{Binding Cpu}" Style="{StaticResource MetricValue}"/>
-                                </Viewbox>
-                            </StackPanel>
-                        </Border>
-                        <Border Style="{StaticResource MetricCell}">
-                            <StackPanel HorizontalAlignment="Stretch">
-                                <ContentControl Content="运行时间" Tag="ClockOutline" Style="{StaticResource MetricCaption}"/>
-                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
-                                    <TextBlock Style="{StaticResource MetricValue}"><Run Text="{Binding Minutes, Mode=OneWay}"/><Run
-                                        Text=" 分钟" FontSize="12" FontWeight="Normal" FontFamily="{StaticResource BodyFont}"/></TextBlock>
-                                </Viewbox>
-                            </StackPanel>
-                        </Border>
-                    </UniformGrid>
-                </md:Card>
-                <Grid SizeChanged="ResizeSettings">
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="Auto"/>
-                        <RowDefinition Height="*"/>
-                    </Grid.RowDefinitions>
-                    <ContentPresenter x:Name="SettingsHost" Content="{Binding SelectedContent, ElementName=SettingsTabs}"
-                                      HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
-                    <md:Card x:Name="LogCard" Grid.Row="1" Style="{StaticResource SectionCard}" Margin="0,12,0,0" Padding="16,11">
-                        <DockPanel>
-                            <DockPanel x:Name="LogHeader" DockPanel.Dock="Top" Margin="0,0,0,9">
-                                <ContentControl Style="{StaticResource Section}" Tag="ConsoleLine" Content="运行日志" Margin="0"/>
-                                <CheckBox x:Name="AutoScroll" Content="自动滚动" HorizontalAlignment="Right" IsChecked="True"
-                                          Foreground="{StaticResource Muted}" FontSize="12" ToolTip="有新日志时自动滚动至最后一行"/>
-                            </DockPanel>
-                            <Border DockPanel.Dock="Top" Height="1" Background="{StaticResource Edge}" Margin="0,0,0,8"/>
-                            <TextBox x:Name="LogBox" Style="{x:Null}" IsReadOnly="True" IsUndoEnabled="False"
-                                     Foreground="#374463" BorderThickness="0" Padding="0" TextWrapping="Wrap"
-                                     FontFamily="{StaticResource BodyFont}" FontSize="13" Background="Transparent"
-                                     VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"/>
-                        </DockPanel>
-                    </md:Card>
-                </Grid>
-            </DockPanel>
+            <ContentPresenter x:Name="SettingsHost" Margin="16,14"
+                              Content="{Binding SelectedContent, ElementName=SettingsTabs}"/>
         </DockPanel>
     </DockPanel>
 </Window>

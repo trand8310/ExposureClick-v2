@@ -19,6 +19,33 @@ namespace MainClient.Services
     {
         private readonly AppSetting setting;
         private readonly RunLog log;
+        private readonly CacheServiceHost cacheService;
+        private Task cacheStartup = Task.CompletedTask;
+        // 每轮固定一种缓存模式，工作者的通信参数和页面目录必须使用同一份设置。
+        private int cachePort = -1;
+        private bool useLocalCache;
+        private CacheState pendingCache;
+        private bool cacheChangePending;
+        internal CacheState CacheStatus => cacheChangePending || !cacheStartup.IsCompleted ? pendingCache : cacheService.State;
+        internal void UpdateCacheTypes() => cacheService.UpdateTypes();
+
+        internal void ReloadSharedCache(bool starting = false)
+        {
+            System.Configuration.ConfigurationManager.RefreshSection("appSettings");
+            var requested = setting.EnableSharedCache ? CacheServiceHost.ReadPort() : -1;
+            if (!starting && (taskRunActive || taskRunStopping))
+            {
+                cacheChangePending = requested != cachePort;
+                pendingCache = requested < 0 ? null : new("下次开始任务时启用新设置");
+                return;
+            }
+            pendingCache = requested < 0 ? null : new("启动中");
+            cachePort = requested;
+            useLocalCache = requested < 0 && setting.EnableCache;
+            cacheChangePending = false;
+            cacheStartup = cacheService.EnsureAsync(requested, cacheStartup);
+        }
+
         private readonly ProxyProvider proxyProvider;
         private readonly TaskApiService taskApi;
         private readonly NotificationService notifications;
@@ -84,6 +111,7 @@ namespace MainClient.Services
         {
             this.setting = setting;
             this.log = log;
+            cacheService = new CacheServiceHost(log, setting);
             this.proxyProvider = proxyProvider;
             this.taskApi = taskApi;
             this.notifications = notifications;
@@ -110,6 +138,7 @@ namespace MainClient.Services
             UpdateScaleFactor(DpiHelper.GetScaleFactor(handle));
             post = postToOwner;
             restartHandoffToken = handoff;
+            ReloadSharedCache();
             bool diagnosticsEnabled;
             if (!bool.TryParse(System.Configuration.ConfigurationManager.AppSettings["RuntimeDiagnosticsEnabled"], out diagnosticsEnabled)) diagnosticsEnabled = true;
             if (diagnosticsEnabled)
@@ -168,31 +197,6 @@ namespace MainClient.Services
                 }
             });
         }
-        /// <summary>
-        /// 获取有效的UserAgent
-        /// </summary>
-        /// <param name="uaIndex"></param>
-        /// <returns></returns>
-        private string GetUserAgent(int uaIndex)
-        {
-            //1:ANDROID
-            //2: 移动安桌微信
-            //3:移动IPAD
-            //4:移动Iphone
-            //5:PC火狐
-            //6:PCIE
-            //7:PC谷歌
-            //8:PC苹果
-            //9:移动苹果微信
-            List<string> values;
-            if (ua_dic.TryGetValue(uaIndex, out values))
-            {
-                return values[new Random().Next(0, values.Count() - 1)];
-            }
-            values = ua_dic[new Random().Next(1, ua_dic.Count())];
-            return values[new Random().Next(0, values.Count() - 1)];
-        }
-
         public async Task StopAsync()
         {
             if (!taskRunActive || taskRunStopping) return;
@@ -234,14 +238,14 @@ namespace MainClient.Services
             taskRunStopping = true;
             try
             {
-                await userAgentsLoaded;
-                await Task.Run(() => CefProcessCleanup.ClearOrphans(AppContext.BaseDirectory));
+                // 端口变化时先完成旧服务的交接，再启动新工作者。
+                ReloadSharedCache(starting: true);
+                await Task.WhenAll(userAgentsLoaded, cacheStartup,
+                    Task.Run(() => CefProcessCleanup.ClearOrphans(AppContext.BaseDirectory)));
             }
             finally { taskRunStopping = false; }
             if (shuttingDown) return;
 
-            // 高级设置通过替换配置文件保存。只在新一轮开始前刷新，避免运行中的工作者混用两套参数。
-            System.Configuration.ConfigurationManager.RefreshSection("appSettings");
             applicationrestart = false;
             applicationstop = false;
 
@@ -263,10 +267,10 @@ namespace MainClient.Services
                 catch (Exception ex) { logger.Error(ex, "无法加载自动重启交接文件，停止启动以避免丢失任务"); throw; }
                 restartHandoffToken = null;
             }
-            // 每个消费者会提前创建独立的 CEF 进程，避免为等待全局名额的任务预建大量空进程。
-            var globalLimit = RuntimeOptions.Read("CefMaxActivePages", 20, 10000);
+            // 全局页数只影响新任务的领取，不能限制工作者数量或已领取任务的后续 UV。
+            globalPages = new PageActivity(RuntimeOptions.Read("CefMaxActivePages", RuntimeOptions.DefaultMaxActivePages, 10000));
             taskManager = new TaskManager<JToken>(
-                new TaskManagerOptions { QueueCapacity = setting.Multiple > 1 ? 3 + setting.Multiple : 3, ConsumerCount = Math.Min(setting.MaxParallel, globalLimit) },
+                new TaskManagerOptions { QueueCapacity = setting.Multiple > 1 ? 3 + setting.Multiple : 3, ConsumerCount = setting.MaxParallel },
                 ProduceTasksAsync, ConsumeTasksAsync,
                 (name, error) => logger.Error(error, "后台任务 {TaskName} 异常结束", name));
             taskOfList = taskManager.Queue;
@@ -276,7 +280,6 @@ namespace MainClient.Services
             int maxBrowserStarts;
             if (!int.TryParse(System.Configuration.ConfigurationManager.AppSettings["CefMaxConcurrentBrowserStarts"], out maxBrowserStarts) || maxBrowserStarts < 0 || maxBrowserStarts > 10000) maxBrowserStarts = 4;
             browserStartupGate = new BrowserStartupGate(maxBrowserStarts);
-            globalPageSlots = new SemaphoreSlim(globalLimit, globalLimit);
             sw.Reset();
             sw.Start();
             runTasks.Clear();

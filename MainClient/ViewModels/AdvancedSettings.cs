@@ -18,7 +18,7 @@ internal sealed class AdvancedOption(string key, string label, string initial, s
     public string Unit { get; } = unit;
     public string Default { get; } = initial;
     public string Help { get; } = help;
-    public bool IsSwitch => Key is "WaitForTaskCompletion" or "TaskThroughputMetricsEnabled" or "RuntimeDiagnosticsEnabled";
+    public bool IsSwitch => Key is "EnableSharedCache" or "WaitForTaskCompletion" or "TaskThroughputMetricsEnabled" or "RuntimeDiagnosticsEnabled";
     public bool IsUvMode => Key == "WaitForUvCompletion";
     public bool UseInterval
     {
@@ -90,14 +90,18 @@ internal sealed class AdvancedSettings : BindableBase
     public OptionGroup[] Groups { get; } =
     [
         new("页面与投递", "LayersOutline",
-            new("CefMaxActivePages", "全局页面上限", "20", "页", 1, 10000, "包含初始化中的页面，工作进程数也受此上限约束"),
+            new("CefMaxActivePages", "全局取任务阈值", RuntimeOptions.DefaultMaxActivePages.ToString(), "页", 1, 10000, "全局页面数达到此值时暂停取新任务，低于此值自动恢复。已领取任务的 UV 继续投递，允许暂时超出。"),
             new("CefMaxPagesPerProcess", "每进程页面上限", RuntimeOptions.MaxPagesPerProcess.ToString(), "页", 1, RuntimeOptions.MaxPagesPerProcess,
                 "同一进程会同时运行多条任务的页面。设为 1 时，上一页关闭后才能投递下一页。"),
             new("WaitForTaskCompletion", "任务执行结束后再取下一条", "true",
                 help: "默认等待当前任务的全部页面结束，无论成功或失败。关闭后，工作者投递完即可取下一条。"),
             new("WaitForUvCompletion", "UV 执行方式（二选一）", "false",
                 help: "控制同一任务内多个 UV 的投递顺序。前一个 UV 成功或失败都算执行结束。"),
-            new("CefMaxConcurrentBrowserStarts", "同时初始化上限", "4", "页", 0, 10000, "设为 0 时仅取消初始化并发限制"),
+            new("EnableSharedCache", "开启共享缓存", "false",
+                help: "多个工作者共用静态资源。开启后自动关闭首页的本地缓存，运行中切换将在下次开始时生效。"),
+            new("SharedCachePort", "共享缓存端口", "0", "", 0, 65535,
+                "填 0 自动分配，填 1–65535 使用固定端口。仅监听本机。"),
+            new("CefMaxConcurrentBrowserStarts", "同时初始化上限", "4", "页", 0, 10000, "所有工作进程共用。页面初始化完成即释放名额。设为 0 时仅取消初始化并发限制"),
             new("MultipleInterval", "倍数投递间隔", "0", "毫秒", 0, int.MaxValue, "任务倍数大于 1 时，每次入队后的等待时间"),
             new("CefBrowserStartTimeoutMs", "浏览器初始化超时", "90000", "毫秒", help: "等待浏览器就绪的最长时间"),
             new("CefPageTimeoutSeconds", "页面总时限", "600", "秒", 1, 86400, "包含加载、操作和停留时间，超时后关闭页面"),
@@ -134,7 +138,7 @@ internal sealed class AdvancedSettings : BindableBase
     ];
 
     internal IEnumerable<AdvancedOption> Options => Groups.SelectMany(group => group.Items);
-    private static bool IsJson(string key) => key is "MultipleInterval" or "UpdateApiUrl";
+    private static bool IsJson(string key) => key is "MultipleInterval" or "UpdateApiUrl" or "EnableSharedCache";
 
     public AdvancedSettings(SettingsStore store, string configPath = null)
     {
@@ -147,6 +151,7 @@ internal sealed class AdvancedSettings : BindableBase
         {
             item.Value = item.Key switch
             {
+                "EnableSharedCache" => store.Current.EnableSharedCache ? "true" : "false",
                 "MultipleInterval" => store.Current.MultipleInterval.ToString(),
                 "UpdateApiUrl" => store.Current.UpdateApiUrl ?? "",
                 _ => (string)Find(settings, item.Key)?.Attribute("value") ?? item.Default
@@ -195,6 +200,9 @@ internal sealed class AdvancedSettings : BindableBase
         }
 
         var current = store.Current;
+        var oldLocal = current.EnableCache;
+        var oldShared = current.EnableSharedCache;
+        var shared = options["EnableSharedCache"].Enabled;
         var oldUvInterval = current.UVInterval;
         var oldInterval = current.MultipleInterval;
         var oldUrl = current.UpdateApiUrl;
@@ -204,12 +212,13 @@ internal sealed class AdvancedSettings : BindableBase
         try
         {
             document.Save(temp, SaveOptions.DisableFormatting);
-            bool jsonChanged = UvInterval != oldUvInterval || interval != oldInterval || url != (oldUrl ?? "");
+            bool jsonChanged = shared != oldShared || UvInterval != oldUvInterval || interval != oldInterval || url != (oldUrl ?? "");
             bool jsonSaved = false;
             try
             {
                 if (jsonChanged)
                 {
+                    current.EnableSharedCache = shared;
                     current.UVInterval = UvInterval;
                     current.MultipleInterval = interval;
                     current.UpdateApiUrl = url;
@@ -220,6 +229,8 @@ internal sealed class AdvancedSettings : BindableBase
             }
             catch
             {
+                current.EnableSharedCache = oldShared;
+                current.EnableCache = oldLocal;
                 current.UVInterval = oldUvInterval;
                 current.MultipleInterval = oldInterval;
                 current.UpdateApiUrl = oldUrl;

@@ -8,7 +8,7 @@ using System.Threading;
 internal static class MainWindowTest
 {
     // 隔离可写配置、诊断日志和进程清理范围。可选的退出测试仅使用回环地址。
-    public static void Run(string mainPath, bool visibleExit = false)
+    public static void Run(string mainPath, bool visibleExit = false, bool sharedCache = false)
     {
         var source = new FileInfo(mainPath);
         var root = Directory.CreateTempSubdirectory("main-window-");
@@ -20,6 +20,9 @@ internal static class MainWindowTest
                 foreach (var file in source.Directory.EnumerateFiles(pattern))
                     file.CopyTo(Path.Combine(root.FullName, file.Name));
 
+            var cache = root.CreateSubdirectory("CacheService");
+            foreach (var file in new DirectoryInfo(Path.Combine(source.DirectoryName, "CacheService")).EnumerateFiles())
+                file.CopyTo(Path.Combine(cache.FullName, file.Name));
             var data = root.CreateSubdirectory("Data");
             for (int i = 1; i <= 9; i++)
             {
@@ -28,9 +31,9 @@ internal static class MainWindowTest
             }
             var workingDirectory = root.CreateSubdirectory("working").FullName;
             var settings = Path.Combine(root.FullName, "appSetting.json");
-            if (visibleExit)
+            if (visibleExit || sharedCache)
             {
-                VisibleExitTest.Run(source.DirectoryName, root, exe);
+                VisibleExitTest.Run(source.DirectoryName, root, exe, sharedCache);
                 return;
             }
             OpenAndClose(exe, workingDirectory);

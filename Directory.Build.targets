@@ -3,7 +3,11 @@
   <Target Name="PublishCefClient" AfterTargets="Publish" Condition="'$(MSBuildProjectName)' == 'MainClient'">
     <PropertyGroup>
       <_CefPublishDir>$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)', '$(PublishDir)', 'CefClient'))</_CefPublishDir>
+      <_CachePublishDir>$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)', '$(PublishDir)', 'CacheService'))</_CachePublishDir>
     </PropertyGroup>
+    <MSBuild Projects="$(MSBuildThisFileDirectory)CacheService\CacheService.csproj"
+             Targets="Publish"
+             Properties="Configuration=$(Configuration);PublishDir=$(_CachePublishDir)" />
     <MSBuild Projects="$(MSBuildThisFileDirectory)CefClient\CefClient.csproj"
              Targets="Publish"
              Properties="Configuration=$(Configuration);PublishDir=$(_CefPublishDir)" />

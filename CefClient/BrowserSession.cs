@@ -184,78 +184,14 @@ namespace CefClient
                     Interlocked.CompareExchange(ref browserInitializedTicks, Stopwatch.GetTimestamp(), 0);
             };
 
-
-
-
-
-
-
             StartupTiming.AttachStartedTicks = Stopwatch.GetTimestamp();
             host.AttachBrowser(browser);
             StartupTiming.AttachFinishedTicks = Stopwatch.GetTimestamp();
-            //LogWriteLine($"Size:{browser.Size}");
-            StartupTiming.ShowStartedTicks = Stopwatch.GetTimestamp();
-            host.Show();
-
-
-
-            //var viewport = mobile ? new Size(devProfile.CssScreenWidth, devProfile.CssScreenHeight) : new Size(sw, sh);
-            //host.SetViewport(viewport, mobile);
-            //LogWriteLine($"ClientSize:{browser.ClientSize.ToString()}");
-
-
-
+            var viewport = mobile ? new Size(devProfile.CssScreenWidth, devProfile.CssScreenHeight) : new Size(sw, sh);
             var scaleFactor = _args.SelectToken("scaleFactor")?.Value<float>() ?? 1.0f;
-            var screen = System.Windows.Forms.Screen.FromControl(browser);
-            var bounds = screen.Bounds;
-            var workingArea = screen.WorkingArea;
-            // 获取所属窗体
-            var form = browser.FindForm();
-            // 计算窗体标题栏和边框占用的空间
-            int extraWidth = form != null
-                ? form.Width - form.ClientSize.Width
-                : 0;
-            int extraHeight = form != null
-                ? form.Height - form.ClientSize.Height
-                : 0;
-            // 计算最大可用客户区域
-            //int maxWidth = workingArea.Width - extraWidth;
-            //int maxHeight = workingArea.Height - extraHeight;
-
-            var width = os == 1 || os == 2
-            ? devProfile.CssScreenWidth
-            : (sw - (extraWidth / scaleFactor)) / scaleFactor;
-
-            var height = os == 1 || os == 2
-                ? devProfile.CssScreenHeight - (extraHeight / scaleFactor)
-                : (sh - (extraHeight / scaleFactor)) / scaleFactor;
-
-            if (os == 1 || os == 2)
-            {
-                // 设置浏览器尺寸
-                browser.ClientSize = new System.Drawing.Size(
-                    (int)Math.Ceiling(width * scaleFactor),
-                    (int)Math.Ceiling(height * scaleFactor)
-                );
-            }
-            else
-            {
-                // 设置浏览器尺寸
-                browser.ClientSize = new System.Drawing.Size(
-                    (int)Math.Ceiling(width * scaleFactor),
-                    (int)Math.Ceiling(height * scaleFactor)
-                );
-
-            }
-
-
-            LogWriteLine($"ClientSize:{browser.ClientSize.ToString()}");
-
-
-
-
-
-
+            StartupTiming.ShowStartedTicks = Stopwatch.GetTimestamp();
+            host.ShowBrowser(viewport, mobile, scaleFactor);
+            LogWriteLine($"ClientSize:{browser.ClientSize}");
             StartupTiming.HostShownTicks = Stopwatch.GetTimestamp();
             if (deadline > 0)
             {
@@ -289,12 +225,8 @@ namespace CefClient
                 StartupTiming.WorkerStartedTicks = Stopwatch.GetTimestamp();
                 try
                 {
-                    var enableOriginTracking = true;
-                    if (enableCache)
-                    {
-                        enableOriginTracking = false;
-                    }
-                    var requestHandler = new ExternalProtocolRequestHandler(enableOriginTracking: enableOriginTracking);
+                    // 只有复用浏览器磁盘目录时才需要收集并清理站点数据。
+                    var requestHandler = new ExternalProtocolRequestHandler(enableOriginTracking: enableCache);
                     browser.RequestHandler = requestHandler;
                     browser.DownloadHandler = new DisableDownloadHandler();
                     StartupTiming.HandlersReadyTicks = Stopwatch.GetTimestamp();

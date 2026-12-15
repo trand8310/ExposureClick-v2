@@ -2,6 +2,7 @@
 {
     internal static class RuntimeOptions
     {
+        internal const int DefaultMaxActivePages = 500;
         internal const int MaxPagesPerProcess = 20;
 
         internal static int Read(string name, int fallback, int maximum)

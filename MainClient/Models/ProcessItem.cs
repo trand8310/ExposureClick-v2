@@ -18,6 +18,17 @@ namespace MainClient.Models
         public long Ticks;
         public double PageWaitMs, GateWaitMs;
     }
+    // 每轮运行独立计数，旧进程的迟到回调不会影响下一轮。仅用于判断能否领取新任务。
+    internal sealed class PageActivity(int threshold)
+    {
+        private int active;
+        internal int Threshold => threshold;
+        internal int Active => Volatile.Read(ref active);
+        internal bool PauseIntake => Active >= threshold;
+        internal void Enter() => Interlocked.Increment(ref active);
+        internal void Leave() => Interlocked.Decrement(ref active);
+    }
+
     public class ProcessItem
     {
         public string ProcessPath { get; set; }
@@ -25,25 +36,17 @@ namespace MainClient.Models
         private IntPtr clientWindowHandle;
         public IntPtr ClientWindowHandle { get { return Interlocked.CompareExchange(ref clientWindowHandle, IntPtr.Zero, IntPtr.Zero); } set { Interlocked.Exchange(ref clientWindowHandle, value); } }
         public SemaphoreSlim PageSlots { get; set; }
-        internal SemaphoreSlim GlobalPageSlots { get; init; }
+        internal PageActivity GlobalPages { get; init; }
 
         internal async Task AcquirePageAsync(CancellationToken token)
         {
             if (PageSlots != null) await PageSlots.WaitAsync(token).ConfigureAwait(false);
-            try
-            {
-                if (GlobalPageSlots != null) await GlobalPageSlots.WaitAsync(token).ConfigureAwait(false);
-            }
-            catch
-            {
-                PageSlots?.Release();
-                throw;
-            }
+            GlobalPages?.Enter();
         }
 
         internal void ReleasePage()
         {
-            GlobalPageSlots?.Release();
+            GlobalPages?.Leave();
             PageSlots?.Release();
         }
         private string exitReason;

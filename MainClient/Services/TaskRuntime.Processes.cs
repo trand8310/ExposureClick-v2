@@ -15,7 +15,7 @@ namespace MainClient.Services
 {
     internal sealed partial class TaskRuntime
     {
-        private SemaphoreSlim globalPageSlots;
+        private PageActivity globalPages;
         private BrowserStartupGate browserStartupGate = new BrowserStartupGate(0);
         private ConcurrentDictionary<string, ProcessItem> processOfList = new();
         private ConcurrentDictionary<int, Process> ownedProcesses = new ConcurrentDictionary<int, Process>();
@@ -41,6 +41,7 @@ namespace MainClient.Services
                 if (taskManager != null) taskManager.Cancel();
                 StopOwnedProcesses();
                 if (processOfList != null) foreach (var item in processOfList.Values) FailProcessTasks(item);
+                cacheService.Dispose();
                 Inbox.Dispose();
                 if (taskMetrics != null) taskMetrics.Dispose();
             }
@@ -90,6 +91,7 @@ namespace MainClient.Services
                     processInfo.Arguments = $"hwnd={hWnd} isHiddenMode={setting.IsHiddenMode} clientId={clientId} --consumer-id={consumerId} --owner-pid={owner.Id} --owner-start-ticks={owner.StartTime.ToUniversalTime().Ticks}";
                 processInfo.UseShellExecute = false;
                 processInfo.CreateNoWindow = true;
+                cacheService.ConfigureWorker(processInfo);
                 Process process = new Process();
                 process.EnableRaisingEvents = true;
                 process.StartInfo = processInfo;

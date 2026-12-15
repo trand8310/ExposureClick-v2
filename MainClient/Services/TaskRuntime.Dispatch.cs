@@ -24,13 +24,40 @@ namespace MainClient.Services
         private static readonly char[] delimiters = { '\r', '\n' };
         private bool PrepareCache(ProcessItem client, string taskId, int processIndex, int uv)
         {
-            if (!setting.EnableCache) return false;
+            if (!useLocalCache) return false;
             if (!client.TryReserveCache(taskId, uv, out var needsCleanup)) return false;
             if (!needsCleanup) return true;
             var path = Path.Combine(AppContext.BaseDirectory, "User Data", processIndex.ToString(), $"s{uv}");
             var result = CefStartupStorageCleaner.CleanDirectory(path);
             if (!result.Success) throw new IOException(string.Join(Environment.NewLine, result.Errors));
             return true;
+        }
+
+        internal static (OSType Os, JObject Device, string Error) GetLocalDeviceForUv(
+            DevHelper helper, IReadOnlyDictionary<int, List<string>> agents, int uaIndex, bool systemDevices, CancellationToken token)
+        {
+            // 3 是专用 iPad 列表。改用同属 iOS 的 iPhone 列表，不能在纯平板列表中反复抽取。
+            int source = uaIndex == 3 ? 4 : uaIndex;
+            if (!agents.TryGetValue(source, out var values) || values.Count == 0)
+                return (OSType.OTHER, null, $"UA列表 {source} 为空");
+
+            int start = Random.Shared.Next(values.Count);
+            for (int i = 0; i < Math.Min(values.Count, 32); i++)
+            {
+                token.ThrowIfCancellationRequested();
+                string ua = values[(start + i) % values.Count];
+                if (string.IsNullOrWhiteSpace(ua)) continue;
+                var os = systemDevices ? DevMan.GetOS(ua) : OSType.ANDROID;
+                var screen = helper.GetDevScreen(ua, systemDevices ? DevHelper.DeviceScreenType.Auto : DevHelper.DeviceScreenType.Android);
+                var dev = systemDevices ? new JObject() : helper.GetRandomDevByOS(os);
+                dev["os"] = (int)os;
+                dev["ua"] = ua;
+                dev["sw"] = screen.Width;
+                dev["sh"] = screen.Height;
+                dev["devicePixelRatio"] = screen.DevicePixelRatio;
+                if (MobileDeviceFilter.RejectionReason(os, dev) == null) return (os, dev, null);
+            }
+            return (OSType.OTHER, null, "本地未取得合适的设备");
         }
 
         private async Task WatchBrowserStartupAsync(Process process, ProcessItem client, string clientId, string taskId, BrowserStartupLease lease, CancellationToken token)
@@ -76,7 +103,7 @@ namespace MainClient.Services
             {
                 var taskMode = waitForTaskCompletion ? "任务结束后取下一条" : "投递完取下一条";
                 var uvMode = waitForUvCompletion ? "前一个 UV 结束后继续" : $"UV 执行间隔 {uvInterval} 毫秒";
-                LogWriteLine($"本轮设置：{taskMode}，{uvMode}，每进程最多 {maxPages} 页");
+                LogWriteLine($"本轮设置：{taskMode}，{uvMode}，每进程最多 {maxPages} 页，全局达到 {globalPages.Threshold} 页时暂停取新任务");
             }
             int jobTimeRandomSeed = setting.SubResetInterval * 60 + new Random(Guid.NewGuid().GetHashCode()).Next(-30, 30);
 
@@ -120,8 +147,8 @@ namespace MainClient.Services
                         var progress = Interlocked.Read(ref lastProgress);
                         if (stalledSeconds == 0 || (now - Math.Max(backlogSince, progress)) / (double)Stopwatch.Frequency < stalledSeconds) continue;
                         // 排队可能是正常等待页面名额、设备或初始化。积压只告警，超时由各阶段独立处理。
-                        logger.Warning("队列持续积压 消费者={Consumer} 队列={Count} 未结束页面={Pending} 全局剩余名额={Free}",
-                            processIndex, queue.Count, watchedClient?.Pending.Count ?? 0, globalPageSlots.CurrentCount);
+                        logger.Warning("队列持续积压 消费者={Consumer} 队列={Count} 未结束页面={Pending} 全局活动页={ActivePages} 取任务阈值={PageThreshold}",
+                            processIndex, queue.Count, watchedClient?.Pending.Count ?? 0, globalPages.Active, globalPages.Threshold);
                         backlogSince = now;
                     }
                 });
@@ -139,7 +166,8 @@ namespace MainClient.Services
                         bool paused;
                         lock (handoffGate)
                         {
-                            paused = handoffPaused;
+                            // 只有领取新任务才看全局页数。已领取的任务和未发送的进程重试不再经过此处。
+                            paused = handoffPaused || globalPages.PauseIntake;
                             if (!paused && queue.TryTake(out job)) Interlocked.Increment(ref activeJobs);
                         }
                         if (paused) { await Task.Delay(200, token); continue; }
@@ -202,7 +230,7 @@ namespace MainClient.Services
                                 currentClientId = clientId;
                                 var destFileName = Path.Combine(AppContext.BaseDirectory, "CefClient", "CefClient.exe");
                                 if (!System.IO.File.Exists(destFileName)) throw new FileNotFoundException("找不到 CefClient 程序", destFileName);
-                                client = new ProcessItem { ProcessId = 0, ClientWindowHandle = IntPtr.Zero, ProcessPath = destFileName, time = DateTime.Now, GlobalPageSlots = globalPageSlots, PageSlots = new SemaphoreSlim(maxPages, maxPages) };
+                                client = new ProcessItem { ProcessId = 0, ClientWindowHandle = IntPtr.Zero, ProcessPath = destFileName, time = DateTime.Now, GlobalPages = globalPages, PageSlots = new SemaphoreSlim(maxPages, maxPages) };
                                 process = null;
                                 processOfList.TryAdd(clientId, client);
                                 while (process == null && !token.IsCancellationRequested)
@@ -273,13 +301,16 @@ namespace MainClient.Services
                             var device_brands = task["device_brands"]?.ToString();
                             bool huichuanip = task["huichuanip"]?.ToString().Equals("on") ?? false;
 
+                            int totalUv = Convert.ToInt32(task["uv"].ToString());
+                            bool useProxy = setting.IsProxyMode;
+
+                        redo_getip:
                             string proxy_server = string.Empty;
                             long proxyDeadlineTimestamp = 0;
                             string realIp = string.Empty;
 
-                        redo_getip:
                             workToken.ThrowIfCancellationRequested();
-                            if (setting.IsProxyMode)
+                            if (useProxy)
                             {
                                 var proxyJSON = await proxyProvider.GetIPs(task, 1, workToken);
                                 // 单调时钟与 CefClient 共用；从 API 返回时开始计算有效期。
@@ -415,8 +446,6 @@ namespace MainClient.Services
                             if (task.ContainsKey("referer") && !string.IsNullOrWhiteSpace(task["referer"].ToString()))
                                 referers = task["referer"].ToString().Split(delimiters, StringSplitOptions.RemoveEmptyEntries).ToList();
 
-                            int totalUv = Convert.ToInt32(task["uv"].ToString());
-
                             decimal all_click_num = 0;
                             if (task.ContainsKey("all-num"))
                             {
@@ -435,7 +464,7 @@ namespace MainClient.Services
                             }
 
                             ProxyTaskGroup proxyGroup = null;
-                            if (setting.IsProxyMode)
+                            if (useProxy)
                             {
                                 var groupId = Guid.NewGuid().ToString("N");
                                 var groupClient = client;
@@ -463,10 +492,8 @@ namespace MainClient.Services
                                         break;
                                     }
                                     #region 设备信息
-                                    JObject dev = null;
-                                    string ua = string.Empty;
-                                    OSType os = OSType.ANDROID;
-                                    bool needsScreen = false;
+                                    JObject dev;
+                                    OSType os;
                                     void SkipDevice(string reason, Exception error = null)
                                     {
                                         logger.Warning(error, "任务[{TaskId}]跳过UV 消费者={Consumer} UV={Uv} 原因={Reason}",
@@ -475,60 +502,42 @@ namespace MainClient.Services
                                     }
                                     try
                                     {
-                                        if (setting.UsingSystemDevs)
+                                        bool systemDevices = setting.UsingSystemDevs;
+                                        int uaIndex = 1;
+                                        if (systemDevices)
                                         {
-                                            int uaIndex = uadict
+                                            uaIndex = uadict
                                                 .OrderBy(x => x.Value / (x.Key == 1 ? abl / 100.0 : (100 - abl) / 100.0))
                                                 .First().Key;
                                             uadict[uaIndex]++;
-                                            if (uaIndex is 1 or 4 or 7)
+                                        }
+                                        string error;
+                                        if (systemDevices && uaIndex is 1 or 4 or 7)
+                                        {
+                                            os = uaIndex switch { 4 => OSType.IOS, 7 => OSType.WINDOWS, _ => OSType.ANDROID };
+                                            // 补取设备沿用当前 UV 的系统、品牌和代理截止时间。
+                                            using var request = proxyGroup == null ? null :
+                                                CancellationTokenSource.CreateLinkedTokenSource(workToken, proxyGroup.Token);
+                                            if (request != null && proxyDeadlineTimestamp > 0)
                                             {
-                                                os = uaIndex switch { 4 => OSType.IOS, 7 => OSType.WINDOWS, _ => OSType.ANDROID };
-                                                var result = await _devHelper.FetchDeviceAsync(os, device_brands, workToken);
-                                                if (result.Device == null)
-                                                {
-                                                    SkipDevice(result.Error);
-                                                    continue;
-                                                }
-                                                dev = result.Device;
+                                                long remaining = proxyDeadlineTimestamp - Stopwatch.GetTimestamp();
+                                                if (remaining <= 0) request.Cancel();
+                                                else request.CancelAfter(TimeSpan.FromSeconds((double)remaining / Stopwatch.Frequency));
                                             }
-                                            else
-                                            {
-                                                ua = GetUserAgent(uaIndex);
-                                                if (string.IsNullOrWhiteSpace(ua)) { SkipDevice("UA为空"); continue; }
-                                                os = DevMan.GetOS(ua);
-                                                dev = new JObject { ["os"] = (int)os, ["ua"] = ua };
-                                                needsScreen = true;
-                                            }
+                                            (dev, error) = await _devHelper.FetchDeviceAsync(os, device_brands, request?.Token ?? workToken);
                                         }
                                         else
                                         {
-                                            dev = _devHelper.GetRandomDevByOS(os);
-                                            if (dev == null) { SkipDevice("未获取到本地设备信息"); continue; }
-                                            List<string> androidUserAgents;
-                                            if (!ua_dic.TryGetValue(1, out androidUserAgents) || androidUserAgents == null || androidUserAgents.Count == 0)
-                                            {
-                                                SkipDevice("Android UA列表为空");
-                                                continue;
-                                            }
-                                            ua = androidUserAgents[new Random().Next(androidUserAgents.Count)];
-                                            dev["os"] = (int)os;
-                                            dev["ua"] = ua;
-                                            needsScreen = true;
+                                            (os, dev, error) = GetLocalDeviceForUv(_devHelper, ua_dic, uaIndex, systemDevices, workToken);
                                         }
-                                        ua = (string)dev["ua"];
-                                        if (string.IsNullOrWhiteSpace(ua)) { SkipDevice("设备信息缺少有效UA"); continue; }
-                                        if (needsScreen)
-                                        {
-                                            var screen = setting.UsingSystemDevs ? _devHelper.GetDevScreen(ua) :
-                                                _devHelper.GetDevScreen(ua, os == OSType.ANDROID ? DevHelper.DeviceScreenType.Android :
-                                                    os == OSType.IOS ? DevHelper.DeviceScreenType.IPhone : DevHelper.DeviceScreenType.Auto);
-                                            dev["sw"] = screen.Width;
-                                            dev["sh"] = screen.Height;
-                                            dev["devicePixelRatio"] = screen.DevicePixelRatio;
-                                        }
+                                        if (dev == null) { SkipDevice(error); continue; }
                                     }
                                     catch (OperationCanceledException) when (workToken.IsCancellationRequested) { throw; }
+                                    catch (OperationCanceledException) when (proxyGroup != null)
+                                    {
+                                        LogWriteLine($"任务[{task["id"]}]获取设备期间代理已失效，停止后续UV投递");
+                                        break;
+                                    }
                                     catch (Exception ex)
                                     {
                                         SkipDevice(ex.Message, ex);
@@ -560,7 +569,7 @@ namespace MainClient.Services
                                     var args = new JObject();
                                     args["task"] = task;
                                     args["dev"] = dev;
-                                    args["isProxyMode"] = setting.IsProxyMode;
+                                    args["isProxyMode"] = useProxy;
                                     args["isHiddenMode"] = setting.IsHiddenMode;
                                     args["proxy_server"] = proxy_server;
                                     if (proxyGroup != null) args["proxyGroupId"] = proxyGroup.Id;

@@ -1,4 +1,5 @@
 using MainClient;
+using SharedCommunication;
 using MainClient.Controls;
 using MainClient.Services;
 using MainClient.TaskManagement;
@@ -86,6 +87,7 @@ internal static class Program
                 UiLogText.Append(window.LogBox, model.Refresh(), model.LogLimit);
                 Assert(window.LogBox.Text.Contains("3 条任务") && window.LogBox.Text.Split('\n').Length == 2 &&
                     model.Refresh().Length == 0, "one line per batch");
+                Assert(window.CacheTab.Visibility == Visibility.Collapsed, "cache page should be hidden by default");
                 var names = new[] { "MainWindow", "MainWindowNetwork", "MainWindowSystem" };
                 foreach (var (width, height) in new[] { (980, 630), (890, 610), (855, 550), (760, 520), (720, 480), (585, 475), (500, 406), (610, 810) })
                 {
@@ -102,10 +104,10 @@ internal static class Program
                         var second = panel.Children[1].TranslatePoint(new Point(), panel);
                         Assert((second.Y > top.Y) == (panel.ActualWidth < 640), "column switch");
                         CheckNavigation(window, page, width);
-                        var scroller = (ScrollViewer)window.SettingsTabs.SelectedContent;
+                        var scroller = page == 0 ? window.TaskScroller : (ScrollViewer)window.SettingsTabs.SelectedContent;
                         if (width >= 760)
                             Assert(scroller.ScrollableHeight < 1, $"unexpected scroll at {width} on page {page}");
-                        Assert(window.LogBox.ActualHeight >= 32, "log not visible");
+                        if (page == 0) Assert(window.LogBox.ActualHeight >= 32, "log not visible");
                         Assert(panel.Children.OfType<MaterialDesignThemes.Wpf.Card>().Count() == 2, "missing Material cards");
                         Assert(Find<NumberBox>(panel).All(box => box.ActualWidth <= 80 && box.ActualWidth > 60), "numeric width");
                         Assert(Find<TextBox>(panel).Any(t => t.ActualWidth > 150), "missing text field");
@@ -139,6 +141,70 @@ internal static class Program
                             scroller.ScrollToTop();
                         }
                     }
+                    var sample = new CacheReport([new(53, 17, 1843904), new(16, 4, 548234), new(7, 3, 154331),
+                        new(3, 1, 87313), new(0, 0, 0)], 85, 5237760, 1024, new CacheBufferStats(2097152, 3, 55, 24, 0, 0));
+                    model.UpdateCache(new CacheState("运行中", 49236, sample));
+                    window.UpdateLayout();
+                    Assert(window.CacheTab.IsVisible && model.Cache.Total.Hits == 79 && model.Cache.Total.Misses == 25 &&
+                        model.Cache.Rows[4].Rate == "—", "live cache page and statistics");
+                    window.SettingsTabs.SelectedItem = window.CacheTab;
+                    window.UpdateLayout();
+                    CheckNavigation(window, 3, width);
+                    var cacheView = Find<CacheStatisticsView>(window).Single();
+                    Assert(Find<TextBlock>(cacheView).Any(t => t.Text.Contains("127.0.0.1:49236")) &&
+                        Find<TextBlock>(cacheView).Any(t => t.Text == model.Cache.Total.Rate), "statistics not displayed");
+                    Assert(Find<TextBlock>(cacheView).Any(t => t.Text.Contains("待写 3 项") &&
+                        t.ToolTip?.ToString().Contains("内存 55 次，磁盘 24 次") == true), "cache memory and disk diagnostics");
+                    Assert(Find<CheckBox>(cacheView).Count() == 14, "cache type controls");
+                    if (width == 980)
+                    {
+                        if (args.Length == 1) Capture(window, Path.Combine(args[0], "SharedCache.png"), settle: false);
+                        var jsBox = Find<CheckBox>(cacheView).Single(x => (string)x.Content == "JS");
+                        var fallback = Find<CheckBox>(cacheView).Single(x => (string)x.Content == "无明确有效期的静态 JS 缓存");
+                        var minutes = Find<NumberBox>(cacheView).Single();
+                        Assert(fallback.IsChecked == true && minutes.IsEnabled && minutes.Value == 5, "default JS duration");
+                        minutes.SetCurrentValue(NumberBox.ValueProperty, 7);
+                        fallback.SetCurrentValue(ToggleButton.IsCheckedProperty, false);
+                        var savedJs = new SettingsStore(file).Current;
+                        Assert(!minutes.IsEnabled && !savedJs.UseDefaultJsCacheDuration && savedJs.DefaultJsCacheMinutes == 7,
+                            "saving JS duration");
+                        fallback.SetCurrentValue(ToggleButton.IsCheckedProperty, true);
+                        jsBox.SetCurrentValue(ToggleButton.IsCheckedProperty, false);
+                        Assert(!fallback.IsEnabled && !minutes.IsEnabled, "disabled JS type");
+                        jsBox.SetCurrentValue(ToggleButton.IsCheckedProperty, true);
+                        Assert(fallback.IsEnabled && minutes.IsEnabled && minutes.Value == 7, "restored JS choice");
+                        minutes.SetCurrentValue(NumberBox.ValueProperty, 5);
+                        var cookieBox = Find<CheckBox>(cacheView).Single(x => (string)x.Content == "允许相同 Cookie 复用缓存");
+                        Assert(cookieBox.IsChecked == false, "cookie reuse must default to off");
+                        cookieBox.SetCurrentValue(ToggleButton.IsCheckedProperty, true);
+                        Assert(new SettingsStore(file).Current.AllowSameCookieCache && model.Settings.AllowSameCookieCache,
+                            "cookie reuse option did not persist");
+                        cookieBox.SetCurrentValue(ToggleButton.IsCheckedProperty, false);
+                        Assert(!new SettingsStore(file).Current.AllowSameCookieCache, "cookie reuse did not turn off");
+                        var imageBox = Find<CheckBox>(cacheView).Single(x => (string)x.Content == "图片");
+                        var jpg = Find<CheckBox>(cacheView).Single(x => (string)x.Content == "JPG");
+                        jpg.SetCurrentValue(ToggleButton.IsCheckedProperty, false);
+                        imageBox.SetCurrentValue(ToggleButton.IsCheckedProperty, false);
+                        Assert(!jpg.IsEnabled && !model.Settings.CacheJpg && model.Settings.CacheJpeg, "image selection");
+                        imageBox.SetCurrentValue(ToggleButton.IsCheckedProperty, true);
+                        var types = new SettingsStore(file).Current.SharedCacheTypes;
+                        Assert(jpg.IsEnabled && types == (CacheTypes.All & ~CacheTypes.Jpg), "saved independent types");
+                    }
+                    if (width == 500 && args.Length == 1)
+                    {
+                        var cacheScroll = (ScrollViewer)window.SettingsTabs.SelectedContent;
+                        Capture(window, Path.Combine(args[0], "CacheSmall.png"), settle: false);
+                        cacheScroll.ScrollToBottom();
+                        window.UpdateLayout();
+                        Capture(window, Path.Combine(args[0], "CacheSmallBottom.png"), settle: false);
+                        cacheScroll.ScrollToTop();
+                    }
+                    var message = $"切换页面时的日志 {width}";
+                    UiLogText.Append(window.LogBox, message + Environment.NewLine, model.LogLimit);
+                    model.UpdateCache(null);
+                    window.UpdateLayout();
+                    Assert(!window.CacheTab.IsVisible && window.SettingsTabs.SelectedIndex == 0 &&
+                        window.LogBox.IsVisible && window.LogBox.Text.Contains(message), "return to task page with log preserved");
                 }
                 window.SettingsTabs.SelectedIndex = 0;
                 window.UpdateLayout();
@@ -158,7 +224,7 @@ internal static class Program
                 bindings.Flush();
                 Assert(bindingErrors.GetStringBuilder().Length == 0, $"WPF binding errors: {bindingErrors}");
                 Console.WriteLine("WPF binding errors: 0.");
-                Console.WriteLine("WPF startup, settings, navigation, log scrolling and three tabs at eight sizes passed.");
+                Console.WriteLine("WPF startup, settings, navigation, log scrolling and conditional shared cache tab at eight sizes passed.");
             }
             finally
             {
@@ -227,7 +293,7 @@ internal static class Program
         var byKey = options.Options.ToDictionary(o => o.Key);
         var defaults = System.Xml.Linq.XDocument.Load(Path.Combine(AppContext.BaseDirectory, "DefaultSettings.config"))
             .Descendants("add").ToDictionary(x => (string)x.Attribute("key"), x => (string)x.Attribute("value"));
-        Assert(defaults.Count + 2 == byKey.Count && defaults.All(pair => byKey[pair.Key].Default == pair.Value),
+        Assert(defaults.Count + 3 == byKey.Count && defaults.All(pair => byKey[pair.Key].Default == pair.Value),
             "advanced options must cover all app settings with matching defaults");
         Assert(byKey["WaitForTaskCompletion"].IsSwitch && byKey["WaitForTaskCompletion"].Enabled,
             "workers should wait for task completion by default");
@@ -235,8 +301,20 @@ internal static class Program
             "UVs should use the configured interval by default");
         byKey["WaitForUvCompletion"].Enabled = true;
         options.UvInterval = 2375;
+        var port = byKey["SharedCachePort"];
+        var shared = byKey["EnableSharedCache"];
+        Assert(shared.Label == "开启共享缓存" && shared.IsSwitch && !shared.Enabled && port.Value == "0",
+            "shared cache should be off with automatic port by default");
+        store.Current.EnableCache = true;
+        shared.Enabled = true;
+        Assert(store.Current.EnableCache && !store.Current.EnableSharedCache, "unsaved cache mode leaked");
+        port.Value = "65536";
+        Assert(port.Error != null, "invalid cache service port accepted");
+        port.Value = "0";
+        Assert(port.Error == null, "automatic service port must be allowed");
+        port.Value = "17891";
         var pageLimit = byKey["CefMaxPagesPerProcess"];
-        Assert(pageLimit.Value == "20" && byKey["CefMaxActivePages"].Value == "20", "default page limits");
+        Assert(pageLimit.Value == "20" && byKey["CefMaxActivePages"].Value == "500", "default page limits");
         pageLimit.Value = "21";
         Assert(pageLimit.Error != null, "process limit must not exceed 20");
         pageLimit.Value = "1";
@@ -247,8 +325,19 @@ internal static class Program
         byKey["MultipleInterval"].Value = "125";
         byKey["UpdateApiUrl"].Value = "https://example.invalid/update";
         options.Save();
-        var loaded = new AdvancedSettings(new SettingsStore(Path.Combine(folder, "appSetting.json")), config);
+        var settingsFile = Path.Combine(folder, "appSetting.json");
+        var saved = new SettingsStore(settingsFile);
+        Assert(saved.Current.EnableSharedCache && !saved.Current.EnableCache, "shared mode must disable local cache");
+        var loaded = new AdvancedSettings(saved, config);
         Assert(loaded.UvInterval == 2375 && loaded.Options.All(o => o.Value == byKey[o.Key].Value && o.Error == null), "option round trip");
+        var home = new SettingsViewModel(store, new RunLog());
+        home.EnableCache = true;
+        var local = new SettingsStore(settingsFile);
+        Assert(local.Current.EnableCache && !local.Current.EnableSharedCache &&
+            !new AdvancedSettings(local, config).Options.Single(o => o.Key == "EnableSharedCache").Enabled,
+            "local mode must disable shared cache after reload");
+        home.EnableCache = false;
+        Assert(!store.Current.EnableCache && !store.Current.EnableSharedCache, "both caches may be off");
         Assert(File.ReadAllText(config).Contains("<!--keep-->") && File.ReadAllText(config).Contains("Future"), "unknown XML lost");
         Assert(!TaskRuntime.ValidJob(new JObject()) && !TaskRuntime.ValidJob(new JValue(42)) &&
             TaskRuntime.ValidJob(JObject.Parse("""{"title":"test","client":"7","uv":1}""")), "invalid jobs");
@@ -293,9 +382,15 @@ internal static class Program
         Assert(window.SettingsTabs.TabStripPlacement == Dock.Left, "tab placement");
         Assert(window.PageTitle.Text == (string)tabs[selected].Header, "page title out of sync");
         Assert(window.SettingsHost.Content == tabs[selected].Content, "wrong settings shown");
+        Assert(window.Toolbar.IsVisible && window.MetricCard.IsVisible == (selected == 0) &&
+            window.LogCard.IsVisible == (selected == 0), "only the task page should show task metrics and logs");
+        var content = (FrameworkElement)tabs[selected].Content;
+        var available = window.Toolbar.Parent as DockPanel;
+        Assert(Math.Abs(content.ActualHeight - (available.ActualHeight - window.Toolbar.ActualHeight -
+            window.SettingsHost.Margin.Top - window.SettingsHost.Margin.Bottom)) <= 2, "page must fill the area below the toolbar");
         Assert(window.RailLabelVisibility == (width < 854 ? Visibility.Collapsed : Visibility.Visible), "rail mode");
         var previousBottom = 0.0;
-        foreach (var tab in tabs)
+        foreach (var tab in tabs.Where(t => t.IsVisible))
         {
             var pos = tab.TranslatePoint(new Point(), window);
             Assert(pos.Y >= previousBottom && pos.X + tab.ActualWidth <= window.Rail.ActualWidth + 1, "tab outside rail");
@@ -365,14 +460,17 @@ internal static class Program
         }
     }
 
-    private static void Capture(Window window, string file)
+    private static void Capture(Window window, string file, bool settle = true)
     {
-        // 等待 Material 控件完成状态过渡再捕获。
-        var frame = new DispatcherFrame();
-        var delay = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(460) };
-        delay.Tick += (_, _) => { delay.Stop(); frame.Continue = false; };
-        delay.Start();
-        Dispatcher.PushFrame(frame);
+        // 使用预设统计数据时，在定时器刷新为真实服务状态之前截图。
+        if (settle)
+        {
+            var frame = new DispatcherFrame();
+            var delay = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(460) };
+            delay.Tick += (_, _) => { delay.Stop(); frame.Continue = false; };
+            delay.Start();
+            Dispatcher.PushFrame(frame);
+        }
         var visual = (FrameworkElement)VisualTreeHelper.GetChild(window, 0);
         var dpi = VisualTreeHelper.GetDpi(visual);
         var image = new RenderTargetBitmap((int)Math.Round(visual.ActualWidth * dpi.DpiScaleX),

@@ -47,7 +47,7 @@ internal partial class MainWindow : Window
         bool small = size.Width < 640 || size.Height < 580;
         Toolbar.Height = small ? 52 : 64;
         Toolbar.Padding = new Thickness(small ? 12 : 18, 0, small ? 12 : 18, 0);
-        Workspace.Margin = small ? new Thickness(10, 8, 10, 10) : new Thickness(16, 14, 16, 14);
+        SettingsHost.Margin = small ? new Thickness(10, 8, 10, 10) : new Thickness(16, 14, 16, 14);
         MetricCard.Padding = new Thickness(0, small ? 3 : 8, 0, small ? 3 : 8);
         MetricCard.Margin = new Thickness(0, 0, 0, small ? 8 : 12);
         bool twoRows = size.Width < 582;
@@ -92,12 +92,18 @@ internal partial class MainWindow : Window
         if (WindowSurface != null) WindowSurface.Margin = WindowWorkArea.GetInsets(this);
     }
 
+    private void CacheTabVisibilityChanged(object sender, DependencyPropertyChangedEventArgs e)
+    {
+        if (sender is System.Windows.Controls.TabItem { Visibility: Visibility.Collapsed, IsSelected: true })
+            SettingsTabs.SelectedIndex = 0;
+    }
+
     private void ResizeSettings(object sender, SizeChangedEventArgs e)
     {
         bool compact = e.NewSize.Height < 342;
         LogCard.Padding = new Thickness(16, compact ? 5 : 11, 16, compact ? 5 : 11);
         LogHeader.Margin = new Thickness(0, 0, 0, compact ? 3 : 9);
-        SettingsHost.MaxHeight = Math.Max(64, e.NewSize.Height - (compact ? 102 : 122));
+        TaskScroller.MaxHeight = Math.Max(64, e.NewSize.Height - (compact ? 102 : 122));
     }
 
     private void Refresh(object sender, EventArgs e) =>

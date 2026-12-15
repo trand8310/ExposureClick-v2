@@ -37,7 +37,7 @@
                 <ContentControl Style="{StaticResource Section}" Tag="Web" Content="浏览器选项"/>
                 <UniformGrid Rows="4" Height="156">
                     <CheckBox Style="{StaticResource SwitchRow}" Content="隐藏模式" IsChecked="{Binding Settings.IsHiddenMode}"/>
-                    <CheckBox Style="{StaticResource SwitchRow}" Content="开启缓存" IsChecked="{Binding Settings.EnableCache}"/>
+                    <CheckBox Style="{StaticResource SwitchRow}" Content="开启本地缓存" ToolTip="每个工作者使用自己的浏览器磁盘缓存。开启后自动关闭共享缓存，运行中切换将在下次开始时生效。" IsChecked="{Binding Settings.EnableCache}"/>
                     <CheckBox Style="{StaticResource SwitchRow}" Content="禁止加载图片" IsEnabled="False"/>
                     <CheckBox Style="{StaticResource SwitchRow}" Content="点击视频/广告" IsChecked="{Binding Settings.OnceClick}"/>
                 </UniformGrid>

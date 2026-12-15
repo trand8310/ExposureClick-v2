@@ -15,7 +15,7 @@ namespace CefClient.Handler
     /// 1. 拦截不允许的外部协议导航。
     /// 2. 可选收集所有 HTTP/HTTPS 请求的 Origin。
     /// 3. 线程安全。
-    /// 4. 不修改请求，不影响原生 HTTP Cache。
+    /// 4. 仅对可共享的静态资源查询本机缓存，未命中时使用原生网络栈。
     /// </summary>
     public sealed class ExternalProtocolRequestHandler : RequestHandler
     {
@@ -103,17 +103,21 @@ namespace CefClient.Handler
             string requestInitiator,
             ref bool disableDefaultHandling)
         {
-            if (!EnableOriginTracking)
-                return null;
-
-            // 记录请求 URL
-            if (request != null)
-                AddUrl(request.Url);
-
-            // 记录请求发起者 Origin
-            AddUrl(requestInitiator);
-
-            // 不禁用 Chromium 默认处理
+            if (EnableOriginTracking)
+            {
+                AddUrl(request?.Url);
+                AddUrl(requestInitiator);
+            }
+            if (!isNavigation && !isDownload)
+            {
+                try
+                {
+                    var handler = StaticResourceCache.Create(browser, frame, request, requestInitiator);
+                    if (handler != null) return handler;
+                }
+                catch (Exception ex) { System.Diagnostics.Trace.TraceWarning("共享缓存旁路: " + ex.Message); }
+            }
+            if (!EnableOriginTracking) return null;
             return _resourceHandler;
         }
 

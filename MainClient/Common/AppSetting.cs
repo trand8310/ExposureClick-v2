@@ -83,10 +83,35 @@ namespace MainClient.Common
         public int UsingDevIndex { get; set; }
         public bool CheckIp { get; set; }
         public bool OnceClick { get; set; }
-        /// <summary>
-        /// 开启缓存
-        /// </summary>
-        public bool EnableCache { get; set; }
+        // 保留原有 EnableCache 配置键，两个入口写入同一个模式，允许都关闭。
+        private enum CacheMode { Off, Local, Shared }
+        private CacheMode cacheMode;
+        public bool EnableCache
+        {
+            get => cacheMode == CacheMode.Local;
+            set
+            {
+                if (value) cacheMode = CacheMode.Local;
+                else if (EnableCache) cacheMode = CacheMode.Off;
+            }
+        }
+
+        public bool EnableSharedCache
+        {
+            get => cacheMode == CacheMode.Shared;
+            set
+            {
+                if (value) cacheMode = CacheMode.Shared;
+                else if (EnableSharedCache) cacheMode = CacheMode.Off;
+            }
+        }
+
+        public bool AllowSameCookieCache { get; set; }
+        public bool UseDefaultJsCacheDuration { get; set; } = true;
+        public int DefaultJsCacheMinutes { get; set; } = SharedCommunication.CacheProtocol.DefaultJsMinutes;
+
+        [Newtonsoft.Json.JsonConverter(typeof(Newtonsoft.Json.Converters.StringEnumConverter))]
+        public SharedCommunication.CacheTypes SharedCacheTypes { get; set; } = SharedCommunication.CacheTypes.All;
 
     }
 }

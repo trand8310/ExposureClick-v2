@@ -388,8 +388,8 @@ namespace MainClient.Common
         /// </summary>
         private sealed class DevicePool
         {
-            public ConcurrentQueue<JToken> Devices { get; } =
-                new ConcurrentQueue<JToken>();
+            // 只缓存已通过本批校验的设备。
+            public ConcurrentQueue<JObject> Devices { get; } = new();
 
             public SemaphoreSlim RefillLock { get; } =
                 new SemaphoreSlim(1, 1);
@@ -718,18 +718,41 @@ namespace MainClient.Common
         private async Task<(JObject Device, string Error)> GetDeviceFromPool(
             OSType os, DevicePool pool, string brand, CancellationToken token)
         {
-            if (pool.Devices.TryDequeue(out var device)) return ValidateDevice(device);
+            if (pool.Devices.TryDequeue(out var device)) return (device, null);
 
             await pool.RefillLock.WaitAsync(token);
             try
             {
-                if (pool.Devices.TryDequeue(out device)) return ValidateDevice(device);
-                var (items, error) = await ReadDevicesAsync(os, brand, token);
-                if (error != null) return (null, error);
+                if (pool.Devices.TryDequeue(out device)) return (device, null);
+                // 同一 UV 使用同一设备池。整批不合格才补下一批，避免重复计算品牌配额。
+                const int maxBatches = 3;
+                string rejected = null;
+                for (int batch = 0; batch < maxBatches; batch++)
+                {
+                    token.ThrowIfCancellationRequested();
+                    var (items, error) = await ReadDevicesAsync(os, brand, token);
+                    if (error != null) return (null, error);
 
-                // 首条留给本次请求，避免入队后被其他消费者抢走。
-                for (int i = 1; i < items.Count; i++) pool.Devices.Enqueue(items[i]);
-                return ValidateDevice(items[0]);
+                    // 第一条合格设备留给当前 UV，其余合格设备按顺序分给后续 UV。
+                    JObject first = null;
+                    string invalid = null;
+                    foreach (var item in items)
+                    {
+                        token.ThrowIfCancellationRequested();
+                        if (item is JObject candidate && MobileDeviceFilter.RejectionReason(os, candidate) is string reason)
+                        {
+                            rejected = reason;
+                            continue;
+                        }
+                        var result = ValidateDevice(item);
+                        if (result.Device == null) { invalid = result.Error; continue; }
+                        if (first == null) first = result.Device;
+                        else pool.Devices.Enqueue(result.Device);
+                    }
+                    if (first != null) return (first, null);
+                    if (invalid != null && rejected == null) return (null, invalid);
+                }
+                return (null, $"连续 {maxBatches} 批未取得合适的手机设备，最近过滤原因：{rejected}");
             }
             finally
             {

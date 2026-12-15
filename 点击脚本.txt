@@ -1,0 +1,165 @@
+
+
+
+alis = document.querySelectorAll("div[data-spmd] > img");
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+x = position.left;
+y = position.top;[x,y,width,height,a.getAttribute("href")];
+
+
+if(document.URL.indexOf('https://m.cdfgsanya.com/activity/4199/active-new.html') != -1){alis = document.querySelectorAll("div[onclick *= 'click']");i=Math.floor(Math.random()*Math.floor(alis.length-1));a=alis[i];console.log(i);target=a.childElementCount == 0 ? a:a.firstElementChild;target.scrollIntoView();target;width = target.offsetWidth;height = target.offsetHeight;position = target.getBoundingClientRect();x = position.left;y = position.top;[x,y,width,height,a.getAttribute('href')];}else{null;}
+
+
+
+
+alis = document.querySelectorAll("div[onclick]");
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+[position.left,position.top,width,height,"div[class='{selector}']",target.getAttribute("class")]
+
+
+
+alis = document.querySelectorAll("div[data-spmd] > img")
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+[position.left,position.top,width,height,"img[src='{selector}']",target.getAttribute("src")]
+
+
+
+
+
+alis = document.querySelectorAll(".recommendBox")
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+[position.left,position.top,width,height,"a[href='{selector}']",target.parentElement.getAttribute("href")]
+
+
+
+[].forEach.call(document.querySelectorAll(".content_new .sement_two"), function(e) {e.style.display='none';});
+alis = document.querySelectorAll(".content_new .pc_list_item")
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+[position.left,position.top,width,height,".content_new .pc_list_item:nth-child({selector})",i]
+
+
+
+
+alis = document.querySelectorAll(".rela img")
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+[position.left,position.top,width,height,".rela img:nth-child({selector})",i]
+
+
+<a href="https://m.cdfgsanya.com/wap/index.html#/tabs/index/productInfo?productId=401208&amp;goodsId=401209&amp;warehouseId=1&amp;zmsySubsiteId=1&amp;random=52678896964696897420" target="_blank"><img src="images/origins_02.jpg" alt="" class="desktop"></a>
+<a href="https://m.cdfgsanya.com/wap/index.html#/tabs/brands/productInfo?productId=408625&amp;goodsId=430281&amp;warehouseId=4&amp;zmsySubsiteId=5&amp;random=47144390407852254654" target="_blank"><img src="images/origins_04.jpg" alt="" class="desktop"></a>
+
+<a href="https://m.cdfgsanya.com/wap/index.html#/tabs/brands/productInfo?productId=312562&amp;goodsId=429306&amp;warehouseId=4&amp;zmsySubsiteId=5&amp;random=58095495209615888310" target="_blank"><img src="images/origins_09.jpg" alt="" class="desktop"></a>
+<a href="https://m.cdfgsanya.com/wap/index.html#/tabs/index/productInfo?productId=312562&amp;goodsId=312562&amp;warehouseId=1&amp;zmsySubsiteId=1&amp;random=56113420368365907187" target="_blank"><img src="images/origins_11.jpg" alt="" class="desktop"></a>
+
+
+alis = document.querySelectorAll("a>img[src*='origins_02.jpg'],a>img[src*='origins_09.jpg']");
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+[position.left,position.top,width,height,"document.querySelectorAll("a>img[src*='origins_02.jpg'],a>img[src*='origins_09.jpg']")[{selector}]",i]
+
+
+
+//播放MP4
+alis = document.querySelectorAll(".dplayer-play-icon");
+target=alis[0];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+[position.left,position.top,width,height,"document.querySelectorAll(\".dplayer-play-icon\")[{selector}]",0]
+
+
+document.querySelector(".dplayer-play-icon")
+
+
+
+
+//三亚
+alis = document.querySelectorAll("a>img[src*='origins_02.jpg'],a>img[src*='origins_09.jpg']");
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+[position.left,position.top,width,height,"document.querySelectorAll(\"a>img[src*='origins_02.jpg'],a>img[src*='origins_09.jpg']\")[{selector}]",i]
+
+
+
+
+//海口美兰
+alis = document.querySelectorAll("a>img[src*='origins_04.jpg'],a>img[src*='origins_11.jpg']");
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+[position.left,position.top,width,height,"document.querySelectorAll(\"a>img[src*='origins_04.jpg'],a>img[src*='origins_11.jpg']\")[{selector}]",i]
+
+
+
+
+
+
+
+alis = document.querySelectorAll("#js-switch-wrap iframe");
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+[position.left,position.top,width,height,"document.querySelectorAll(\"#js-switch-wrap iframe\")[{selector}]",i]
+
+
+(() => {
+alis = document.querySelectorAll(".image-box.clickable");
+i=Math.floor(Math.random()*Math.floor(alis.length-1));
+target=alis[i];
+target.scrollIntoView();
+width = target.offsetWidth;
+height = target.offsetHeight;
+position = target.getBoundingClientRect();
+return [position.left,position.top,width,height,"document.querySelectorAll(\".image-box.clickable\")[{selector}]",i]
+})();
+
+
+[500,100,0,0,"document.querySelectorAll(\"iframe\")[{selector}]",0]
+[500,390,0,0,"document.querySelectorAll(\"iframe\")[{selector}]",0]
+[500,650,0,0,"document.querySelectorAll(\"iframe\")[{selector}]",0]
+[1080,600,0,0,"document.querySelectorAll(\"iframe\")[{selector}]",0]

@@ -15,35 +15,52 @@ namespace MainClient.Services
 {
     internal sealed partial class TaskRuntime
     {
-        private void StartWatchdog()
+        private sealed class RestartPause
         {
-            int detected_lock = 0;
-            var watchdogToken = taskManager.Token;
+            internal readonly TaskCompletionSource Paused = new(TaskCreationOptions.RunContinuationsAsynchronously);
+            internal readonly TaskCompletionSource Resume = new(TaskCreationOptions.RunContinuationsAsynchronously);
+        }
 
-            var defends = Task.Factory.StartNew(async () =>
+        private void StartWatchdog() => TrackRunTask(Task.Run(() => WatchRunAsync(taskManager.Token)), "守护任务");
+
+        private async Task WatchRunAsync(CancellationToken token)
+        {
+            using var process = Process.GetCurrentProcess();
+            var interval = setting.MainResetInterval * 60 + Random.Shared.Next(-30, 30);
+            var nextAttempt = process.StartTime.AddSeconds(interval);
+            while (!token.IsCancellationRequested && !applicationstop)
             {
-                int appRandomSeek = setting.MainResetInterval * 60 + new Random(Guid.NewGuid().GetHashCode()).Next(-30, 30);
-                while (!watchdogToken.IsCancellationRequested && !applicationstop)
+                if (setting.MainResetInterval > 0 && DateTime.Now >= nextAttempt)
                 {
-                    using var process = Process.GetCurrentProcess();
-                    var totalSeconds = (int)(((TimeSpan)(System.DateTime.Now - process.StartTime)).TotalSeconds);
-                    if (setting.MainResetInterval > 0 && totalSeconds > appRandomSeek)
-                    {
-                        applicationrestart = true;
-                        LogWriteLine("将重启应用程序");
-                        detected_lock = 1;
-                        break;
-                    }
-                    CommonHelper.ClearErrorMsgDialog("CefClient.exe - 应用程序错误");
-                    CommonHelper.ClearErrorMsgDialog("CefSharp.BrowserSubprocess.exe - 应用程序错误");
-                    await Task.Delay(1000, watchdogToken);
+                    if (await TryRestartAsync(token)) return;
+                    nextAttempt = DateTime.Now.AddMinutes(1);
                 }
+                CommonHelper.ClearErrorMsgDialog("CefClient.exe - 应用程序错误");
+                CommonHelper.ClearErrorMsgDialog("CefSharp.BrowserSubprocess.exe - 应用程序错误");
+                await Task.Delay(1000, token);
+            }
+        }
 
-                // A user stop is not an automatic restart. Exit the watchdog
-                // instead of spinning on the cancelled token or restarting.
-                if (watchdogToken.IsCancellationRequested || applicationstop || !applicationrestart)
-                    return;
-
+        private async Task<bool> TryRestartAsync(CancellationToken token)
+        {
+            var grace = TimeSpan.FromSeconds(RuntimeOptions.Read("MainRestartGraceSeconds", 120, 86400));
+            var pause = new RestartPause();
+            lock (handoffGate)
+            {
+                token.ThrowIfCancellationRequested();
+                applicationrestart = true;
+                restartPause = pause;
+                pollWait?.Release();
+                pollWait = null;
+            }
+            LogWriteLine("准备重启，等待当前批次入队");
+            using var alerts = CancellationTokenSource.CreateLinkedTokenSource(token);
+            var watchdogToken = alerts.Token;
+            bool restarting = false;
+            string phase = "生产者暂停";
+            try
+            {
+                int detected_lock = 0;
                 if (setting.SendSms)
                 {
                     _ = Task.Run(async () =>
@@ -67,36 +84,29 @@ namespace MainClient.Services
                     });
                 }
 
-                // 生产者可能已取到一整批任务且被有界队列阻塞；保持消费者运行直到整批入队。
-                await producerFinished.Task;
-                string handoffToken = Guid.NewGuid().ToString("N");
-                RestartHandoff handoff;
-                try
-                {
-                    lock (handoffGate)
-                    {
-                        handoff = RestartHandoff.Create(handoffToken, taskOfList.ToArray());
-                        handoffPaused = true;
-                    }
-                }
-                catch (Exception ex)
-                {
-                    logger.Error(ex, "保存自动重启交接失败，取消本次重启并恢复获取任务");
-                    applicationrestart = false;
-                    producerFinished = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
-                    var resumedProducer = Task.Run(() => ProduceTasksAsync(taskOfList, watchdogToken));
-                    _ = resumedProducer.ContinueWith(t => logger.Error(t.Exception, "恢复任务生产者失败"), TaskContinuationOptions.OnlyOnFaulted);
-                    return;
-                }
-                logger.Information("自动重启交接已保存，等待已领取任务及页面结束，队列任务={Count}", taskOfList.Count);
+                await pause.Paused.Task.WaitAsync(grace, token);
+                lock (handoffGate) handoffPaused = true;
+
+                phase = "已领取任务和页面结束";
+                var draining = Stopwatch.StartNew();
                 while (Volatile.Read(ref activeJobs) > 0 || processOfList.Values.Any(x => !x.Pending.IsEmpty))
-                    await Task.Delay(200, watchdogToken);
-                if (applicationstop || watchdogToken.IsCancellationRequested) return;
+                {
+                    if (draining.Elapsed >= grace) throw new TimeoutException();
+                    await Task.Delay(200, token);
+                }
+                token.ThrowIfCancellationRequested();
+                var handoffToken = Guid.NewGuid().ToString("N");
+                var handoff = RestartHandoff.Create(handoffToken, taskOfList.ToArray());
+                logger.Information("自动重启交接已保存，队列任务={Count}", taskOfList.Count);
                 StopOwnedProcesses();
-                processOfList.Clear();
+                var launched = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
                 post(() =>
                 {
-                    if (applicationstop || watchdogToken.IsCancellationRequested || !applicationrestart) return;
+                    if (applicationstop || token.IsCancellationRequested || !applicationrestart)
+                    {
+                        launched.TrySetResult(false);
+                        return;
+                    }
                     try
                     {
                         using var next = Process.Start(new ProcessStartInfo(ClientPaths.ExecutablePath, "restart handoff=" + handoffToken)
@@ -104,18 +114,46 @@ namespace MainClient.Services
                             WorkingDirectory = AppContext.BaseDirectory
                         });
                         if (next == null) throw new InvalidOperationException("无法启动新实例");
+                        launched.TrySetResult(true);
                         RestartRequested?.Invoke();
                     }
                     catch (Exception ex)
                     {
-                        logger.Error(ex, "启动新实例失败，交接文件已保留");
-                        LogWriteLine("重启失败，停止后重新开始可恢复交接任务");
-                        restartHandoffToken = handoffToken;
-                        applicationrestart = false;
+                        logger.Error(ex, "启动新实例失败");
+                        launched.TrySetResult(false);
                     }
                 });
-            }, watchdogToken, TaskCreationOptions.LongRunning, TaskScheduler.Default).Unwrap();
-            TrackRunTask(defends, "守护任务");
+                restarting = await launched.Task.WaitAsync(token);
+                if (!restarting) handoff.Discard();
+                return restarting;
+            }
+            catch (OperationCanceledException) when (token.IsCancellationRequested) { throw; }
+            catch (TimeoutException)
+            {
+                logger.Warning("自动重启等待{Phase}超过 {Grace} 秒，恢复原队列", phase, grace.TotalSeconds);
+                LogWriteLine($"重启等待{phase}超时，继续运行，一分钟后再试");
+                return false;
+            }
+            catch (Exception ex)
+            {
+                logger.Error(ex, "自动重启失败，恢复原队列");
+                LogWriteLine("自动重启失败，继续运行，一分钟后再试");
+                return false;
+            }
+            finally
+            {
+                alerts.Cancel();
+                if (!restarting)
+                {
+                    lock (handoffGate)
+                    {
+                        handoffPaused = false;
+                        restartPause = null;
+                        applicationrestart = false;
+                        pause.Resume.TrySetResult();
+                    }
+                }
+            }
         }
     }
 }

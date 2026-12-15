@@ -22,16 +22,11 @@
                         <TextBlock Style="{StaticResource Unit}" Text="毫秒"/>
                     </DockPanel>
                     <DockPanel Style="{StaticResource Field}">
-                        <TextBlock Style="{StaticResource Caption}" Text="UV 间隔" Width="64"/>
-                        <ui:NumberBox Value="{Binding Settings.UVInterval}" Minimum="100" Maximum="99999"/>
-                        <TextBlock Style="{StaticResource Unit}" Text="毫秒"/>
-                    </DockPanel>
-                    <DockPanel Style="{StaticResource Field}">
-                        <TextBlock Style="{StaticResource Caption}" Text="并发数量"/>
+                        <TextBlock Style="{StaticResource Caption}" Text="并发数量" Width="64"/>
                         <ui:NumberBox Value="{Binding Settings.MaxParallel}" Minimum="1" Width="66"/>
                     </DockPanel>
                     <DockPanel Style="{StaticResource Field}">
-                        <TextBlock Style="{StaticResource Caption}" Text="任务倍速" Width="64"/>
+                        <TextBlock Style="{StaticResource Caption}" Text="任务倍速"/>
                         <ui:NumberBox Value="{Binding Settings.Multiple}" Width="66"/>
                     </DockPanel>
                 </WrapPanel>

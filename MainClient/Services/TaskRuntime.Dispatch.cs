@@ -20,7 +20,19 @@ namespace MainClient.Services
 {
     internal sealed partial class TaskRuntime
     {
+        private sealed class ProcessTerminationException(string message) : InvalidOperationException(message);
         private static readonly char[] delimiters = { '\r', '\n' };
+        private bool PrepareCache(ProcessItem client, string taskId, int processIndex, int uv)
+        {
+            if (!setting.EnableCache) return false;
+            if (!client.TryReserveCache(taskId, uv, out var needsCleanup)) return false;
+            if (!needsCleanup) return true;
+            var path = Path.Combine(AppContext.BaseDirectory, "User Data", processIndex.ToString(), $"s{uv}");
+            var result = CefStartupStorageCleaner.CleanDirectory(path);
+            if (!result.Success) throw new IOException(string.Join(Environment.NewLine, result.Errors));
+            return true;
+        }
+
         private async Task WatchBrowserStartupAsync(Process process, ProcessItem client, string clientId, string taskId, BrowserStartupLease lease, CancellationToken token)
         {
             try
@@ -53,6 +65,19 @@ namespace MainClient.Services
         private async Task ConsumeTasksAsync(int index, BlockingCollection<JToken> queue, CancellationToken token)
         {
             var processIndex = Convert.ToInt32(index);
+            // 旧配置缺少开关时也等待任务结束，只有明确配置为 false 才提前取下一条。
+            var waitForTaskCompletion = !bool.TryParse(System.Configuration.ConfigurationManager.AppSettings["WaitForTaskCompletion"],
+                out var configuredWait) || configuredWait;
+            bool.TryParse(System.Configuration.ConfigurationManager.AppSettings["WaitForUvCompletion"],
+                out var waitForUvCompletion);
+            var uvInterval = setting.UVInterval;
+            var maxPages = RuntimeOptions.Read("CefMaxPagesPerProcess", RuntimeOptions.MaxPagesPerProcess, RuntimeOptions.MaxPagesPerProcess);
+            if (index == 1)
+            {
+                var taskMode = waitForTaskCompletion ? "任务结束后取下一条" : "投递完取下一条";
+                var uvMode = waitForUvCompletion ? "前一个 UV 结束后继续" : $"UV 执行间隔 {uvInterval} 毫秒";
+                LogWriteLine($"本轮设置：{taskMode}，{uvMode}，每进程最多 {maxPages} 页");
+            }
             int jobTimeRandomSeed = setting.SubResetInterval * 60 + new Random(Guid.NewGuid().GetHashCode()).Next(-30, 30);
 
             bool jobFirst = true;
@@ -63,6 +88,9 @@ namespace MainClient.Services
             int idleSeconds, stalledSeconds;
             if (!int.TryParse(System.Configuration.ConfigurationManager.AppSettings["CefIdleTimeoutSeconds"], out idleSeconds) || idleSeconds < 0) idleSeconds = 300;
             if (!int.TryParse(System.Configuration.ConfigurationManager.AppSettings["CefQueueStallTimeoutSeconds"], out stalledSeconds) || stalledSeconds < 0) stalledSeconds = 180;
+            int pageTimeout = RuntimeOptions.Read("CefPageTimeoutSeconds", 600, 86400);
+            int consentTimeout = RuntimeOptions.Read("CefConsentTimeoutSeconds", 30, 3600);
+            var hardLimit = TimeSpan.FromSeconds(pageTimeout + 15);
             long lastProgress = Stopwatch.GetTimestamp();
             long idleSince = 0;
             using (var watchdogStop = CancellationTokenSource.CreateLinkedTokenSource(token))
@@ -75,21 +103,26 @@ namespace MainClient.Services
                         try { await Task.Delay(1000, watchdogStop.Token); }
                         catch (OperationCanceledException) { break; }
                         var now = Stopwatch.GetTimestamp();
+                        // 队列为空或正在交接时也要回收超时且无法自行关闭的页面。
+                        var watchedProcess = process;
+                        var watchedClient = client;
+                        try
+                        {
+                            if (watchedProcess != null && watchedClient != null &&
+                                watchedClient.HasOverduePage(hardLimit) &&
+                                watchedClient.Terminate(watchedProcess, "页面超时且未返回终态"))
+                                logger.Warning("页面超过总期限和关闭宽限期，结束 CefClient 进程={ProcessId} 未结束任务={Pending}",
+                                    watchedClient.ProcessId, watchedClient.Pending.Count);
+                        }
+                        catch (Exception ex) { logger.Warning(ex, "回收超时页面失败 消费者={Consumer}", processIndex); }
                         if (applicationrestart || queue.Count == 0) { backlogSince = 0; continue; }
                         if (backlogSince == 0) backlogSince = now;
                         var progress = Interlocked.Read(ref lastProgress);
                         if (stalledSeconds == 0 || (now - Math.Max(backlogSince, progress)) / (double)Stopwatch.Frequency < stalledSeconds) continue;
-                        var watchedProcess = process;
-                        var watchedClient = client;
-                        if (watchedProcess == null || watchedClient == null) continue;
-                        try
-                        {
-                            if (watchedClient.ProcessId != watchedProcess.Id || watchedProcess.HasExited) continue;
-                            if (watchedClient.Terminate(watchedProcess, "队列积压且长时间未消费任务"))
-                                logger.Warning("队列持续积压且消费者长时间没有进展，结束 CefClient 消费者={Consumer} 进程={ProcessId} 未结束任务={Pending}", processIndex, watchedProcess.Id, watchedClient.Pending.Count);
-                            backlogSince = now;
-                        }
-                        catch (Exception ex) { logger.Warning(ex, "结束消费停滞的 CefClient 失败 消费者={Consumer}", processIndex); backlogSince = now; }
+                        // 排队可能是正常等待页面名额、设备或初始化。积压只告警，超时由各阶段独立处理。
+                        logger.Warning("队列持续积压 消费者={Consumer} 队列={Count} 未结束页面={Pending} 全局剩余名额={Free}",
+                            processIndex, queue.Count, watchedClient?.Pending.Count ?? 0, globalPageSlots.CurrentCount);
+                        backlogSince = now;
                     }
                 });
                 try
@@ -135,14 +168,11 @@ namespace MainClient.Services
                                 else idleSince = 0;
                                 continue;
                             }
-                            // 显示模式只在有下一条任务时重建进程。
-                            if (!setting.IsHiddenMode)
-                            {
-                                process = null;
-                                client = null;
-                                jobFirst = true;
-                                continue;
-                            }
+                            // 两种模式都只在下一条任务到达时重建已退出的进程。
+                            process = null;
+                            client = null;
+                            jobFirst = true;
+                            continue;
                         }
                     retry_unsent:
                         if (job != null) { Interlocked.Exchange(ref lastProgress, Stopwatch.GetTimestamp()); idleSince = 0; }
@@ -150,6 +180,7 @@ namespace MainClient.Services
                         var workToken = token;
                         bool sentAny = false;
                         bool retryUnsent = false;
+                        bool handlingJob = false;
                         try
                         {
                             if (job != null && restoredIds.ContainsKey((string)job["__restart_id"]) && !RestartHandoff.IsCurrentHour(job, DateTime.Now))
@@ -171,9 +202,7 @@ namespace MainClient.Services
                                 currentClientId = clientId;
                                 var destFileName = Path.Combine(AppContext.BaseDirectory, "CefClient", "CefClient.exe");
                                 if (!System.IO.File.Exists(destFileName)) throw new FileNotFoundException("找不到 CefClient 程序", destFileName);
-                                int maxPages;
-                                if (!int.TryParse(System.Configuration.ConfigurationManager.AppSettings["CefMaxPagesPerProcess"], out maxPages) || maxPages < 0) maxPages = 0;
-                                client = new ProcessItem { ProcessId = 0, ClientWindowHandle = IntPtr.Zero, ProcessPath = destFileName, time = DateTime.Now, PageSlots = maxPages > 0 ? new SemaphoreSlim(maxPages, maxPages) : null };
+                                client = new ProcessItem { ProcessId = 0, ClientWindowHandle = IntPtr.Zero, ProcessPath = destFileName, time = DateTime.Now, GlobalPageSlots = globalPageSlots, PageSlots = new SemaphoreSlim(maxPages, maxPages) };
                                 process = null;
                                 processOfList.TryAdd(clientId, client);
                                 while (process == null && !token.IsCancellationRequested)
@@ -224,26 +253,22 @@ namespace MainClient.Services
                                 await Task.Delay(new Random().Next(500, 1000), token);
                             }
 
-                            // 空闲时重建完成后继续等待；取到的任务在重建时保留。
-                            if (job == null) continue;
                             if (process.HasExited) { jobFirst = true; goto retry_start; }
 
-                            if (!setting.IsHiddenMode)
-                            {
-                                dispatchOwner = client;
-                                workToken = client.BeginVisibleJob(token);
-                            }
+                            // 两种模式都要中断旧进程上的等待。只有未进入跨进程发送的任务才能重试。
+                            dispatchOwner = client;
+                            workToken = client.BeginDispatch(token);
 
                             bool ProcessExited()
                             {
                                 if (!process.HasExited) return false;
-                                // HasExited 可能早于另一个线程上的 Exited 回调。
-                                if (dispatchOwner != null && ShouldContinueAfterExit(client, queue)) client.InterruptVisibleJob();
+                                client.InterruptDispatch();
                                 return true;
                             }
 
+                            handlingJob = true;
                             var task = job as JObject;
-                            if (dispatchOwner != null && ProcessExited()) workToken.ThrowIfCancellationRequested();
+                            if (ProcessExited()) workToken.ThrowIfCancellationRequested();
                             var title = task["title"].ToString();
                             var device_brands = task["device_brands"]?.ToString();
                             bool huichuanip = task["huichuanip"]?.ToString().Equals("on") ?? false;
@@ -381,7 +406,7 @@ namespace MainClient.Services
                             var uadict = new Dictionary<int, int>();
                             foreach (var ua in clients)
                             {
-                                uadict.Add(Convert.ToInt32(ua), 0);
+                                uadict.TryAdd(Convert.ToInt32(ua), 0);
                             }
                             List<string> urls = new List<string>();
                             List<string> referers = new List<string>();
@@ -421,22 +446,12 @@ namespace MainClient.Services
                             {
                                 for (int uv = 1; uv <= totalUv; uv++)
                                 {
+                                    workToken.ThrowIfCancellationRequested();
                                     if (restoredIds.ContainsKey((string)job["__restart_id"]) && !RestartHandoff.IsCurrentHour(job, DateTime.Now))
                                     {
                                         logger.Information("自动重启恢复任务已跨小时，停止投递 TaskId={TaskId}", task["id"]?.ToString());
                                         break;
                                     }
-                                    if (setting.EnableCache)
-                                    {
-                                        var uvCachePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "User Data", $"{processIndex}", $"s{uv}");
-                                        var result = CefStartupStorageCleaner.CleanDirectory(uvCachePath);
-                                        if (!result.Success)
-                                        {
-                                            LogWriteLine(string.Join(Environment.NewLine, result.Errors));
-                                            throw new InvalidOperationException(string.Join(Environment.NewLine, result.Errors));
-                                        }
-                                    }
-
                                     if ((proxyGroup != null && proxyGroup.IsStopped) || (proxyDeadlineTimestamp > 0 && Stopwatch.GetTimestamp() >= proxyDeadlineTimestamp))
                                     {
                                         LogWriteLine($"任务[{task["id"]}]代理IP已失效或超过有效时长 {setting.IpValiditySeconds} 秒，停止后续UV投递");
@@ -557,7 +572,8 @@ namespace MainClient.Services
                                     args["os"] = (int)os;
                                     args["uv"] = uv;
                                     args["consumer_id"] = processIndex;
-                                    args["enableCache"] = setting.EnableCache;
+                                    args["pageTimeoutSeconds"] = pageTimeout;
+                                    args["consentTimeoutSeconds"] = consentTimeout;
 
                                     var pageWaitWatch = Stopwatch.StartNew();
                                     var gateWaitWatch = new Stopwatch();
@@ -573,11 +589,12 @@ namespace MainClient.Services
                                         }
                                         try
                                         {
-                                            if (client.PageSlots != null) { await client.PageSlots.WaitAsync(waitCancellation.Token); pageSlotAcquired = true; }
+                                            await client.AcquirePageAsync(waitCancellation.Token);
+                                            pageSlotAcquired = true;
                                             pageWaitWatch.Stop();
                                             if (ProcessExited())
                                             {
-                                                if (pageSlotAcquired) client.PageSlots.Release();
+                                                if (pageSlotAcquired) client.ReleasePage();
                                                 jobFirst = true;
                                                 break;
                                             }
@@ -589,55 +606,52 @@ namespace MainClient.Services
                                         catch (OperationCanceledException) when (!workToken.IsCancellationRequested && ((proxyGroup != null && proxyGroup.IsStopped) || proxyDeadlineTimestamp > 0))
                                         {
                                             if (startupLease != null) startupLease.Dispose();
-                                            if (pageSlotAcquired) client.PageSlots.Release();
+                                            if (pageSlotAcquired) client.ReleasePage();
                                             LogWriteLine($"任务[{task["id"]}]代理IP已过期，停止后续UV投递");
                                             break;
                                         }
                                         catch
                                         {
                                             if (startupLease != null) startupLease.Dispose();
-                                            if (pageSlotAcquired) client.PageSlots.Release();
+                                            if (pageSlotAcquired) client.ReleasePage();
                                             throw;
                                         }
                                     }
                                     if (ProcessExited())
                                     {
                                         if (startupLease != null) startupLease.Dispose();
-                                        if (pageSlotAcquired) client.PageSlots.Release();
+                                        if (pageSlotAcquired) client.ReleasePage();
                                         jobFirst = true;
                                         break;
                                     }
                                     if (proxyDeadlineTimestamp > 0 && Stopwatch.GetTimestamp() >= proxyDeadlineTimestamp)
                                     {
                                         if (startupLease != null) startupLease.Dispose();
-                                        if (pageSlotAcquired) client.PageSlots.Release();
+                                        if (pageSlotAcquired) client.ReleasePage();
                                         LogWriteLine($"任务[{task["id"]}]代理IP已过期，停止后续UV投递");
                                         break;
                                     }
                                     if (restoredIds.ContainsKey((string)job["__restart_id"]) && !RestartHandoff.IsCurrentHour(job, DateTime.Now))
                                     {
                                         if (startupLease != null) startupLease.Dispose();
-                                        if (pageSlotAcquired) client.PageSlots.Release();
+                                        if (pageSlotAcquired) client.ReleasePage();
                                         break;
                                     }
                                     var taskId = Guid.NewGuid().ToString("N");
                                     if (!client.RegisterProxyTask(taskId, proxyGroup))
                                     {
                                         if (startupLease != null) startupLease.Dispose();
-                                        if (pageSlotAcquired) client.PageSlots.Release();
+                                        if (pageSlotAcquired) client.ReleasePage();
                                         break;
                                     }
                                     var acknowledgement = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
                                     client.MarkStartup(taskId, pageWaitWatch.Elapsed.TotalMilliseconds, gateWaitWatch.Elapsed.TotalMilliseconds);
                                     client.Pending.TryAdd(taskId, acknowledgement);
-                                    if (startupLease != null)
+                                    if (!client.TrackStartup(taskId, startupLease))
                                     {
-                                        if (!client.TrackStartup(taskId, startupLease))
-                                        {
-                                            startupLease.Dispose();
-                                            client.Complete(taskId, false, true);
-                                            throw new InvalidOperationException("无法登记浏览器初始化槽位。");
-                                        }
+                                        startupLease.Dispose();
+                                        client.Complete(taskId, false, true);
+                                        throw new InvalidOperationException("无法登记浏览器初始化槽位。");
                                     }
                                     // 退出与登记可能并发；再次检查，确保不会遗留等待项。
                                     if (ProcessExited())
@@ -646,12 +660,28 @@ namespace MainClient.Services
                                         jobFirst = true;
                                         break;
                                     }
-                                    dispatchOwner?.TrackVisiblePage(taskId);
-                                    if (startupLease != null) _ = WatchBrowserStartupAsync(process, client, currentClientId, taskId, startupLease, token);
+                                    try
+                                    {
+                                        args["enableCache"] = PrepareCache(client, taskId, processIndex, uv);
+                                    }
+                                    catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+                                    {
+                                        client.QuarantineCache(taskId);
+                                        logger.Warning(ex, "缓存目录清理失败，本进程隔离该目录并改用内存缓存 UV={Uv}", uv);
+                                        LogWriteLine($"缓存目录清理失败，UV {uv} 改用内存缓存");
+                                        args["enableCache"] = false;
+                                    }
+                                    catch
+                                    {
+                                        client.Complete(taskId, false, true);
+                                        throw;
+                                    }
+                                    dispatchOwner.TrackDispatchPage(taskId);
+                                    _ = WatchBrowserStartupAsync(process, client, currentClientId, taskId, startupLease, token);
                                     var dispatchWatch = Stopwatch.StartNew();
                                     var sentResult = await Task.Run(() =>
                                     {
-                                        if (workToken.IsCancellationRequested || (proxyGroup != null && proxyGroup.IsStopped) ||
+                                        if (ProcessExited() || workToken.IsCancellationRequested || (proxyGroup != null && proxyGroup.IsStopped) ||
                                             (proxyDeadlineTimestamp > 0 && Stopwatch.GetTimestamp() >= proxyDeadlineTimestamp)) return (CopyDataSendResult?)null;
                                         // 进入跨进程发送后无法证明对方没有接收，此后不再重发本条任务。
                                         sentAny = true;
@@ -699,7 +729,7 @@ namespace MainClient.Services
                                         {
                                             var exitDeadline = DateTime.UtcNow.AddSeconds(5);
                                             while (!process.HasExited && DateTime.UtcNow < exitDeadline) await Task.Delay(100, workToken);
-                                            if (!process.HasExited) throw new InvalidOperationException("无法结束状态不明的 CefClient，停止该消费者以避免重复进程。");
+                                            if (!process.HasExited) throw new ProcessTerminationException("无法结束状态不明的 CefClient，停止该消费者以避免重复进程。");
                                         }
                                         FailProcessTasks(client);
                                         jobFirst = true;
@@ -724,9 +754,15 @@ namespace MainClient.Services
 
                                     LogWriteLine($"提交任务[{task["id"]}]:{task["title"]},process=[{processIndex}],{(string.IsNullOrWhiteSpace(proxy_server) ? "no_proxy" : proxy_server)},{click_jump},{uv}/{totalUv}");
 
-                                    if (totalUv > 1)
+                                    // 最后一个 UV 之后由任务级开关决定是否等待，任务间隔在循环外统一处理。
+                                    if (uv == totalUv) break;
+                                    if (waitForUvCompletion)
                                     {
-                                        var delayMs = setting.UVInterval;
+                                        await dispatchOwner.WaitForDispatchCompletionAsync(workToken);
+                                    }
+                                    else
+                                    {
+                                        var delayMs = uvInterval;
                                         if (proxyDeadlineTimestamp > 0)
                                         {
                                             var remainingMs = (proxyDeadlineTimestamp - Stopwatch.GetTimestamp()) * 1000d / Stopwatch.Frequency;
@@ -743,7 +779,8 @@ namespace MainClient.Services
                             }
                             finally { if (proxyGroup != null) proxyGroup.EndDispatch(); }
 
-                            await Task.Delay(setting.UVInterval, workToken);
+                            workToken.ThrowIfCancellationRequested();
+                            if (!waitForUvCompletion) await Task.Delay(uvInterval, workToken);
 
                             if (job != null && restoredIds.ContainsKey((string)job["__restart_id"]))
                             {
@@ -756,6 +793,7 @@ namespace MainClient.Services
                                 }
                                 else logger.Warning("恢复任务执行期间进程退出，保留交接记录以便排查 TaskId={TaskId}", task["id"]?.ToString());
                             }
+                            handlingJob = false;
                             #region 清理代码
                             if (!jobFirst && !applicationrestart)
                             {
@@ -784,14 +822,30 @@ namespace MainClient.Services
                         catch (OperationCanceledException) when (!token.IsCancellationRequested && workToken.IsCancellationRequested)
                         {
                             // 上一条任务占满页面时，下一条可能已出队但尚未发送。保留它及 activeJobs 计数。
-                            retryUnsent = !sentAny && !applicationstop && !shuttingDown && !applicationrestart;
+                            retryUnsent = !sentAny && !applicationstop && !shuttingDown;
+                        }
+                        catch (Exception ex) when (handlingJob && !token.IsCancellationRequested &&
+                            ex is not OutOfMemoryException && ex is not ProcessTerminationException)
+                        {
+                            // 输入、代理和统计接口失败只结束当前任务，已发送的页面按原协议等待终态。
+                            logger.Error(ex, "任务处理失败，继续下一条 TaskId={TaskId} 已尝试发送={Sent}", job["id"], sentAny);
+                            LogWriteLine($"任务[{job["id"]}]处理失败，继续下一条：{ex.Message}");
                         }
                         finally
                         {
-                            dispatchOwner?.EndVisibleJob();
-                            if (sentAny && workToken.IsCancellationRequested && !token.IsCancellationRequested)
-                                RequestNextTask(queue);
-                            if (job != null && !retryUnsent) Interlocked.Decrement(ref activeJobs);
+                            try
+                            {
+                                // 关闭一个窗口会取消当前投递，但其他已投递页面仍需等待。只有整轮停止才能跳过等待。
+                                if (waitForTaskCompletion && sentAny && !token.IsCancellationRequested)
+                                    await dispatchOwner.WaitForDispatchCompletionAsync(token);
+                            }
+                            finally
+                            {
+                                dispatchOwner?.EndDispatch();
+                                if (!setting.IsHiddenMode && sentAny && workToken.IsCancellationRequested && !token.IsCancellationRequested)
+                                    RequestNextTask(queue);
+                                if (job != null && !retryUnsent) Interlocked.Decrement(ref activeJobs);
+                            }
                         }
                         if (retryUnsent) goto retry_unsent;
                     }

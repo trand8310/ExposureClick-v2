@@ -20,14 +20,18 @@ namespace MainClient.Common
         }
         public async Task<BrowserStartupLease> AcquireAsync(CancellationToken token)
         {
-            if (slots == null) return null;
-            Interlocked.Increment(ref waiting);
-            try { await slots.WaitAsync(token).ConfigureAwait(false); }
-            finally { Interlocked.Decrement(ref waiting); }
+            // 不限并发时仍要跟踪 READY 和超时。
+            token.ThrowIfCancellationRequested();
+            if (slots != null)
+            {
+                Interlocked.Increment(ref waiting);
+                try { await slots.WaitAsync(token).ConfigureAwait(false); }
+                finally { Interlocked.Decrement(ref waiting); }
+            }
             Interlocked.Increment(ref active);
             return new BrowserStartupLease(this);
         }
-        internal void Release() { Interlocked.Decrement(ref active); slots.Release(); }
+        internal void Release() { Interlocked.Decrement(ref active); slots?.Release(); }
     }
     public sealed class BrowserStartupLease : IDisposable
     {

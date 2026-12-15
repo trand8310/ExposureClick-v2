@@ -24,38 +24,81 @@ internal static class VisibleExitTest
 
         var config = Path.ChangeExtension(exe, ".dll.config");
         var doc = XDocument.Load(config);
+        // 先验证随程序发布的配置会等待第一条任务结束，再关闭等待验证连续投递。
+        CheckAsync(exe, cef.FullName, waitingForSlot: true, timing: Timing.Wait).GetAwaiter().GetResult();
+        CheckAsync(exe, cef.FullName, waitingForSlot: true, timing: Timing.UvInterval).GetAwaiter().GetResult();
+        var wait = doc.Descendants("add").Single(x => (string)x.Attribute("key") == "WaitForTaskCompletion");
+        wait.SetAttributeValue("value", "false");
+        doc.Save(config);
+        CheckAsync(exe, cef.FullName, waitingForSlot: true, timing: Timing.Dispatch).GetAwaiter().GetResult();
+        var waitUv = doc.Descendants("add").Single(x => (string)x.Attribute("key") == "WaitForUvCompletion");
+        waitUv.SetAttributeValue("value", "true");
+        doc.Save(config);
+        CheckAsync(exe, cef.FullName, waitingForSlot: true, timing: Timing.UvSerial).GetAwaiter().GetResult();
+        waitUv.SetAttributeValue("value", "false");
         doc.Descendants("add").Single(x => (string)x.Attribute("key") == "CefMaxPagesPerProcess")
             .SetAttributeValue("value", "1");
         doc.Save(config);
+        CheckAsync(exe, cef.FullName, waitingForSlot: true, timing: Timing.OneSlot).GetAwaiter().GetResult();
         CheckAsync(exe, cef.FullName, waitingForSlot: false).GetAwaiter().GetResult();
         CheckAsync(exe, cef.FullName, waitingForSlot: true).GetAwaiter().GetResult();
+        doc.Descendants("add").Single(x => (string)x.Attribute("key") == "CefQueueStallTimeoutSeconds")
+            .SetAttributeValue("value", "1");
+        doc.Descendants("add").Single(x => (string)x.Attribute("key") == "CefPageTimeoutSeconds")
+            .SetAttributeValue("value", "6");
+        doc.Save(config);
+        CheckAsync(exe, cef.FullName, waitingForSlot: true, hidden: true).GetAwaiter().GetResult();
+
+        // 留足页面名额，确保是工作者等待终态，而非受页面限流阻塞。
+        doc.Descendants("add").Single(x => (string)x.Attribute("key") == "CefMaxPagesPerProcess")
+            .SetAttributeValue("value", "4");
+        wait.Remove(); // 模拟没有该开关的旧版配置，成功和失败都应在任务结束后继续。
+        doc.Save(config);
+        CheckAsync(exe, cef.FullName, waitingForSlot: true, hidden: true, waitForCompletion: true).GetAwaiter().GetResult();
     }
 
-    private static async Task CheckAsync(string exe, string cef, bool waitingForSlot)
+    private enum Timing { Wait, Dispatch, OneSlot, UvInterval, UvSerial }
+
+    private static async Task CheckAsync(string exe, string cef, bool waitingForSlot, bool hidden = false,
+        bool waitForCompletion = false, Timing? timing = null)
     {
         using var server = new TcpListener(IPAddress.Loopback, 0);
         server.Start();
         var origin = "http://127.0.0.1:" + ((IPEndPoint)server.LocalEndpoint).Port;
         var hits = new ConcurrentQueue<string>();
         int batches = 0, devices = 0;
-        object Job(int id) => new { id, title = "local-" + id, client = "7", uv = id == 1 && !waitingForSlot ? 2 : 1,
-            pv = 1, sleep = "100-101", url = origin + "/page" + id };
+        var clock = Stopwatch.StartNew();
+        var uvTiming = timing is Timing.UvInterval or Timing.UvSerial;
+        var deviceTimes = new ConcurrentQueue<long>();
+        var pageTimes = new ConcurrentQueue<long>();
+        object Job(int id) => new { id, title = "local-" + id, client = "7",
+            uv = id == 1 && uvTiming ? 3 : id == 1 && !waitingForSlot ? 2 : 1,
+            pv = 1, sleep = uvTiming ? "4-5" : timing != null ? "6-7" : waitForCompletion && id == 1 ? "3-4" : "100-101",
+            url = origin + "/page" + id };
         string Serve(string path)
         {
             if (path == "/task")
             {
                 var n = Interlocked.Increment(ref batches);
+                if (hidden)
+                    return JsonSerializer.Serialize(new { task = n == 1 ?
+                        new object[] { new { id = 0, client = "7", uv = 1 }, Job(1), Job(2), Job(3), Job(4) } : Array.Empty<object>() });
                 return JsonSerializer.Serialize(new { task = n switch {
                     1 => new[] { Job(1), Job(2) }, 2 => new[] { Job(3) }, 3 => new[] { Job(4) },
                     _ => Array.Empty<object>() } });
             }
             if (path == "/device")
             {
+                deviceTimes.Enqueue(clock.ElapsedMilliseconds);
                 Interlocked.Increment(ref devices);
                 return """{"data":[{"ua":"Mozilla/5.0 Windows","sw":640,"sh":480}]}""";
             }
-            if (path.StartsWith("/page", StringComparison.Ordinal)) hits.Enqueue(path);
-            return "<html><title>Local process test</title></html>";
+            if (path.StartsWith("/page", StringComparison.Ordinal))
+            {
+                if (!uvTiming || path == "/page1") pageTimes.Enqueue(clock.ElapsedMilliseconds);
+                hits.Enqueue(path);
+            }
+            return "<html><title>Local process test</title><script>localStorage.setItem('test','1')</script></html>";
         }
 
         using var stop = new CancellationTokenSource();
@@ -63,7 +106,9 @@ internal static class VisibleExitTest
         var root = Path.GetDirectoryName(exe);
         File.WriteAllText(Path.Combine(root, "appSetting.json"), JsonSerializer.Serialize(new {
             TaskApiUrl = origin + "/task", DevApiUrl = origin + "/device", UsingSystemDevs = true,
-            IsHiddenMode = false, GetTaskInterval = 60000, UVInterval = waitingForSlot ? 100 : 60000, MaxParallel = 1
+            IsHiddenMode = hidden, EnableCache = hidden, GetTaskInterval = 60000, MaxParallel = 1,
+            // 串行模式不应使用已禁用的间隔，包括最后一个 UV 与下一条任务之间。
+            UVInterval = timing == Timing.UvSerial ? 30000 : timing != null ? 1000 : waitingForSlot ? 100 : 60000
         }));
         using var main = Process.Start(new ProcessStartInfo(exe, "restart")
         { UseShellExecute = false, WorkingDirectory = root, WindowStyle = ProcessWindowStyle.Minimized });
@@ -82,14 +127,67 @@ internal static class VisibleExitTest
         try
         {
             await Until(() => hits.Contains("/page1"), "first page", 30);
+            if (timing != null)
+            {
+                using var worker = FindTestProcess(cef);
+                // 不等待任务结束时，最后一个 UV 和下一条任务可并发加载，HTTP 请求可能交换顺序。
+                await Until(() => hits.Contains("/page2") && (!uvTiming || hits.Count >= 4), "all submitted pages", 25);
+                var pages = pageTimes.ToArray();
+                var requests = deviceTimes.ToArray();
+                if (uvTiming)
+                {
+                    // 3 个 UV，页面各停留 4 秒。两组分别只开启任务等待或 UV 等待。
+                    var serial = timing == Timing.UvSerial;
+                    Console.WriteLine($"{timing}: page order {string.Join(", ", hits)}");
+                    if (worker.HasExited || requests.Length != 4 || pages.Length != 3 || hits.Count != 4 ||
+                        !hits.Take(serial ? 2 : 3).All(path => path == "/page1"))
+                        throw new Exception($"Lost or replayed UV: {timing}, devices={requests.Length}");
+                    var gaps = Enumerable.Range(1, 3).Select(i => requests[i] - pages[i - 1]).ToArray();
+                    Console.WriteLine($"{timing}: UV=3, next device after each page (ms): {string.Join(", ", gaps)}");
+                    if ((gaps[0] >= 4000) != serial || (gaps[1] >= 4000) != serial || (gaps[2] >= 4000) == serial ||
+                        (!serial && (requests[1] - requests[0] < 900 || requests[2] - requests[1] < 900)))
+                        throw new Exception($"UV and task wait modes are not independent: {timing}");
+                    return;
+                }
+                var deviceMs = requests[1] - pages[0];
+                var pageMs = pages[1] - pages[0];
+                Console.WriteLine($"{timing}: UV=1, PID={worker.Id}, second device {deviceMs} ms, second page {pageMs} ms after page 1.");
+                if (worker.HasExited || devices != 2 || !hits.SequenceEqual(new[] { "/page1", "/page2" }) ||
+                    (deviceMs >= 6000) != (timing == Timing.Wait) || (pageMs >= 6000) != (timing != Timing.Dispatch))
+                    throw new Exception($"Unexpected dispatch or page admission: {timing}");
+                return;
+            }
+            if (waitForCompletion)
+            {
+                using var worker = FindTestProcess(cef, hidden);
+                await Task.Delay(1200);
+                if (Volatile.Read(ref devices) != 1) throw new Exception("Next job started before success");
+                await Until(() => hits.Contains("/page2"), "worker resumed after success");
+                await Task.Delay(1200);
+                if (Volatile.Read(ref devices) != 2) throw new Exception("Next job started before timeout");
+                await Until(() => hits.Contains("/page3"), "worker resumed after failure");
+                if (worker.HasExited || !hits.SequenceEqual(new[] { "/page1", "/page2", "/page3" }))
+                    throw new Exception("Completion mode lost, replayed or overlapped a task");
+                Console.WriteLine("Worker waited before requesting the next device, resumed on success and timeout.");
+                return;
+            }
             if (waitingForSlot) await Until(() => Volatile.Read(ref devices) >= 2, "second task waiting for slot");
-            await Task.Delay(450);
-            using var first = FindTestProcess(cef);
+            using var first = FindTestProcess(cef, hidden);
+            await Task.Delay(hidden ? 2700 : 450);
+            if (first.HasExited) throw new Exception("Queue pressure killed a healthy process");
             var timer = Stopwatch.StartNew();
             first.Kill();
             await first.WaitForExitAsync().WaitAsync(TimeSpan.FromSeconds(5));
             await Until(() => hits.Contains("/page2"), "queued task after CefClient exit");
-            using var second = FindTestProcess(cef);
+            using var second = FindTestProcess(cef, hidden);
+            if (hidden)
+            {
+                await Until(() => hits.Contains("/page3"), "page timeout released slot", 20);
+                if (second.HasExited || !hits.SequenceEqual(new[] { "/page1", "/page2", "/page3" }))
+                    throw new Exception($"Hidden job lost or replayed: {string.Join(",", hits)}");
+                Console.WriteLine("Malformed task skipped, cache isolation, backlog, hidden recovery and page deadline passed.");
+                return;
+            }
             if (first.Id == second.Id || batches != 1) throw new Exception("Wrong process or redundant poll");
             Console.WriteLine($"Visible CefClient {first.Id} killed, queued page opened by {second.Id} in {timer.ElapsedMilliseconds} ms. Slot wait={waitingForSlot}");
             await Task.Delay(350);
@@ -127,14 +225,14 @@ internal static class VisibleExitTest
         }
     }
 
-    private static Process FindTestProcess(string cef)
+    private static Process FindTestProcess(string cef, bool hidden = false)
     {
         var path = Path.Combine(cef, "CefClient.exe");
         foreach (var process in Process.GetProcessesByName("CefClient"))
         {
             try
             {
-                if (process.MainWindowHandle != IntPtr.Zero &&
+                if ((hidden || process.MainWindowHandle != IntPtr.Zero) &&
                     string.Equals(process.MainModule?.FileName, path, StringComparison.OrdinalIgnoreCase)) return process;
             }
             catch (InvalidOperationException) { }

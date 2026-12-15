@@ -7,6 +7,7 @@ namespace MainClient.Services;
 
 internal sealed class SettingsStore
 {
+    internal const int DefaultUvInterval = 1000;
     private const string DefaultDeviceUrl = "http://117.21.200.18:9000/api/getdev.php";
     private readonly string path;
     public AppSetting Current { get; }
@@ -18,7 +19,7 @@ internal sealed class SettingsStore
         this.path = path;
         Current = new AppSetting
         {
-            GetTaskInterval = 1000, UVInterval = 1000, MaxParallel = 1, Multiple = 1,
+            GetTaskInterval = 1000, UVInterval = DefaultUvInterval, MaxParallel = 1, Multiple = 1,
             UsingDevIndex = 1, SendSmsTimeout = 5, TaskIdentify = "", TaskApiUrl = "", AllIpApiUrl = ""
         };
         // 缺失字段沿用默认值，解析失败交给入口报告，避免覆盖原文件。
@@ -39,6 +40,7 @@ internal sealed class SettingsStore
         s.GetTaskInterval = Math.Clamp(s.GetTaskInterval, 100, 60000);
         s.UVInterval = Math.Clamp(s.UVInterval, 100, 99999);
         s.Multiple = Math.Clamp(s.Multiple, 0, 100);
+        s.MultipleInterval = Math.Max(0, s.MultipleInterval);
         s.IpValiditySeconds = Math.Clamp(s.IpValiditySeconds, 0, 86400);
         s.MainResetInterval = Math.Clamp(s.MainResetInterval, 0, 1440);
         s.SubResetInterval = Math.Clamp(s.SubResetInterval, 0, 1440);

@@ -144,6 +144,8 @@ if (location.search === '?early') openPopup();
                     string bodyText = "<html><body>local fixture</body></html>", cookieHeader = "";
                     if (first != null && first.StartsWith("GET /consent-page?", StringComparison.Ordinal))
                         bodyText = ConsentPage;
+                    else if (first != null && first.StartsWith("GET /persistent-consent ", StringComparison.Ordinal))
+                        bodyText = "<button id='acceptCookies'>OK</button>";
                     else if (first != null && first.StartsWith("GET /consent-frame ", StringComparison.Ordinal))
                         bodyText = ConsentFramePage;
                     else if (first != null && first.StartsWith("GET /consent-result?", StringComparison.Ordinal))
@@ -241,6 +243,22 @@ if (location.search === '?early') openPopup();
                     Assert(Volatile.Read(ref randomLinkDestinations) == 2, "expected one link navigation per browser mode");
                     await TestCookieConsentAsync(hwnd, port, onceClick: false);
                     await TestCookieConsentAsync(hwnd, port, onceClick: true);
+                    var persistent = JsonConvert.SerializeObject(new
+                    {
+                        Msg = "LOAD", TaskId = "persistent",
+                        Data = new
+                        {
+                            task = new { sleep = "1", pv = 1, gdpr_delay = 500,
+                                gdpr_js = Uri.EscapeDataString("document.querySelector('#acceptCookies')") },
+                            dev = new { ua = "Mozilla/5.0 Windows", sw = 800, sh = 600 },
+                            os = 4, isHiddenMode = true, isProxyMode = false, onceClick = true, consentTimeoutSeconds = 4,
+                            url = new[] { "http://127.0.0.1:" + port + "/persistent-consent" }, referer = Array.Empty<string>()
+                        }
+                    });
+                    Assert(await Task.Run(() => CopyDataMessage.Send(hwnd, persistent)), "persistent dialog request");
+                    var timedOut = await WaitFor(m => (string)m["TaskId"] == "persistent" && (string)m["Status"] == "FAILED", 20000);
+                    Assert(((string)timedOut["Error"]).Contains("Cookie 弹窗等待关闭超过"), "wrong dialog failure");
+                    Console.WriteLine("Persistent cookie dialog closed at the consent deadline.");
                     var proxyGroupId = "proxy-group-" + Guid.NewGuid().ToString("N");
                     var sibling = JsonConvert.SerializeObject(new { Msg = "LOAD", TaskId = "proxy-sibling", Data = new { proxyGroupId = proxyGroupId, task = new { sleep = "100-101", pv = 1 }, dev = new { ua = "Mozilla/5.0 Windows", sw = 800, sh = 600 }, os = 4, isHiddenMode = true, isProxyMode = false, url = new[] { "http://127.0.0.1:" + port + "/page?sibling" }, referer = new string[0], onceClick = false, click_jump = false } });
                     Assert(await Task.Run(() => CopyDataMessage.Send(hwnd, sibling)), "proxy sibling LOAD delivery failed");

@@ -15,6 +15,7 @@ namespace MainClient.Services
 {
     internal sealed partial class TaskRuntime
     {
+        private SemaphoreSlim globalPageSlots;
         private BrowserStartupGate browserStartupGate = new BrowserStartupGate(0);
         private ConcurrentDictionary<string, ProcessItem> processOfList = new();
         private ConcurrentDictionary<int, Process> ownedProcesses = new ConcurrentDictionary<int, Process>();
@@ -113,7 +114,7 @@ namespace MainClient.Services
                     if (clientsInThisRun.TryRemove(clientId, out var value))
                     {
                         // 先中断投递，再归还名额，避免唤醒正在等待旧进程的下一条任务。
-                        if (resume && value.InterruptVisibleJob()) RequestNextTask(queue);
+                        if (value.InterruptDispatch() && resume) RequestNextTask(queue);
                         FailProcessTasks(value);
                     }
                     LogWriteLine(resume ? $"CefClient 进程 {exitedId} 已退出，继续下一条任务" : $"CefClient 进程 {exitedId} 已退出");

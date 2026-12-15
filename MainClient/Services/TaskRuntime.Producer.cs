@@ -30,69 +30,75 @@ namespace MainClient.Services
             }
         }
 
+        internal static bool ValidJob(JToken item)
+        {
+            if (item is not JObject job || string.IsNullOrWhiteSpace(job["title"]?.ToString()) ||
+                !int.TryParse(job["uv"]?.ToString(), out int uv) || uv <= 0 || uv == int.MaxValue)
+                return false;
+            var clients = job["client"]?.ToString().Split('|', StringSplitOptions.RemoveEmptyEntries);
+            return clients != null && clients.Length > 0 && clients.All(x => int.TryParse(x, out _));
+        }
+
+        private bool AcceptJob(JToken item)
+        {
+            if (ValidJob(item)) return true;
+            var id = (item as JObject)?["id"]?.ToString();
+            logger.Warning("跳过无效任务 TaskId={TaskId}，请检查 title、client 和 uv", id);
+            LogWriteLine($"跳过无效任务[{id}]，请检查 title、client 和 uv");
+            return false;
+        }
+
         private async Task ProduceTasksAsync(BlockingCollection<JToken> queue, CancellationToken token)
         {
-            try
+            if (restoredHandoff != null)
             {
-                if (restoredHandoff != null)
+                foreach (var saved in restoredHandoff.Snapshot())
                 {
-                    foreach (var saved in restoredHandoff.Snapshot())
-                    {
-                        if (!RestartHandoff.IsCurrentHour(saved, DateTime.Now)) { restoredHandoff.Complete(saved); continue; }
-                        restoredIds.TryAdd((string)saved["__restart_id"], 0);
-                        queue.Add(saved, token);
-                    }
-                    restoredHandoff.DeleteIfEmpty();
+                    if (!AcceptJob(saved) || !RestartHandoff.IsCurrentHour(saved, DateTime.Now)) { restoredHandoff.Complete(saved); continue; }
+                    restoredIds.TryAdd((string)saved["__restart_id"], 0);
+                    queue.Add(saved, token);
                 }
-                while (!token.IsCancellationRequested)
+                restoredHandoff.DeleteIfEmpty();
+            }
+            while (!token.IsCancellationRequested)
+            {
+                if (applicationstop) return;
+                RestartPause pause;
+                lock (handoffGate) pause = restartPause;
+                if (pause != null)
                 {
-                    if (applicationstop || applicationrestart)
+                    // 只在整批入队后确认暂停。交接超时仍由原生产者继续，避免重新投递。
+                    pause.Paused.TrySetResult();
+                    await pause.Resume.Task.WaitAsync(token);
+                    continue;
+                }
+                var taskItems = taskApi.ReadBatch();
+                if (taskItems != null && taskItems.Count > 0)
+                {
+                    var receivedAt = DateTime.Now;
+                    var valid = taskItems.Where(AcceptJob).ToArray();
+                    int repeats = Math.Max(1, setting.Multiple);
+                    for (int i = 0; i < repeats; i++)
                     {
-                        LogWriteLine("停止获取任务");
-                        break;
-                    }
-                    var taskItems = taskApi.ReadBatch();
-                    if (taskItems != null && taskItems.Count > 0)
-                    {
-                        try
+                        foreach (var item in valid)
                         {
-                            var receivedAt = DateTime.Now;
-                            if (setting.Multiple > 1)
-                            {
-                                for (int i = 0; i < setting.Multiple; i++)
-                                {
-                                    if (token.IsCancellationRequested) break;
-                                    foreach (var task in taskItems)
-                                    {
-                                        if (token.IsCancellationRequested) break;
-                                        queue.Add(RestartHandoff.Tag(task, receivedAt), token);
-                                        await Task.Delay(setting.MultipleInterval, token);
-                                    }
-                                }
-                            }
-                            else
-                            {
-                                foreach (var task in taskItems)
-                                {
-                                    queue.Add(RestartHandoff.Tag(task, receivedAt), token);
-                                }
-                            }
-                        }
-                        catch (Exception ex)
-                        {
-                            Debug.WriteLine(ex.Message);
+                            queue.Add(RestartHandoff.Tag(item, receivedAt), token);
+                            if (repeats > 1) await Task.Delay(Math.Max(0, setting.MultipleInterval), token);
                         }
                     }
-                    if (!applicationrestart)
+                }
+                if (!applicationrestart)
+                {
+                    using var wait = new SemaphoreSlim(0, 1);
+                    lock (handoffGate)
                     {
-                        using var wait = new SemaphoreSlim(0, 1);
-                        lock (handoffGate) pollWait = wait;
-                        try { await wait.WaitAsync(setting.GetTaskInterval, token); }
-                        finally { lock (handoffGate) pollWait = null; }
+                        if (restartPause != null) continue;
+                        pollWait = wait;
                     }
+                    try { await wait.WaitAsync(setting.GetTaskInterval, token); }
+                    finally { lock (handoffGate) pollWait = null; }
                 }
             }
-            finally { producerFinished.TrySetResult(true); }
         }
     }
 }

@@ -14,6 +14,7 @@ internal sealed class MainViewModel : BindableBase
     private readonly SettingsStore store;
     private bool busy;
     private bool restarting;
+    private bool lastRunning;
     private string transition;
     private (int Submitted, long Uv, long Pv, int Minutes, int Processes) stats;
 
@@ -31,7 +32,7 @@ internal sealed class MainViewModel : BindableBase
     public long Pv => stats.Pv;
     public int Minutes => stats.Minutes;
     public int Processes => stats.Processes;
-    public string StartText => restarting ? "交接中" : transition ?? (runtime.IsRunning ? "停止" : "开始");
+    public string StartText => transition ?? (runtime.IsRunning ? "停止" : "开始");
     public string Status => restarting ? "交接中" : transition ?? (IsRunning ? "运行中" : "待机中");
     public bool IsRunning => runtime.IsRunning;
     public int RefreshMs => log.IntervalMs;
@@ -44,7 +45,7 @@ internal sealed class MainViewModel : BindableBase
         this.store = store;
         this.log = log;
         Settings = settings;
-        Toggle = new AsyncDelegateCommand(() => RunExclusiveAsync(true), CanOperate).Catch(Report);
+        Toggle = new AsyncDelegateCommand(() => RunExclusiveAsync(true), () => !busy).Catch(Report);
         Clear = new AsyncDelegateCommand(() => RunExclusiveAsync(false), CanOperate).Catch(Report);
         TestSms = new AsyncDelegateCommand(() =>
         {
@@ -103,8 +104,9 @@ internal sealed class MainViewModel : BindableBase
 
     public string Refresh()
     {
-        if (restarting != runtime.IsRestarting)
+        if (restarting != runtime.IsRestarting || lastRunning != runtime.IsRunning)
         {
+            lastRunning = runtime.IsRunning;
             restarting = runtime.IsRestarting;
             RefreshCommands();
         }

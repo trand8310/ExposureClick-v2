@@ -79,6 +79,7 @@ internal static class Program
             window.Show();
             try
             {
+                CheckAdvancedSettings(settings, folder.FullName, args.Length == 1 ? args[0] : null);
                 var api = services.Resolve<TaskApiService>();
                 var batch = api.ParseBatch("""{"task":[{}, {}, {}]}""");
                 Assert(batch.Count == 3, "raw task count");
@@ -166,6 +167,92 @@ internal static class Program
             }
         }
         finally { folder.Delete(true); }
+    }
+
+    private static void CheckAdvancedSettings(SettingsStore store, string folder, string previews)
+    {
+        var config = Path.Combine(folder, "test.dll.config");
+        File.WriteAllText(config, """<configuration><appSettings><!--keep--><add key="Future" value="a"/></appSettings></configuration>""");
+        var model = new AdvancedSettings(store, config);
+        var dialog = new AdvancedSettingsWindow(model)
+        {
+            ShowInTaskbar = false, ShowActivated = false, WindowStartupLocation = WindowStartupLocation.Manual, Left = -20000
+        };
+        dialog.Show();
+        try
+        {
+            dialog.UpdateLayout();
+            Assert(dialog.Categories.SelectedIndex == 0 && dialog.Editors.Items.Count > 0, "empty settings on first open");
+            for (int i = 0; i < model.Groups.Length; i++)
+            {
+                dialog.Categories.SelectedIndex = i;
+                dialog.Dispatcher.Invoke(() => { }, DispatcherPriority.ApplicationIdle);
+                dialog.UpdateLayout();
+                if (previews != null) Capture(dialog, Path.Combine(previews, $"Advanced{i}.png"));
+                var items = model.Groups[i].Items;
+                Assert(dialog.Editors.Items.Count == items.Length, "advanced group missing");
+                Assert(Find<TextBox>(dialog.Editors).Count(t => t.IsVisible) == items.Count(item => !item.IsSwitch && !item.IsLevel), "wrong option editor");
+                Assert(Find<CheckBox>(dialog.Editors).Count() == items.Count(item => item.IsSwitch), "switch missing");
+                Assert(Find<ComboBox>(dialog.Editors).Count() == items.Count(item => item.IsLevel), "log level missing");
+            }
+            dialog.Categories.SelectedIndex = 0;
+            dialog.UpdateLayout();
+            Assert(model.Options.All(o => o.Error == null), "switching groups invalidated an option");
+            var mode = model.Options.Single(o => o.IsUvMode);
+            var choices = Find<RadioButton>(dialog.Editors).ToArray();
+            var interval = Find<NumberBox>(dialog.Editors).Single();
+            Assert(choices.Length == 2 && choices[0].IsChecked == true && choices[1].IsChecked == false &&
+                interval.IsEnabled && interval.Value == store.Current.UVInterval, "initial UV mode");
+            interval.SetCurrentValue(NumberBox.ValueProperty, 1450);
+            choices[1].SetCurrentValue(RadioButton.IsCheckedProperty, true);
+            dialog.UpdateLayout();
+            Assert(mode.Enabled && choices[0].IsChecked == false && !interval.IsEnabled &&
+                model.UvInterval == 1450 && store.Current.UVInterval != 1450, "serial UV mode or edit isolation");
+            if (previews != null) Capture(dialog, Path.Combine(previews, "AdvancedUvSerial.png"));
+            choices[0].SetCurrentValue(RadioButton.IsCheckedProperty, true);
+            Assert(!mode.Enabled && choices[1].IsChecked == false && interval.IsEnabled && interval.Value == 1450,
+                "UV interval should survive mode changes");
+            mode.Enabled = true;
+            model.ResetGroup(model.Groups[0]);
+            Assert(choices[0].IsChecked == true && choices[1].IsChecked == false && interval.IsEnabled &&
+                interval.Value == 1000, "UV mode and interval reset");
+            Find<TextBox>(dialog.Editors).First().SetCurrentValue(TextBox.TextProperty, "0");
+            Assert(model.Options.First().Error != null, "minimum not checked");
+            try { model.Save(); throw new Exception("invalid value saved"); }
+            catch (InvalidDataException) { }
+        }
+        finally { dialog.Close(); }
+        Assert(!File.ReadAllText(config).Contains("CefMaxActivePages"), "cancel wrote settings");
+        var options = new AdvancedSettings(store, config);
+        var byKey = options.Options.ToDictionary(o => o.Key);
+        var defaults = System.Xml.Linq.XDocument.Load(Path.Combine(AppContext.BaseDirectory, "DefaultSettings.config"))
+            .Descendants("add").ToDictionary(x => (string)x.Attribute("key"), x => (string)x.Attribute("value"));
+        Assert(defaults.Count + 2 == byKey.Count && defaults.All(pair => byKey[pair.Key].Default == pair.Value),
+            "advanced options must cover all app settings with matching defaults");
+        Assert(byKey["WaitForTaskCompletion"].IsSwitch && byKey["WaitForTaskCompletion"].Enabled,
+            "workers should wait for task completion by default");
+        Assert(byKey["WaitForUvCompletion"].IsUvMode && !byKey["WaitForUvCompletion"].Enabled,
+            "UVs should use the configured interval by default");
+        byKey["WaitForUvCompletion"].Enabled = true;
+        options.UvInterval = 2375;
+        var pageLimit = byKey["CefMaxPagesPerProcess"];
+        Assert(pageLimit.Value == "20" && byKey["CefMaxActivePages"].Value == "20", "default page limits");
+        pageLimit.Value = "21";
+        Assert(pageLimit.Error != null, "process limit must not exceed 20");
+        pageLimit.Value = "1";
+        byKey["WaitForTaskCompletion"].Enabled = false;
+        byKey["CefMaxActivePages"].Value = "3";
+        byKey["RuntimeDiagnosticsEnabled"].Enabled = false;
+        byKey["LogDirectory"].Value = "A&B";
+        byKey["MultipleInterval"].Value = "125";
+        byKey["UpdateApiUrl"].Value = "https://example.invalid/update";
+        options.Save();
+        var loaded = new AdvancedSettings(new SettingsStore(Path.Combine(folder, "appSetting.json")), config);
+        Assert(loaded.UvInterval == 2375 && loaded.Options.All(o => o.Value == byKey[o.Key].Value && o.Error == null), "option round trip");
+        Assert(File.ReadAllText(config).Contains("<!--keep-->") && File.ReadAllText(config).Contains("Future"), "unknown XML lost");
+        Assert(!TaskRuntime.ValidJob(new JObject()) && !TaskRuntime.ValidJob(new JValue(42)) &&
+            TaskRuntime.ValidJob(JObject.Parse("""{"title":"test","client":"7","uv":1}""")), "invalid jobs");
+        Console.WriteLine($"Advanced settings: {byKey.Count} options, input validation, cancellation and round trip passed.");
     }
 
     private static void CheckInputBorders(MainWindow window, SettingsPanel panel, string snapshots)

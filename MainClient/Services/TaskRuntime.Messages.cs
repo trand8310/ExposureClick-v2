@@ -82,7 +82,7 @@ namespace MainClient.Services
                     {
                         var windowClosed = status == "FAILED" && (bool?)message["WindowClosed"] == true &&
                             !setting.IsHiddenMode && !applicationstop && !applicationrestart && !shuttingDown;
-                        if (windowClosed && client.InterruptVisibleJob(taskId)) RequestNextTask(taskOfList);
+                        if (windowClosed && client.InterruptDispatch(taskId)) RequestNextTask(taskOfList);
                         var removed = client.Complete(taskId, status != "FAILED", status != "ACCEPTED");
                         if (windowClosed && removed) LogWriteLine($"CefClient 窗口已关闭，进程 {client.ProcessId} 可继续执行任务");
                         if (removed && taskMetrics != null) { if (status == "COMPLETED") taskMetrics.Completed(); else if (status == "FAILED") taskMetrics.Failed(); }

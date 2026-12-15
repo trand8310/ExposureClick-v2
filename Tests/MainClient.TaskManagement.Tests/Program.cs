@@ -78,12 +78,12 @@ internal static class Program
     {
         var errors = new TaskCompletionSource<bool>();
         using (var manager = new TaskManager<int>(new TaskManagerOptions(),
-            (queue, token) => { queue.Add(1, token); queue.CompleteAdding(); return Task.CompletedTask; },
+            (queue, token) => { while (true) queue.Add(1, token); },
             (int index, int item, CancellationToken token) => { throw new InvalidOperationException("fixture"); },
             (name, error) => errors.TrySetResult(error != null)))
         {
             manager.Start();
-            try { await manager.Completion; throw new Exception("failure was not surfaced"); }
+            try { await manager.Completion.WaitAsync(TimeSpan.FromSeconds(5)); throw new Exception("failure was not surfaced"); }
             catch (InvalidOperationException) { }
             Assert(await Task.WhenAny(errors.Task, Task.Delay(3000)) == errors.Task && errors.Task.Result, "error callback invoked");
         }

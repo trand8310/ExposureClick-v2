@@ -18,6 +18,7 @@ namespace CefClient.Common
         private readonly RuntimeClient runtime;
         private readonly Action<string> log;
         private readonly CancellationToken cancellationToken;
+        private readonly TimeSpan closeTimeout;
         private readonly string binding = "__cookieConsent_" + Guid.NewGuid().ToString("N");
         private readonly Dictionary<int, string> contexts = new Dictionary<int, string>();
         private readonly Dictionary<int, string> visiblePopups = new Dictionary<int, string>();
@@ -30,8 +31,9 @@ namespace CefClient.Common
 
         private string FindButtonFunction => binding + "_findButton";
 
-        public CookieConsentMonitor(IChromiumWebBrowserBase browser, DevToolsClient devTools, Action<string> log, CancellationToken cancellationToken)
+        public CookieConsentMonitor(IChromiumWebBrowserBase browser, DevToolsClient devTools, Action<string> log, CancellationToken cancellationToken, int timeoutSeconds = 30)
         {
+            closeTimeout = TimeSpan.FromSeconds(timeoutSeconds);
             this.browser = browser;
             this.devTools = devTools;
             runtime = devTools.Runtime;
@@ -213,16 +215,19 @@ namespace CefClient.Common
 
         private async Task WaitWhileVisibleAsync(Task notification, CancellationToken cancellationToken)
         {
-            var cancelled = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
-            using (cancellationToken.Register(() => cancelled.TrySetResult(true)))
+            using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+            timeout.CancelAfter(closeTimeout);
+            try
             {
                 while (notification != null)
                 {
-                    await Task.WhenAny(notification, cancelled.Task).ConfigureAwait(false);
-                    cancellationToken.ThrowIfCancellationRequested();
-                    lock (sync)
-                        notification = closed?.Task;
+                    await notification.WaitAsync(timeout.Token).ConfigureAwait(false);
+                    lock (sync) notification = closed?.Task;
                 }
+            }
+            catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
+            {
+                throw new TimeoutException($"Cookie 弹窗等待关闭超过 {closeTimeout.TotalSeconds} 秒");
             }
         }
 

@@ -23,7 +23,9 @@ internal static class Program
         }
         if (args.Length == 1) MainWindowTest.Run(args[0]);
         TestSlots();
-        TestVisibleJobCancellation();
+        TestLimitsAsync().GetAwaiter().GetResult();
+        TestDispatchCancellation();
+        TestWorkerCompletionAsync().GetAwaiter().GetResult();
         var proxyGroup = new ProxyTaskGroup("test", null, null, null);
         var proxyItem = new ProcessItem();
         proxyItem.Pending.TryAdd("uv1", new TaskCompletionSource<bool>());
@@ -65,6 +67,38 @@ internal static class Program
         }
         finally { if (!process.HasExited) process.Kill(); process.Dispose(); }
     }
+    private static async Task TestLimitsAsync()
+    {
+        using var global = new SemaphoreSlim(1, 1);
+        var a = new ProcessItem { PageSlots = new SemaphoreSlim(1, 1), GlobalPageSlots = global };
+        var b = new ProcessItem { PageSlots = new SemaphoreSlim(1, 1), GlobalPageSlots = global };
+        await a.AcquirePageAsync(default);
+        a.Pending.TryAdd("a", new TaskCompletionSource<bool>());
+        a.TrackDispatchPage("a");
+        Assert(a.HasOverduePage(TimeSpan.Zero), "missing page timer");
+        Assert(a.TryReserveCache("a", 1, out var clean) && clean, "first cache use");
+        using var cancel = new CancellationTokenSource();
+        var waiting = b.AcquirePageAsync(cancel.Token);
+        Assert(!waiting.IsCompleted, "global limit not enforced");
+        cancel.Cancel();
+        try { await waiting; throw new Exception("canceled wait acquired a page"); }
+        catch (OperationCanceledException) { }
+        Assert(b.PageSlots.CurrentCount == 1 && global.CurrentCount == 0, "failed wait leaked local slot");
+        a.Complete("a", true, true);
+        Assert(!a.HasOverduePage(TimeSpan.Zero) && global.CurrentCount == 1, "completed page retained resources");
+        await a.AcquirePageAsync(default);
+        a.Pending.TryAdd("b", new TaskCompletionSource<bool>());
+        Assert(a.TryReserveCache("b", 1, out clean) && !clean, "live cache files must not be deleted");
+        a.FailAll();
+        Assert(global.CurrentCount == 1 && a.PageSlots.CurrentCount == 1, "exit leaked page permits");
+        var concurrent = new ProcessItem();
+        foreach (var id in new[] { "first", "second" }) concurrent.Pending.TryAdd(id, new TaskCompletionSource<bool>());
+        Assert(concurrent.TryReserveCache("first", 1, out _) && !concurrent.TryReserveCache("second", 1, out _), "shared cache path");
+        concurrent.Complete("first", false, true);
+        Assert(!concurrent.TryReserveCache("second", 1, out _), "dirty cache reused");
+        concurrent.FailAll();
+    }
+
     private static void TestSlots()
     {
         var item = new ProcessItem { PageSlots = new SemaphoreSlim(1, 1) };
@@ -81,34 +115,103 @@ internal static class Program
         item.FailAll();
         Assert(!failed.Task.Result && item.PageSlots.CurrentCount == 1, "exit must fail pending acknowledgement");
     }
-    private static void TestVisibleJobCancellation()
+    private static async Task TestWorkerCompletionAsync()
+    {
+        using var run = new CancellationTokenSource();
+        var worker = new ProcessItem();
+        void Track(string id)
+        {
+            worker.Pending.TryAdd(id, new TaskCompletionSource<bool>());
+            worker.TrackDispatchPage(id);
+        }
+
+        worker.BeginDispatch(run.Token);
+        Track("previous");
+        worker.EndDispatch();
+        worker.BeginDispatch(run.Token);
+        Track("one");
+        Track("two");
+        var done = worker.WaitForDispatchCompletionAsync(run.Token);
+        worker.Complete("one", true, false);
+        worker.Complete("two", true, false);
+        worker.FinishStartup("two", true);
+        Assert(!done.IsCompleted, "ACCEPTED or READY ended the job");
+        worker.InterruptDispatch("one");
+        worker.Complete("one", false, true);
+        worker.Complete("one", false, true);
+        Assert(!done.IsCompleted, "one window failure released a multi-page worker");
+        worker.Complete("two", true, true);
+        await done.WaitAsync(TimeSpan.FromSeconds(2));
+        Assert(worker.Pending.ContainsKey("previous"), "a previous job must not block this worker");
+        worker.EndDispatch();
+
+        worker.BeginDispatch(run.Token);
+        // 在同一轮投递中连续等待，覆盖失败、重复回报和最后一个 UV 的任务级等待。
+        Track("uv1");
+        var firstUv = worker.WaitForDispatchCompletionAsync(run.Token);
+        worker.Complete("uv1", true, false);
+        Assert(!firstUv.IsCompleted, "ACCEPTED released UV 1");
+        worker.Complete("uv1", false, true);
+        await firstUv.WaitAsync(TimeSpan.FromSeconds(2));
+        Track("uv2");
+        var secondUv = worker.WaitForDispatchCompletionAsync(run.Token);
+        worker.Complete("uv1", false, true);
+        Assert(!secondUv.IsCompleted, "UV 1 released UV 2");
+        worker.Complete("uv2", true, true);
+        await secondUv.WaitAsync(TimeSpan.FromSeconds(2));
+        Track("uv3");
+        var lastUv = worker.WaitForDispatchCompletionAsync(run.Token);
+        Assert(!lastUv.IsCompleted, "UV 2 released the next job");
+        worker.Complete("uv3", true, true);
+        await lastUv.WaitAsync(TimeSpan.FromSeconds(2));
+        Track("early");
+        worker.Complete("early", false, true);
+        Assert(worker.WaitForDispatchCompletionAsync(run.Token).IsCompletedSuccessfully, "missed early failure");
+        Track("exited");
+        var exitWait = worker.WaitForDispatchCompletionAsync(run.Token);
+        worker.FailAll();
+        await exitWait.WaitAsync(TimeSpan.FromSeconds(2));
+        worker.EndDispatch();
+
+        worker.BeginDispatch(run.Token);
+        Track("stopped");
+        var stopWait = worker.WaitForDispatchCompletionAsync(run.Token);
+        run.Cancel();
+        try { await stopWait.WaitAsync(TimeSpan.FromSeconds(2)); throw new Exception("manual stop ignored"); }
+        catch (OperationCanceledException) { }
+        worker.EndDispatch();
+        worker.FailAll();
+        Console.WriteLine("Per-worker completion waits for all current pages, including failure, exit and stop.");
+    }
+
+    private static void TestDispatchCancellation()
     {
         using var run = new CancellationTokenSource();
         var item = new ProcessItem();
-        item.BeginVisibleJob(run.Token);
+        item.BeginDispatch(run.Token);
         item.Pending.TryAdd("old", new TaskCompletionSource<bool>());
-        item.TrackVisiblePage("old");
-        item.EndVisibleJob();
-        var current = item.BeginVisibleJob(run.Token);
+        item.TrackDispatchPage("old");
+        item.EndDispatch();
+        var current = item.BeginDispatch(run.Token);
         item.Pending.TryAdd("current", new TaskCompletionSource<bool>());
-        item.TrackVisiblePage("current");
-        Assert(!item.InterruptVisibleJob("old") && !current.IsCancellationRequested, "old window cancelled a new job");
+        item.TrackDispatchPage("current");
+        Assert(!item.InterruptDispatch("old") && !current.IsCancellationRequested, "old window cancelled a new job");
         item.Complete("old", false, true);
-        Assert(!item.InterruptVisibleJob("current") && current.IsCancellationRequested && !run.IsCancellationRequested,
+        Assert(!item.InterruptDispatch("current") && current.IsCancellationRequested && !run.IsCancellationRequested,
             "window close should only cancel its own dispatch");
         item.Complete("current", false, true);
-        item.EndVisibleJob();
-        Assert(!item.InterruptVisibleJob("current"), "duplicate close triggered another poll");
+        item.EndDispatch();
+        Assert(!item.InterruptDispatch("current"), "duplicate close triggered another poll");
 
-        var next = item.BeginVisibleJob(run.Token);
+        var next = item.BeginDispatch(run.Token);
         Assert(!next.IsCancellationRequested, "new job inherited a previous cancellation");
-        item.InterruptVisibleJob();
+        item.InterruptDispatch();
         Assert(next.IsCancellationRequested && !run.IsCancellationRequested, "child exit cancelled the consumer");
-        item.EndVisibleJob();
-        var stopped = item.BeginVisibleJob(run.Token);
+        item.EndDispatch();
+        var stopped = item.BeginDispatch(run.Token);
         run.Cancel();
         Assert(stopped.IsCancellationRequested, "manual stop did not cancel the job");
-        item.EndVisibleJob();
+        item.EndDispatch();
         Console.WriteLine("Visible jobs isolate process exit, late and duplicate window events, and manual stop.");
     }
     private static void TestStartupPhases()
@@ -186,7 +289,13 @@ internal static class Program
         var failedLease = await gate.AcquireAsync(CancellationToken.None);
         failedLease.Dispose();
         Assert(!await failedLease.Completion && gate.Active == 0, "failed startup reported READY");
-        Assert(await new BrowserStartupGate(0).AcquireAsync(CancellationToken.None) == null, "zero must mean unlimited startup concurrency");
+        var unlimited = new BrowserStartupGate(0);
+        using var firstUnlimited = await unlimited.AcquireAsync(CancellationToken.None);
+        using var secondUnlimited = await unlimited.AcquireAsync(CancellationToken.None);
+        Assert(unlimited.Active == 2 && firstUnlimited.TryExpire(), "unlimited starts still need timeout tracking");
+        firstUnlimited.Dispose();
+        secondUnlimited.Finish(true);
+        Assert(unlimited.Active == 0 && await secondUnlimited.Completion, "unlimited READY tracking");
         Console.WriteLine("Global browser startup limit, process exit, ready races, timeout and cancellation passed.");
     }
     private static async Task TestAcknowledgement()

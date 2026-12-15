@@ -53,7 +53,19 @@ namespace MainClient.Services
         private void TrackRunTask(Task task, string name)
         {
             runTasks.Add(task);
-            task.ContinueWith(t => logger.Error(t.Exception, "后台任务 {TaskName} 异常结束", name),
+            var owner = taskManager;
+            task.ContinueWith(t =>
+            {
+                logger.Error(t.Exception, "后台任务 {TaskName} 异常结束", name);
+                if (shuttingDown) return;
+                post(async () =>
+                {
+                    if (owner != taskManager || shuttingDown || taskRunStopping) return;
+                    LogWriteLine($"{name}异常结束，正在停止本轮任务，请检查日志");
+                    try { await StopAsync(); }
+                    catch (Exception ex) { logger.Error(ex, "后台故障后停止任务失败"); }
+                });
+            },
                 CancellationToken.None, TaskContinuationOptions.OnlyOnFaulted, TaskScheduler.Default);
         }
         private RuntimeDiagnostics runtimeDiagnostics;
@@ -62,7 +74,7 @@ namespace MainClient.Services
         private readonly object handoffGate = new object();
         private bool handoffPaused;
         private int activeJobs;
-        private TaskCompletionSource<bool> producerFinished;
+        private RestartPause restartPause;
         private RestartHandoff restoredHandoff;
         private readonly ConcurrentDictionary<string, byte> restoredIds = new ConcurrentDictionary<string, byte>();
         private string restartHandoffToken;
@@ -222,6 +234,9 @@ namespace MainClient.Services
             }
             finally { taskRunStopping = false; }
             if (shuttingDown) return;
+
+            // 高级设置通过替换配置文件保存。只在新一轮开始前刷新，避免运行中的工作者混用两套参数。
+            System.Configuration.ConfigurationManager.RefreshSection("appSettings");
             applicationrestart = false;
             applicationstop = false;
             Interlocked.Exchange(ref TotalUVCount, 0);
@@ -233,7 +248,7 @@ namespace MainClient.Services
 
             handoffPaused = false;
             activeJobs = 0;
-            producerFinished = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+            restartPause = null;
             restoredIds.Clear();
             restoredHandoff = null;
             if (!string.IsNullOrEmpty(restartHandoffToken))
@@ -242,8 +257,10 @@ namespace MainClient.Services
                 catch (Exception ex) { logger.Error(ex, "无法加载自动重启交接文件，停止启动以避免丢失任务"); throw; }
                 restartHandoffToken = null;
             }
+            // 每个消费者会提前创建独立的 CEF 进程，避免为等待全局名额的任务预建大量空进程。
+            var globalLimit = RuntimeOptions.Read("CefMaxActivePages", 20, 10000);
             taskManager = new TaskManager<JToken>(
-                new TaskManagerOptions { QueueCapacity = setting.Multiple > 1 ? 3 + setting.Multiple : 3, ConsumerCount = setting.MaxParallel },
+                new TaskManagerOptions { QueueCapacity = setting.Multiple > 1 ? 3 + setting.Multiple : 3, ConsumerCount = Math.Min(setting.MaxParallel, globalLimit) },
                 ProduceTasksAsync, ConsumeTasksAsync,
                 (name, error) => logger.Error(error, "后台任务 {TaskName} 异常结束", name));
             taskOfList = taskManager.Queue;
@@ -253,6 +270,7 @@ namespace MainClient.Services
             int maxBrowserStarts;
             if (!int.TryParse(System.Configuration.ConfigurationManager.AppSettings["CefMaxConcurrentBrowserStarts"], out maxBrowserStarts) || maxBrowserStarts < 0 || maxBrowserStarts > 10000) maxBrowserStarts = 4;
             browserStartupGate = new BrowserStartupGate(maxBrowserStarts);
+            globalPageSlots = new SemaphoreSlim(globalLimit, globalLimit);
             sw.Reset();
             sw.Start();
             runTasks.Clear();

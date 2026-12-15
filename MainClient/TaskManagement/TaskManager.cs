@@ -71,10 +71,20 @@ namespace MainClient.TaskManagement
 
         private Task StartWorker(string name, Func<Task> work)
         {
-            var task = Task.Factory.StartNew(work, CancellationToken.None, TaskCreationOptions.LongRunning, TaskScheduler.Default).Unwrap();
-            task.ContinueWith(t => { try { onError?.Invoke(name, t.Exception); } catch { } }, CancellationToken.None,
-                TaskContinuationOptions.OnlyOnFaulted, TaskScheduler.Default);
-            return task;
+            return Task.Factory.StartNew(async () =>
+            {
+                try { await work().ConfigureAwait(false); }
+                catch (OperationCanceledException) when (cancellation.IsCancellationRequested) { throw; }
+                catch (Exception error)
+                {
+                    // 致命故障必须唤醒阻塞在满队列上的生产者和其余消费者。
+                    cancellation.Cancel();
+                    try { onError?.Invoke(name, error); } catch { }
+                    if (error is OperationCanceledException)
+                        throw new InvalidOperationException(name + " 意外取消", error);
+                    throw;
+                }
+            }, CancellationToken.None, TaskCreationOptions.LongRunning, TaskScheduler.Default).Unwrap();
         }
 
         public void Cancel() { if (!disposed) cancellation.Cancel(); }

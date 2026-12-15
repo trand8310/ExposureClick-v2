@@ -26,6 +26,7 @@ namespace CefClient
         private CefSharp.RequestContext requestContext;
         private long browserInitializedTicks;
         private Timer proxyExpiryTimer;
+        private Timer pageTimer;
         private int proxyExpired;
         private string caption = "浏览器";
         private bool isHiddenMode;
@@ -127,6 +128,7 @@ namespace CefClient
             };
             host.Disposed += (sender, e) =>
             {
+                Interlocked.Exchange(ref pageTimer, null)?.Dispose();
                 cancellation.Cancel();
                 var timer = Interlocked.Exchange(ref proxyExpiryTimer, null);
                 if (timer != null) timer.Dispose();
@@ -210,6 +212,25 @@ namespace CefClient
                 proxyExpiryTimer = new Timer(_ => ExpireProxy(), null, Timeout.InfiniteTimeSpan, Timeout.InfiniteTimeSpan);
                 proxyExpiryTimer.Change(TimeSpan.FromMilliseconds(Math.Min(remainingMs, int.MaxValue)), Timeout.InfiniteTimeSpan);
             }
+
+            var pageTimeout = Math.Clamp((int?)args["pageTimeoutSeconds"] ?? 600, 1, 86400);
+            var consentTimeout = Math.Clamp((int?)args["consentTimeoutSeconds"] ?? 30, 1, 3600);
+            pageTimer = new Timer(_ =>
+            {
+                try
+                {
+                    host.InvokeOnUiThreadIfRequired(() =>
+                    {
+                        if (!host.IsDisposed && !TaskSucceeded && !cancellation.IsCancellationRequested)
+                        {
+                            TaskError = $"页面运行超过 {pageTimeout} 秒";
+                            cancellation.Cancel();
+                            host.Close();
+                        }
+                    });
+                }
+                catch (InvalidOperationException) { } // 窗口已关闭
+            }, null, TimeSpan.FromSeconds(pageTimeout), Timeout.InfiniteTimeSpan);
 
             Task.Run(async () =>
             {
@@ -321,7 +342,7 @@ namespace CefClient
                     int.TryParse(task["gdpr_delay"]?.ToString(), out int consentDelayMilliseconds);
 
                     using (var devToolsClient = browser.GetDevToolsClient())
-                    using (var consent = new CookieConsentMonitor(browser, devToolsClient, LogWriteLine, cancellation.Token))
+                    using (var consent = new CookieConsentMonitor(browser, devToolsClient, LogWriteLine, cancellation.Token, consentTimeout))
                     {
 
                         if (os == 1 || os == 2)

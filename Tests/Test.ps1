@@ -14,7 +14,7 @@ function Invoke-DotnetCheck {
 
 Push-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
 try {
-    Invoke-DotnetCheck build ExposureClick.sln -c $Configuration --nologo
+    Invoke-DotnetCheck build ExposureClick-v2.sln -c $Configuration --nologo
     $output = "Build\$Configuration"
     if ($Publish) {
         $output = 'publish'

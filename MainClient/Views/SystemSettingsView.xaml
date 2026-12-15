@@ -22,6 +22,10 @@
                     <Button Command="{Binding OpenStartup}" ToolTip="创建启动快捷方式并打开启动目录">
                         <ContentControl Style="{StaticResource IconText}" Tag="RocketLaunchOutline" Content="开机启动"/>
                     </Button>
+                    <Button x:Name="AdvancedButton" Margin="8,0,0,0" Click="OpenAdvancedSettings"
+                            AutomationProperties.Name="设置" ToolTip="设置页面并发、超时、消息队列、诊断和日志">
+                        <ContentControl Style="{StaticResource IconText}" Tag="CogOutline" Content="设置"/>
+                    </Button>
                 </StackPanel>
             </StackPanel>
         </md:Card>

@@ -44,7 +44,15 @@ internal static class MainWindowTest
         }
         finally
         {
-            root.Delete(recursive: true);
+            // 进程已退出后系统可能仍在卸载 CEF 映像。只重试本次测试的临时目录。
+            for (int attempt = 0; ; attempt++)
+            {
+                try { root.Delete(recursive: true); break; }
+                catch (Exception ex) when (attempt < 30 && ex is IOException or UnauthorizedAccessException)
+                {
+                    Thread.Sleep(150);
+                }
+            }
         }
     }
 

@@ -1,8 +1,8 @@
 # 曝光点击 · .NET 10 Windows 版
 
-解决方案为 `ExposureClick.sln`，启动项目为 `MainClient`。主程序使用 WPF，浏览器进程 CefClient 继续使用 WinForms。两者均使用 `net10.0-windows` 和 `win-x64`。解决方案可以独立构建，无需原工程的 `Build` 或 `packages` 目录。
+解决方案为 `ExposureClick-v2.sln`，启动项目为 `MainClient`。主程序使用 WPF，浏览器进程 CefClient 继续使用 WinForms。两者均使用 `net10.0-windows` 和 `win-x64`。解决方案可以独立构建，无需原工程的 `Build` 或 `packages` 目录。
 
-六个测试项目、测试脚本、[任务管理组件说明](TaskManagement.md)和[Android、iOS、PC 任务分析](PlatformPerformanceReview.md)都在 `Tests` 目录下。下文的路径和命令均以 `ExposureClick.sln` 所在的根目录为准。
+六个测试项目、测试脚本、[任务管理组件说明](TaskManagement.md)和[Android、iOS、PC 任务分析](PlatformPerformanceReview.md)都在 `Tests` 目录下。下文的路径和命令均以 `ExposureClick-v2.sln` 所在的根目录为准。
 
 [浏览器专项分析与实测结果](BrowserRuntimeReview.md)记录了三端设备参数、并发控制、页面资源占用和缓存回收实验。
 
@@ -45,7 +45,22 @@ dotnet publish .\MainClient\MainClient.csproj -c Release -o .\Build\AuroraPrevie
 dotnet run --project Tests/MainClient.Wpf.Tests -c Release -- "$((Resolve-Path Tests).Path)"
 ```
 
-任务、设备和代理的接口地址分别放在各自分组中。更新接口不再显示，保存配置时保留原有的 UpdateApiUrl 值。每次取任务只写一条汇总或错误提示，数量按接口返回的原始条数计算。普通消息和标有“[详细]”的消息按入队顺序显示。任务执行期间的状态和异常仍会记录。
+任务、设备和代理的接口地址分别放在各自分组中。更新接口移至高级设置，保留原有的 UpdateApiUrl 值。每次取任务只写一条汇总或错误提示，数量按接口返回的原始条数计算。普通消息和标有“[详细]”的消息按入队顺序显示。任务执行期间的状态和异常仍会记录。
+
+## 进程与应用设置
+
+在“系统与通知 → 进程与应用”点击“设置”。五个分组包含全部 32 个应用配置项，以及 appSetting.json 中的 UV 执行间隔、倍数投递间隔和旧版更新接口。更新接口只保存，不发起请求。可以按组恢复默认值。保存后，“页面与投递”和“进程与恢复”在下次点击“开始”时重新读取，无需退出程序。消息与界面、统计与诊断、日志与维护在重启主程序后生效。保存时保留其他配置项，取消或关闭对话框不写文件。
+
+验证停止后重新开始时，保持主程序打开，使用一个工作者和本地任务，第一条任务设置 2 个 UV，每页停留 3 秒，UV 执行间隔设为 700 毫秒。第一轮使用默认投递方式。停止后关闭任务等待并选择前一个 UV 结束后再投递，保存并再次开始。第三轮开启任务等待并切回按间隔投递。核对每轮“本轮设置”日志，以及第二个 UV 和下一条任务的实际打开时间。第一、三轮应按间隔投递并等待任务结束，第二轮应等待第一个 UV 结束，最后一个 UV 投递后直接进入下一条任务。
+
+- “页面与投递”中的“任务执行结束后再取下一条”（`WaitForTaskCompletion`）默认开启，缺少此配置时也按开启处理。关闭时沿用投递完成后取下一条的行为。开启时，每个工作者单独等待当前任务的所有已投递页面结束，成功、失败或进程退出都能结束等待。收到接收确认或浏览器就绪消息不会提前取下一条。其他工作者和后台取任务接口不受此开关限制。
+- “页面与投递 → UV 执行方式”提供两个单选项。默认按 UV 执行间隔投递（100–99999 毫秒，默认 1000 毫秒），最后一次投递后也保留一次间隔。选择等待前一个 UV 执行结束时，间隔框禁用并保留原值，成功或失败后继续，不再附加间隔。是否等待最后一个 UV 结束再取下一条任务由任务级开关决定。页面上限、停止和代理失效处理仍然有效。沿用原有的 `WaitForUvCompletion` 和 `UVInterval` 配置。
+- 默认全局最多 20 页、每进程最多 20 页、同时初始化 4 页。工作进程数取最大并发和全局页数的较小值。每进程可设 1 到 20 页，旧配置中的 0 或超过 20 的值按 20 处理。UV=1 表示每条任务投递一页，前一条任务尚未关闭的页面也占用名额。初始化上限为 0 时仍保留初始化超时。
+- 页面总时限默认 600 秒，需覆盖业务要求的停留时间。等待 Cookie 弹窗关闭默认最多 30 秒。页面超时先关闭单页，15 秒后仍无终态才回收进程。积压超时只告警。
+- 缓存目录每个进程首次使用前清理，只有上次清理站点数据且成功结束后才能复用。同目录正在使用、上次异常结束或目录清理失败时，该页改用内存缓存。
+- 主程序重启分两个阶段等待，默认每阶段 120 秒。超时则恢复原队列，一分钟后重试。交接中可以手动停止。重启文件只保存未领取任务，已尝试发送的任务不会因进程退出自动重发。
+- 日志按天和文件大小滚动，默认每个文件 64 MiB，保留 14 个文件。保留数量设为 0 将不再自动清理。
+- 显示模式退出测试也覆盖隐藏模式任务异常、缓存、积压告警、未发送任务恢复和页面期限。浏览器专项测试覆盖持续可见的弹窗超时。
 
 ## 运行
 
@@ -54,7 +69,7 @@ dotnet run --project Tests/MainClient.Wpf.Tests -c Release -- "$((Resolve-Path T
 | 路径 | 用途 |
 | --- | --- |
 | `曝光点击.exe` | 主程序。正常启动只显示界面，不会自动领取任务 |
-| `曝光点击.dll.config` | 25 个应用设置，包括日志、诊断、队列、并发上限、超时和回收策略 |
+| `曝光点击.dll.config` | 31 个应用设置，包括日志、诊断、队列、并发上限、超时和回收策略 |
 | `Fonts\LICENSE.txt` | 随嵌入的思源黑体一同分发的字体许可 |
 | `Data\ua_1.txt` 至 `Data\ua_9.txt` | 原程序使用的九份静态数据 |
 | `CefClient\CefClient.exe` | 由主程序启动的浏览器进程。独立运行会显示原调试窗 |
@@ -67,7 +82,7 @@ dotnet run --project Tests/MainClient.Wpf.Tests -c Release -- "$((Resolve-Path T
 在 Windows x64 上使用支持 .NET 10 的 SDK，在解决方案根目录执行以下 PowerShell 命令。首次还原需要访问 NuGet 下载浏览器组件。
 
 ```powershell
-dotnet build .\ExposureClick.sln -c Release
+dotnet build .\ExposureClick-v2.sln -c Release
 dotnet publish .\MainClient\MainClient.csproj -c Release -o .\publish
 ```
 

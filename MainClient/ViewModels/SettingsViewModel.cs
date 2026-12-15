@@ -9,6 +9,7 @@ namespace MainClient.ViewModels;
 internal sealed class SettingsViewModel(SettingsStore store, RunLog log) : BindableBase
 {
     private AppSetting Data => store.Current;
+    internal AdvancedSettings OpenAdvanced() => new(store);
 
     private void Changed([CallerMemberName] string property = null)
     {
@@ -30,7 +31,6 @@ internal sealed class SettingsViewModel(SettingsStore store, RunLog log) : Binda
     public string SmsPhone { get => Data.SmsPhone; set { Data.SmsPhone = value; Changed(); } }
 
     public int GetTaskInterval { get => Data.GetTaskInterval; set { Data.GetTaskInterval = value; Changed(); } }
-    public int UVInterval { get => Data.UVInterval; set { Data.UVInterval = value; Changed(); } }
     public int MaxParallel { get => Data.MaxParallel; set { Data.MaxParallel = value; Changed(); } }
     public int Multiple { get => Data.Multiple; set { Data.Multiple = value; Changed(); } }
     public int IpValiditySeconds { get => Data.IpValiditySeconds; set { Data.IpValiditySeconds = value; Changed(); } }

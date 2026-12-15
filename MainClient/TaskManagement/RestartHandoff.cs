@@ -66,6 +66,7 @@ namespace MainClient.TaskManagement
             if (File.Exists(path)) File.Replace(temp, path, null);
             else File.Move(temp, path);
         }
+        public void Discard() { lock (gate) File.Delete(path); }
         public void DeleteIfEmpty() { lock (gate) { if (entries.Count == 0 && File.Exists(path)) File.Delete(path); } }
     }
 }

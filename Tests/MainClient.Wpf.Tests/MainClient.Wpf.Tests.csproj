@@ -7,6 +7,7 @@
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
   </PropertyGroup>
   <ItemGroup>
+    <None Include="..\..\MainClient\App.config" Link="DefaultSettings.config" CopyToOutputDirectory="PreserveNewest"/>
     <ProjectReference Include="..\..\MainClient\MainClient.csproj" />
   </ItemGroup>
 </Project>

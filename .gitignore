@@ -1,0 +1,10 @@
+.vs/
+**/obj/
+**/bin/
+Build/
+publish/
+*.user
+*.suo
+appSetting.json
+Logs/
+User Data/

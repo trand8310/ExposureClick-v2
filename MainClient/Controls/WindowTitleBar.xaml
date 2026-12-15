@@ -1,0 +1,89 @@
+<UserControl x:Class="MainClient.Controls.WindowTitleBar"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:md="http://materialdesigninxaml.net/winfx/xaml/themes"
+             Focusable="False" FontFamily="{StaticResource BodyFont}" Background="{StaticResource TitleSurface}">
+    <Grid>
+        <Grid Margin="186,0,158,0" IsHitTestVisible="False" ClipToBounds="True">
+            <Grid.OpacityMask>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                    <GradientStop Color="Transparent"/>
+                    <GradientStop Offset=".18" Color="White"/>
+                    <GradientStop Offset=".80" Color="White"/>
+                    <GradientStop Offset="1" Color="Transparent"/>
+                </LinearGradientBrush>
+            </Grid.OpacityMask>
+            <Rectangle MinWidth="450" Fill="{StaticResource TitleArtwork}"/>
+        </Grid>
+        <StackPanel Orientation="Horizontal" Margin="17,0,0,0" VerticalAlignment="Center">
+            <Image Source="{StaticResource AppSymbol}" Width="28" Height="28" Margin="0,0,10,0"/>
+            <TextBlock Text="曝光点击" Foreground="White" FontSize="16" FontWeight="Bold" VerticalAlignment="Center"/>
+            <Border Margin="11,0,0,0" VerticalAlignment="Center" Padding="7,2" CornerRadius="5"
+                    Background="#13FFFFFF" BorderThickness="1" BorderBrush="#20FFFFFF">
+                <TextBlock Text="{Binding Version}" FontSize="11" Foreground="#CFD8F9"/>
+            </Border>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,6,6,6">
+            <ToggleButton x:Name="Pin" IsChecked="{Binding Topmost, RelativeSource={RelativeSource AncestorType=Window}, Mode=TwoWay}">
+                <ToggleButton.Style>
+                    <Style TargetType="ToggleButton" BasedOn="{StaticResource CaptionCommand}">
+                        <Setter Property="AutomationProperties.Name" Value="窗口置顶"/>
+                        <Style.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter Property="AutomationProperties.Name" Value="取消置顶"/>
+                                <Setter Property="Background" Value="#395FE1FD"/>
+                                <Setter Property="Foreground" Value="#79E7FF"/>
+                            </Trigger>
+                        </Style.Triggers>
+                    </Style>
+                </ToggleButton.Style>
+                <md:PackIcon Width="18" Height="18">
+                    <md:PackIcon.Style>
+                        <Style TargetType="md:PackIcon">
+                            <Setter Property="Kind" Value="PinOutline"/>
+                            <Setter Property="RenderTransformOrigin" Value="0.5,0.5"/>
+                            <Setter Property="RenderTransform"><Setter.Value><RotateTransform Angle="38"/></Setter.Value></Setter>
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding IsChecked, ElementName=Pin}" Value="True">
+                                    <Setter Property="Kind" Value="Pin"/>
+                                    <Setter Property="RenderTransform" Value="{x:Static Transform.Identity}"/>
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </md:PackIcon.Style>
+                </md:PackIcon>
+            </ToggleButton>
+            <Border Width="1" Height="16" Background="#42FFFFFF" Margin="6,0"/>
+            <Button x:Name="Minimize" AutomationProperties.Name="最小化" Style="{StaticResource CaptionCommand}" Click="MinimizeClick">
+                <Path Style="{StaticResource CaptionSymbol}" Data="M1,1 H12"/>
+            </Button>
+            <Button x:Name="Maximize" Click="MaximizeClick">
+                <Button.Style>
+                    <Style TargetType="Button" BasedOn="{StaticResource CaptionCommand}">
+                        <Setter Property="AutomationProperties.Name" Value="最大化"/>
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding WindowState, RelativeSource={RelativeSource AncestorType=Window}}" Value="Maximized">
+                                <Setter Property="AutomationProperties.Name" Value="还原"/>
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Button.Style>
+                <Path>
+                    <Path.Style>
+                        <Style TargetType="Path" BasedOn="{StaticResource CaptionSymbol}">
+                            <Setter Property="Data" Value="M1,1 H11 V11 H1 Z"/>
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding WindowState, RelativeSource={RelativeSource AncestorType=Window}}" Value="Maximized">
+                                    <Setter Property="Data" Value="M1,4 H10 V13 H1 Z M4,4 V1 H13 V10 H10"/>
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Path.Style>
+                </Path>
+            </Button>
+            <Button x:Name="Close" AutomationProperties.Name="关闭" Style="{StaticResource CloseCommand}" Click="CloseClick">
+                <Path Style="{StaticResource CaptionSymbol}" Data="M1,1 L11,11 M11,1 L1,11"/>
+            </Button>
+        </StackPanel>
+    </Grid>
+</UserControl>

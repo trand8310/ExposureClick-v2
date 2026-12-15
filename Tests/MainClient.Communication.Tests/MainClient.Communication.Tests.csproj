@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Shared\CopyDataMessage.cs" Link="CopyDataMessage.cs" />
+    <Compile Include="..\..\Shared\BrowserStartupTiming.cs" Link="BrowserStartupTiming.cs" />
+    <Compile Include="..\..\MainClient\Common\BrowserStartupPhaseSample.cs" Link="BrowserStartupPhaseSample.cs" />
+    <Compile Include="..\..\MainClient\Common\CefMessageQueue.cs" Link="CefMessageQueue.cs" />
+    <Compile Include="..\..\MainClient\Common\CefTaskAcknowledgement.cs" Link="CefTaskAcknowledgement.cs" />
+    <Compile Include="..\..\MainClient\Common\BrowserStartupGate.cs" Link="BrowserStartupGate.cs" />
+    <Compile Include="..\..\MainClient\Common\ProxyTaskGroup.cs" Link="ProxyTaskGroup.cs" />
+    <Compile Include="..\..\MainClient\Models\ProcessItem.cs" Link="ProcessItem.cs" />
+  </ItemGroup>
+</Project>

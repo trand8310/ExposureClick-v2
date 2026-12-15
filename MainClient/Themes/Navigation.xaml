@@ -1,0 +1,158 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:md="http://materialdesigninxaml.net/winfx/xaml/themes">
+
+    <!-- 延续 TitleSurface 左上角的蓝色，沿侧栏过渡到标题栏右端的靛蓝。 -->
+    <LinearGradientBrush x:Key="RailBackground" StartPoint="0,0" EndPoint=".18,1">
+        <GradientStop Color="#385792"/>
+        <GradientStop Color="#4667AB" Offset=".32"/>
+        <GradientStop Color="#455993" Offset="1"/>
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="RailForeground" Color="#E4EDFF"/>
+    <SolidColorBrush x:Key="RailRule" Color="#40BCD9FF"/>
+    <LinearGradientBrush x:Key="RailTopRule" StartPoint="0,.5" EndPoint="1,.5">
+        <GradientStop Color="#007ACBFF" Offset="0"/>
+        <GradientStop Color="#607ACBFF" Offset=".24"/>
+        <GradientStop Color="#B39DE8FF" Offset=".5"/>
+        <GradientStop Color="#607ACBFF" Offset=".76"/>
+        <GradientStop Color="#007ACBFF" Offset="1"/>
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="RailActiveText" Color="#173D87"/>
+    <SolidColorBrush x:Key="RailActiveIcon" Color="#165AC7"/>
+    <LinearGradientBrush x:Key="RailSelected" StartPoint="0,0" EndPoint="1,.8">
+        <GradientStop Color="#D5F2FF"/>
+        <GradientStop Offset=".6" Color="#C9E2FF"/>
+        <GradientStop Offset="1" Color="#C6D7FF"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="RailSelectedEdge" StartPoint="0,0" EndPoint=".8,1">
+        <GradientStop Color="#8AD9FF"/>
+        <GradientStop Offset="1" Color="#93ACF6"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="RailMarker" StartPoint=".5,0" EndPoint=".5,1">
+        <GradientStop Color="#078FD9"/>
+        <GradientStop Offset="1" Color="#3C59DC"/>
+    </LinearGradientBrush>
+
+    <DrawingImage x:Key="AppSymbol">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Geometry="M1,10 L18,1 35,10 18,19 Z">
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint=".95,.6">
+                            <GradientStop Color="#94FFF4"/>
+                            <GradientStop Color="#56C2FF" Offset="1"/>
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#879DFF" Geometry="M1,18 L6,15 18,22 30,15 35,18 18,27 Z"/>
+                <GeometryDrawing Brush="#AD8BFF" Geometry="M1,26 L6,23 18,30 30,23 35,26 18,35 Z"/>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <DrawingBrush x:Key="RailArtwork" Stretch="Uniform" ViewboxUnits="Absolute" Viewbox="0,0,164,164">
+        <DrawingBrush.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Geometry="M-14,65 L66,22 146,65 66,108 Z M-14,76 L66,119 146,76 M-14,87 L66,130 146,87 M-14,98 L66,141 146,98 M-14,109 L66,152 146,109 M-14,120 L66,163 146,120 M-14,131 L66,174 146,131">
+                    <GeometryDrawing.Pen>
+                        <Pen Thickness="1">
+                            <Pen.Brush>
+                                <LinearGradientBrush StartPoint=".12,0" EndPoint=".55,1">
+                                    <GradientStop Color="#0054C7FF"/>
+                                    <GradientStop Offset=".43" Color="#5581DFFF"/>
+                                    <GradientStop Offset=".7" Color="#49A6B9FF"/>
+                                    <GradientStop Offset="1" Color="#00A6B9FF"/>
+                                </LinearGradientBrush>
+                            </Pen.Brush>
+                        </Pen>
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M-5,60 L66,22 146,65 66,108 -5,70Z">
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,1" EndPoint="1,0">
+                            <GradientStop Color="#2659CEFF"/>
+                            <GradientStop Color="#0062CEFF" Offset="1"/>
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#8786EEFF" Geometry="M61,108 L66,105 71,108 66,111 Z M141,65 L146,62 151,65 146,68 Z"/>
+            </DrawingGroup>
+        </DrawingBrush.Drawing>
+    </DrawingBrush>
+
+    <Style x:Key="RailLabel" TargetType="TextBlock">
+        <Setter Property="VerticalAlignment" Value="Center"/>
+        <Setter Property="Margin" Value="11,0,0,0"/>
+        <Setter Property="Visibility" Value="{Binding RailLabelVisibility, RelativeSource={RelativeSource AncestorType=Window}}"/>
+    </Style>
+    <!-- 焦点和选中状态分开，只有键盘导航时才在外侧提示焦点。 -->
+    <Style x:Key="RailFocus" TargetType="Control">
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Control">
+                    <Border Margin="-3" CornerRadius="11" BorderBrush="#89E4FF"
+                            BorderThickness="{DynamicResource SinglePixelThickness}" IsHitTestVisible="False"/>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="RailItem" TargetType="TabItem">
+        <Setter Property="FocusVisualStyle" Value="{StaticResource RailFocus}"/>
+        <Setter Property="Foreground" Value="{StaticResource RailForeground}"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="BorderBrush" Value="Transparent"/>
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="Height" Value="42"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Margin" Value="0,0,0,6"/>
+        <Setter Property="AutomationProperties.Name" Value="{Binding Header, RelativeSource={RelativeSource Self}}"/>
+        <Setter Property="ToolTip" Value="{Binding Header, RelativeSource={RelativeSource Self}}"/>
+        <Setter Property="ToolTipService.Placement" Value="Right"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="TabItem">
+                    <Grid>
+                        <Border x:Name="Surface" Background="{TemplateBinding Background}" CornerRadius="8"
+                                BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{DynamicResource SinglePixelThickness}"/>
+                        <Border x:Name="SelectedMarker" Visibility="Collapsed" HorizontalAlignment="Left" VerticalAlignment="Center"
+                                Width="3" Height="18" Margin="4,0,0,0" CornerRadius="1.5" Background="{StaticResource RailMarker}"/>
+                        <StackPanel Orientation="Horizontal" Margin="12,0,0,0">
+                            <md:PackIcon x:Name="Icon" Width="20" Height="20" VerticalAlignment="Center"
+                                         Kind="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}"/>
+                            <TextBlock Style="{StaticResource RailLabel}" Text="{TemplateBinding Header}"/>
+                        </StackPanel>
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="#208CCBFF"/>
+                            <Setter Property="Foreground" Value="White"/>
+                        </Trigger>
+                        <Trigger Property="IsSelected" Value="True">
+                            <Setter Property="Background" Value="{StaticResource RailSelected}"/>
+                            <Setter Property="BorderBrush" Value="{StaticResource RailSelectedEdge}"/>
+                            <Setter TargetName="SelectedMarker" Property="Visibility" Value="Visible"/>
+                            <Setter TargetName="Icon" Property="Foreground" Value="{StaticResource RailActiveIcon}"/>
+                            <Setter Property="Foreground" Value="{StaticResource RailActiveText}"/>
+                            <Setter Property="FontWeight" Value="Bold"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- 页签只在左栏绘制标题，右侧独立呈现 SelectedContent，统计和日志不随页面重建。 -->
+    <Style x:Key="NavigationTabs" TargetType="TabControl">
+        <Setter Property="TabStripPlacement" Value="Left"/>
+        <Setter Property="ItemContainerStyle" Value="{StaticResource RailItem}"/>
+        <Setter Property="Margin" Value="10,16,10,0"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="TabControl">
+                    <StackPanel IsItemsHost="True" Orientation="Vertical"
+                                KeyboardNavigation.TabNavigation="Once" KeyboardNavigation.DirectionalNavigation="Cycle"/>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

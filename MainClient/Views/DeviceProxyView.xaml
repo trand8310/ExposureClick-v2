@@ -1,0 +1,45 @@
+<UserControl x:Class="MainClient.Views.DeviceProxyView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:md="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:ui="clr-namespace:MainClient.Controls">
+    <ui:SettingsPanel FirstColumnRatio="0.5">
+        <md:Card Style="{StaticResource SectionCard}">
+            <StackPanel>
+                <ContentControl Style="{StaticResource Section}" Tag="CellphoneLink" Content="设备设置"/>
+                <DockPanel Style="{StaticResource Field}">
+                    <TextBlock Style="{StaticResource Caption}" Text="设备 API"/>
+                    <TextBox md:HintAssist.Hint="输入设备接口地址" Text="{Binding Settings.DevApiUrl}"/>
+                </DockPanel>
+                <Grid Height="39">
+                    <CheckBox Content="使用系统设备信息" IsChecked="{Binding Settings.UsingSystemDevs}"/>
+                </Grid>
+                <DockPanel Style="{StaticResource Field}">
+                    <TextBlock Style="{StaticResource Caption}" Text="设备来源"/>
+                    <RadioButton Content="随机库" IsChecked="{Binding Settings.UseRandom}" Margin="0,0,24,0"/>
+                    <RadioButton Content="真机库" IsChecked="{Binding Settings.UseReal}"/>
+                </DockPanel>
+            </StackPanel>
+        </md:Card>
+        <md:Card Style="{StaticResource SectionCard}">
+            <StackPanel>
+                <ContentControl Style="{StaticResource Section}" Tag="Lan" Content="代理设置"/>
+                <DockPanel Style="{StaticResource Field}">
+                    <TextBlock Style="{StaticResource Caption}" Text="代理 API"/>
+                    <TextBox md:HintAssist.Hint="输入代理接口地址" Text="{Binding Settings.AllIpApiUrl}"/>
+                </DockPanel>
+                <DockPanel Style="{StaticResource Field}">
+                    <TextBlock Style="{StaticResource Caption}" Text="IP 有效期"/>
+                    <ui:NumberBox Value="{Binding Settings.IpValiditySeconds}" Maximum="86400"/>
+                    <TextBlock Style="{StaticResource Unit}" Text="秒（0 表示不限）"/>
+                </DockPanel>
+                <UniformGrid Columns="2" Height="78">
+                    <CheckBox Content="代理模式" IsChecked="{Binding Settings.IsProxyMode}"/>
+                    <CheckBox Content="真实 IP" IsChecked="{Binding Settings.RealIp}"/>
+                    <CheckBox Content="检测 IP 有效性" IsChecked="{Binding Settings.CheckIp}"/>
+                    <CheckBox Content="IP 地区校验" IsEnabled="False"/>
+                </UniformGrid>
+            </StackPanel>
+        </md:Card>
+    </ui:SettingsPanel>
+</UserControl>

@@ -1,0 +1,1092 @@
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.2 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.2 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.2 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.4 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.5 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.93 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.4-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/602.1.38 (KHTML, like Gecko) Version/14.0 Mobile/14A300 Safari/602.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.2-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_0 like Mac OS X) AppleWebKit/602.1.38 (KHTML, like Gecko) Version/13.0 Mobile/14A300 Safari/602.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.93 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/129.0.336390422 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.12.0.18 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.93 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/69.0.3497.105 Mobile/15E148 Safari/605.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.6.10 (Baidu; P2 13.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/8.5.0.14 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.0.11 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 baiduboxapp/11.23.5.16 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/23.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.3) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 flyflow/5.2.0.30 info baiduboxapp/4.13.5.30 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mozilla/5.0 (iPhone; CPU iPhone OS 11_0 like Mac OS X) AppleWebKit/604.1.38 (KHTML, like Gecko) Version/11.0 Mobile/15A372 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A393 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 14.0) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17E262 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17H35 Quark/4.2.6.1068 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.7.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.4-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.5) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.4.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.5.10 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 baiduboxapp/11.24.5.10 (Baidu; P2 13.3.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.16.0 main%2F1.0 baiduboxapp/11.20.0.17 (Baidu; P2 13.3) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.0.18 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 baiduboxapp/11.23.0.16 (Baidu; P2 14.0) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.0.16 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.0.16 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.5.10 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.5.10 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 14.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/29.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17H35 Quark/4.1.0.1030 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) BaiduBoxApp/10.2.5 iPhone; CPU iPhone OS 14_0 like Mac OS X Mobile/18A373 Safari/602.1 baiduboxapp/10.2.5.11 (Baidu; P2 14.0)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.5.10 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.5.10 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.4.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.10.0.16 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17G68 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.8.0/jxedtIphone-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17H35 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17H35 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.0.17 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SGInfo/750/1624/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.17.0 main%2F1.0 baiduboxapp/11.21.0.23 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/14.0b12646 Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.5.10 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A393 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/17G80 UCBrowser/11.0.6.831 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/0_01.0.4.8_enohpi_8022_2421/1.6.31_2C2%258enohPi/1099a/14A14C7B0ED24033356858156841598003BF66B06FRKCQPBKQC/1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.6.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 14.0) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/85.0.4183.109 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.7.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A8395 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.5.10 (Baidu; P2 13.4.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/83.0.4103.88 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.93 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/5.9.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/7.7.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17G68 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.7.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.8.0/jxedtIphone-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.6.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.1.3) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.1.2) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SGInfo/1242/2208/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.93 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/17H35 UCBrowser/10.9.7.762 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A373 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/95.0.296015020 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.7) NABar/1.0 webCore=0x10b86f200-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.0.10 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.4) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17B84 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/70.0.3538.75 Mobile/15E148 Safari/605.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.15.5.16 (Baidu; P2 13.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A373 Quark/4.2.3.1059 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.17.0 main%2F1.0 baiduboxapp/11.21.0.23 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.0.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/26.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.93 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.2-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17G80 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.5.10 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SearchCraft/3.6.2 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17F80 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/11.26.1.10 (Baidu; P2 13.4.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17A878 Quark/4.2.6.1068 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.3.6.10 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X; en-US) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/18A393 UCBrowser/11.3.5.1203 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.1.2) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.6.10 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.13.5.11 (Baidu; P2 13.4.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 light%2F1.0%20themeUA%3DTheme%2Fdefault baiduboxapp/11.23.5.16 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.6.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.3.6.10 (Baidu; P2 13.6.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/7.7.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.77 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.23.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.12.0.18 (Baidu; P2 14.0.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.6.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/12.0.5.9 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.12.0.18 (Baidu; P2 13.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/0.0.0 main%2F1.0 flyflow/5.5.0.30 info baiduboxapp/4.21.5.30 (Baidu; P2 14.0.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.10.0.10 (Baidu; P2 13.5)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/80.0.3987.95 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.17.0 baiduboxapp/11.21.0.23 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.0.10 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.15.0 main%2F1.0 baiduboxapp/11.19.0.18 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.0.16 (Baidu; P2 13.3) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.5.10 (Baidu; P2 13.5.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.15.0 main%2F1.0 baiduboxapp/11.19.0.18 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.3.6.10 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.18.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.3.5.10 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/73.0.3683.68 Mobile/15E148 Safari/605.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 info baiduboxapp/4.7.1.10 (Baidu; P2 13.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/0.0.0 main%2F1.0 hao123/7.3.0.50 info baiduboxapp/4.21.5.50 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A373 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 light%2F1.0%20themeUA%3DTheme%2Fdefault baiduboxapp/11.24.5.10 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 info baiduboxapp/4.5.0.10 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17A844 Quark/4.2.4.1061 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.4.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.5.10 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 info baiduboxapp/4.21.5.10 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.5.10 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.17.0 main%2F1.0 baiduboxapp/11.21.0.23 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/83.0.4103.88 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A373 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.6.10 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.5) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17C54 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.17.0 main%2F1.0 baiduboxapp/11.21.0.23 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/609.3.5 (KHTML, like Gecko) Mobile/17H35 QHBrowser/317 QihooBrowser/4.0.10-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SGInfo/828/1792/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.2.0.6 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.4.5.14 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.3) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.6.1) NABar/1.0 webCore=0x1233f6c00-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/0_01.0.4.8_enohpi_8022_2421/1.6.31_2C2%258enohPi/1099a/14A14C7B0ED24033356858156841598003BF66B06FRKCQPBKQC/1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.6.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 14.0) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/85.0.4183.109 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.7.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A8395 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.5.10 (Baidu; P2 13.4.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/83.0.4103.88 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.93 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/5.9.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/7.7.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17G68 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.7.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.8.0/jxedtIphone-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.6.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.1.3) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.1.2) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SGInfo/1242/2208/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.93 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/17H35 UCBrowser/10.9.7.762 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A373 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/95.0.296015020 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.7) NABar/1.0 webCore=0x10b86f200-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.0.10 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.4) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17B84 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/70.0.3538.75 Mobile/15E148 Safari/605.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.15.5.16 (Baidu; P2 13.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A373 Quark/4.2.3.1059 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.17.0 main%2F1.0 baiduboxapp/11.21.0.23 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.0.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/26.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.93 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.2-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17G80 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.5.10 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SearchCraft/3.6.2 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17F80 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/11.26.1.10 (Baidu; P2 13.4.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17A878 Quark/4.2.6.1068 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.3.6.10 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X; en-US) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/18A393 UCBrowser/11.3.5.1203 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.1.2) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.6.10 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.13.5.11 (Baidu; P2 13.4.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 light%2F1.0%20themeUA%3DTheme%2Fdefault baiduboxapp/11.23.5.16 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.6.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.3.6.10 (Baidu; P2 13.6.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/7.7.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/86.0.4240.77 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.23.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.12.0.18 (Baidu; P2 14.0.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.6.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/12.0.5.9 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.12.0.18 (Baidu; P2 13.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/0.0.0 main%2F1.0 flyflow/5.5.0.30 info baiduboxapp/4.21.5.30 (Baidu; P2 14.0.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.10.0.10 (Baidu; P2 13.5)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/80.0.3987.95 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.17.0 baiduboxapp/11.21.0.23 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.0.10 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.15.0 main%2F1.0 baiduboxapp/11.19.0.18 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.0.16 (Baidu; P2 13.3) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.5.10 (Baidu; P2 13.5.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.15.0 main%2F1.0 baiduboxapp/11.19.0.18 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.3.6.10 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.18.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.3.5.10 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/73.0.3683.68 Mobile/15E148 Safari/605.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 info baiduboxapp/4.7.1.10 (Baidu; P2 13.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/0.0.0 main%2F1.0 hao123/7.3.0.50 info baiduboxapp/4.21.5.50 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A373 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 light%2F1.0%20themeUA%3DTheme%2Fdefault baiduboxapp/11.24.5.10 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 info baiduboxapp/4.5.0.10 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17A844 Quark/4.2.4.1061 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.4.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.5.10 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 info baiduboxapp/4.21.5.10 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.5.10 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.17.0 main%2F1.0 baiduboxapp/11.21.0.23 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/83.0.4103.88 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A373 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.6.10 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.5) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17C54 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.17.0 main%2F1.0 baiduboxapp/11.21.0.23 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/609.3.5 (KHTML, like Gecko) Mobile/17H35 QHBrowser/317 QihooBrowser/4.0.10-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SGInfo/828/1792/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.3.6.10 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.3) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.6.1) NABar/1.0 webCore=0x1233f6c00-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.10.0.16 (Baidu; P2 13.3)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.0.18 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.12.0 main%2F1.0 baiduboxapp/11.16.0.19 (Baidu; P2 13.5.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.4.5.14 (Baidu; P2 14.0)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.10.0.16 (Baidu; P2 14.0.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/79.0.3945.73 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.5.10 (Baidu; P2 14.0) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/609.3.5 (KHTML, like Gecko) Mobile/17H35 QHBrowser/353 QihooBrowser/4.0.15-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/12.0.6.12 (Baidu; P2 14.0.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.0.11 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.12.0.18 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/84.0.4147.71 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 info baiduboxapp/4.13.5.10 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.0.18 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 baiduboxapp/11.23.5.16 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.15.0 main%2F1.0 baiduboxapp/11.19.0.18 (Baidu; P2 14.0) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.3.1.10 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.0.11 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17F80 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/85.0.4183.109 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Sogousearch/Ios/5.9.8-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/84.0.4147.71 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.12.5 main%2F1.0 baiduboxapp/11.16.5.16 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.10.0.16 (Baidu; P2 13.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/69.0.3497.91 Mobile/15E148 Safari/605.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17H35 Quark/4.1.3.1034 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.0.16 (Baidu; P2 13.5) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 14.0) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Mb2345Browser/5.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17G68 Quark/3.5.1.972 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 light%2F1.0%20themeUA%3DTheme%2Fdefault baiduboxapp/11.23.5.16 (Baidu; P2 13.5.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/12.0.6.12 (Baidu; P2 13.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.6.10 (Baidu; P2 13.6.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 DuckDuckGo/7 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/129.0.336390422 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone 91; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0 MQQBrowser/7.0.1 Mobile/15E148 Safari/8536.25 MttCustomUA/2-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/112.0.316532311 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/72.0.3626.101 Mobile/15E148 Safari/605.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SGInfo/828/1792/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/81.0.4044.124 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.2.1.11 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17E262 Quark/4.1.5.1041 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A5301v Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/77.0.3865.103 Mobile/15E148 Safari/605.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.23.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SGInfo/828/1792/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17E255 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.23.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.0.0.12 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0 EdgiOS/45.8.14 Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.12.0 main%2F1.0 baiduboxapp/11.16.0.19 (Baidu; P2 13.6.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A393 Quark/4.1.3.1034 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.16.0 main%2F1.0 baiduboxapp/11.20.0.17 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.0.16 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0 MQQBrowser/10.8.3 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.3.5.10 (Baidu; P2 13.3.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/80.0.3987.95 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18A373 Quark/4.2.2.1053 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.3.9.11 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.12.0.13 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.16.0 main%2F1.0 baiduboxapp/11.20.0.17 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.0.18 (Baidu; P2 13.4) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) CriOS/55.0.2883.79 Mobile/17F80 Safari/602.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.5.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.2) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.23.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/29.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17G68 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.13.5.11 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Version/11.0 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SearchCraft/3.2.0 (Baidu; P2 13.5.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko)  SogouNovel ios V6.6.2-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.4.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17A878 Quark/3.5.2.976 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.21.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 flyflow/5.5.0.30 info baiduboxapp/4.21.5.30 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 DawnBlackBoard/5.8.4-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SearchCraft/3.6.2 (Baidu; P2 13.5.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 flyflow/5.2.0.30 info baiduboxapp/4.13.5.30 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_2 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18B5083a Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/12.0.6.12 (Baidu; P2 13.4.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) BaiduBoxApp/10.2.2 iPhone; CPU iPhone OS 13_7 like Mac OS X Mobile/17H35 Safari/602.1 baiduboxapp/10.2.2.11 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.23.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPod touch; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.2 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_2 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17B102 Quark/4.2.4.1061 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/8.6.5.11 (Baidu; P2 13.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/75.0.3770.103 Mobile/15E148 Safari/605.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/0.0.0 main%2F1.0 flyflow/5.5.0.30 info baiduboxapp/4.21.5.30 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.3) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.2.0.6 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.5.15 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_2 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17B102 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17G68 Quark/4.2.5.1066 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.2.2) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.10.0.10 (Baidu; P2 13.5.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17C54 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/28.2  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 flyflow/5.5.0.30 info baiduboxapp/4.21.5.30 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.15.5.16 (Baidu; P2 13.6.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SearchCraft/3.6.2 (Baidu; P2 14.0.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.15.0 main%2F1.0 baiduboxapp/11.19.0.18 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 13.2.3) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 13.3) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.9.0.16 (Baidu; P2 13.3.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.0.18 (Baidu; P2 13.1.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.3) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 info baiduboxapp/4.21.5.10 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.23.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU OS 13_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/29.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.19.3-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.13.0.24 (Baidu; P2 13.6.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.9.0.10 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 14.0) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.9.5.10 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/119.0.324025186 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.10-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/121.0.326606761 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.2) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 info baiduboxapp/3.9.0.13 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.3.1.10 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/28.2  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.5.5.10 (Baidu; P2 13.3)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/604.1.34 (KHTML, like Gecko) CriOS/67.0.3396.69 Mobile/18A393 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko)  SogouNovel ios V6.6.2-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.0.11 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/0.0.0 main%2F1.0 info baiduboxapp/4.21.5.10 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/29.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.2.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.2.1.11 (Baidu; P2 13.6.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/7.6.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.5.10 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17D50 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.7.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.5.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17G80 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SGInfo/750/1334/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/83.0.4103.88 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.12.0.18 (Baidu; P2 13.4.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/81.0.4044.124 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/7.3.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/70.0.3538.75 Mobile/15E148 Safari/605.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 baiduboxapp/11.23.0.16 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.12.5 main%2F1.0 baiduboxapp/11.16.5.16 (Baidu; P2 14.0.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/78.0.3904.84 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/85.0.4183.109 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148JXEDT/8.7.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.4.0.11 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.0.18 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.0.6 (Baidu; P2 14.0) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.9.0.16 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 13.1.2) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 13.1.2) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/8.6.5.11 (Baidu; P2 14.0)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/11.26.1.10 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 13.6) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 13.1.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.5.10 (Baidu; P2 14.0)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/12.0.5.10 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.12.0.18 (Baidu; P2 13.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/84.0.4147.122 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.0.18 (Baidu; P2 13.3) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/111.0.314264656 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0 MQQBrowser/9.0.3 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/29.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.10.0.16 (Baidu; P2 14.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_2 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/18B5072f Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.5.15 (Baidu; P2 13.6.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.8.7.10 (Baidu; P2 14.0.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/12.0.6.12 (Baidu; P2 13.5.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 13.1.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.4.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.5.15 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/29.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X; en-US) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/17F80 UCBrowser/10.9.1.998 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17E262 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/609.3.5.0.2 (KHTML, like Gecko) Version/9.0 Mobile/13B143 Safari/601.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SGInfo/828/1792/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.3.1.10 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.12.5 main%2F1.0 baiduboxapp/11.16.5.16 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/84.0.4147.122 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 13.4) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/84.0.4147.122 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0 MQQBrowser/9.6.2 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 info baiduboxapp/4.13.5.10 (Baidu; P2 13.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) BaiduBoxApp/10.0.12 iPhone; CPU iPhone OS 13_6 like Mac OS X Mobile/17G68 Safari/602.1 pro baiduboxapp/10.0.12.11 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 flyflow/5.5.0.30 info baiduboxapp/4.21.5.30 (Baidu; P2 14.0.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/17G68 UCBrowser/11.0.6.831 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.0.16 (Baidu; P2 13.0) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.9.0.16 (Baidu; P2 13.4.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/17F75 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 baiduboxapp/11.26.5.14 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) BaiduBoxApp/9.3.6 iPhone; CPU iPhone OS 13_6 like Mac OS X Mobile/17G68 Safari/602.1 baiduboxapp/9.3.6.10 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 light%2F1.0%20themeUA%3DTheme%2Fdefault baiduboxapp/11.23.5.16 (Baidu; P2 14.0)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Mb2345Browser/5.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.0.10 (Baidu; P2 13.2.3) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.22.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/11.26.1.10 (Baidu; P2 13.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.23.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mozilla/5.0 (iPhone; CPU iPhone OS 11_0 like Mac OS X) AppleWebKit/604.1.38 (KHTML, like Gecko) Version/11.0 Mobile/15A372 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SearchCraft/3.6.2 (Baidu; P2 13.2.3)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.23.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/73.0.3683.68 Mobile/15E148 Safari/605.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.16.0 main%2F1.0 baiduboxapp/11.20.0.17 (Baidu; P2 13.3.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.15.5.16 (Baidu; P2 13.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.14.0 main%2F1.0 info baiduboxapp/4.13.0.10 (Baidu; P2 14.0.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/0.0.0 main%2F1.0 flyflow/5.5.0.30 info baiduboxapp/4.21.5.30 (Baidu; P2 14.0) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/10.9.0.10 (Baidu; P2 14.0)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.21.0 light%2F1.0%28WKWebView%29%20themeUA%3DTheme%2Fdefault baiduboxapp/11.25.5.15 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/8.6.5.11 (Baidu; P2 13.6.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/80.0.3973.0 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.1.11 (Baidu; P2 13.5.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 info baiduboxapp/4.4.0.10 (Baidu; P2 13.6.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.13.0.24 (Baidu; P2 13.5.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 info baiduboxapp/4.11.0.10 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.19.0 main%2F1.0 baiduboxapp/11.23.5.16 (Baidu; P2 13.4.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SogouMobileBrowser/5.23.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.9.0.16 (Baidu; P2 13.6)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.5.10 (Baidu; P2 14.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 14_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/69.0.3497.71 Mobile/15E148 Safari/605.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 main%2F1.0 baiduboxapp/11.9.0.16 (Baidu; P2 13.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 baiduboxapp/11.0.0.12 (Baidu; P2 13.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/19G71 Safari/604.1 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A348 GDTMobSDK/4.10.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19B81 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 15.1.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.2 Mobile/19C63 Safari/604.1 GDTMobSDK/4.8.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19D52 JXEDT/8.7.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 SGInfo/750/1334/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/106.0.5249.164 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SGInfo/1242/2208/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/11.0.5.829 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.17.807 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/131.0.3385.102 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.9.3.18 JsSdk/2.0 NetType/4G (News 7.9.3 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 SearchCraft/3.6.2 (Baidu; P2 15.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/30.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SP-engine/0.0.0 main%2F1.0 info baiduboxapp/4.21.5.10 (Baidu; P2 15.2.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 SogouMobileBrowser/5.23.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G82 baiduboxapp/11.3.6.10 (Baidu; P2 15.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.105 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A346 GDTMobSDK/4.8.4-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B74 Safari/604.1 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 15.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/104.0.5112.101 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/105.0.5195.136 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Mobile/19E241 Safari/604.1 GDTMobSDK/4.10.2-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F77 Safari/604.1 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1 GDTMobSDK/4.8.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X; en-US) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19A348 UCBrowser/11.3.5.1203 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X; en-US) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19B81 UCBrowser/11.2.4.1156 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SGInfo/1125/2436/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 baiduboxapp/10.13.5.11 (Baidu; P2 15.4.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/106.0.5249.168 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SogouMobileBrowser/5.23.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/10.9.19.815 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.15.793 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/132.0.3402.85 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/131.0.3385.102 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.9.2.22 JsSdk/2.0 NetType/WIFI (News 7.9.2 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 baiduboxapp/11.3.6.10 (Baidu; P2 15.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.0 Mobile/19A348 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19B81 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 15.1.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.2 Mobile/19C63 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19D52 JXEDT/8.6.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 SearchCraft/3.6.2 (Baidu; P2 15.4.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.101 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 15.7.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A346 GDTMobSDK/4.10.2-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B74 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/104.0.5112.97 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/105.0.5195.128 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Mobile/19E241 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F77 Safari/604.1 GDTMobSDK/4.8.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 GDTMobSDK/4.10.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A348 baiduboxapp/11.12.0.18 (Baidu; P2 15.0.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SGInfo/828/1792/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 JXEDT/8.8.0/jxedtIphone-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/106.0.5249.161 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.2.1079 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.3.1.1072 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/11.0.6.831 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.14.779 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/131.0.3385.104 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.9.1.20 JsSdk/2.0 NetType/4G (News 7.9.1 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 15.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/30.1  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 15.2.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 SogouMobileBrowser/5.23.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G82 baiduboxapp/11.3.5.10 (Baidu; P2 15.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.102 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A346 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B74 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/104.0.5112.100 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/105.0.5195.134 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Mobile/19E241 Safari/604.1 GDTMobSDK/4.8.4-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F77 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 GDTMobSDK/4.8.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1 GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A348 SGInfo/1242/2688/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 baiduboxapp/10.12.0.13 (Baidu; P2 15.2.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 JXEDT/8.7.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/106.0.5249.165 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.5.10 (Baidu; P2 15.7.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.2.6.1068 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/10.9.17.807 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.13.779 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/132.0.3402.88 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/131.0.3385.106 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.9.0.14 JsSdk/2.0 NetType/WIFI (News 7.9.0 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 SearchCraft/3.6.2 (Baidu; P2 15.7) webCore=0x10b86f200-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.0 Mobile/19A348 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19B81 GDTMobSDK/4.10.2-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.2 Mobile/19C63 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19D52 JXEDT/8.5.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 baiduboxapp/11.0.0.12 (Baidu; P2 15.4.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.106 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SogouMobileBrowser/5.23.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A346 GDTMobSDK/4.8.4-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B74 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/104.0.5112.98 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/105.0.5195.130 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Mobile/19E241 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F77 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 GDTMobSDK/4.10.2-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A348 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 15.0.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SGInfo/1125/2001/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/106.0.5249.163 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SP-engine/2.19.0 main%2F1.0 baiduboxapp/11.23.5.16 (Baidu; P2 15.7.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.1.1072 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/10.9.16.802 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.11.769 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/131.0.3385.108 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.8.9.15 JsSdk/2.0 NetType/4G (News 7.8.9 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 baiduboxapp/11.3.5.10 (Baidu; P2 15.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.0 Mobile/19A348 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19B81 GDTMobSDK/4.8.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.2 Mobile/19C63 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19D52 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 15.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 SearchCraft/3.6.2 (Baidu; P2 15.4.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.108 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SogouMobileBrowser/5.23.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A346 GDTMobSDK/4.10.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B74 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/104.0.5112.102 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/105.0.5195.133 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Mobile/19E241 Safari/604.1 GDTMobSDK/4.8.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F77 Safari/604.1 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 JXEDT/8.6.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A348 baiduboxapp/11.10.0.16 (Baidu; P2 15.0.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SGInfo/1242/2208/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 JXEDT/8.4.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/106.0.5249.166 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 GSA/129.0.336390422 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/10.9.15.793 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.8.757 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/132.0.3402.86 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/131.0.3385.103 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.9.2.22 JsSdk/2.0 NetType/WIFI (News 7.9.2 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.5.14 (Baidu; P2 15.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/30.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SP-engine/2.17.0 main%2F1.0 baiduboxapp/11.21.0.23 (Baidu; P2 15.2.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 SogouMobileBrowser/5.22.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G82 baiduboxapp/11.3.1.10 (Baidu; P2 15.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.109 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A346 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B74 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/104.0.5112.103 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/105.0.5195.135 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Mobile/19E241 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F77 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 GDTMobSDK/4.8.4-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A348 SGInfo/828/1792/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 baiduboxapp/10.13.5.11 (Baidu; P2 15.2.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 JXEDT/8.7.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1 GDTMobSDK/4.10.2-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/106.0.5249.167 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 15.7.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/10.9.14.779 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.19.815 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/131.0.3385.107 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.7.3.21 JsSdk/2.0 NetType/WIFI (News 7.7.3 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 SearchCraft/3.6.2 (Baidu; P2 15.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.0 Mobile/19A348 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19B81 GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.2 Mobile/19C63 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19D52 SP-engine/2.14.0 main%2F1.0 baiduboxapp/11.18.0.16 (Baidu; P2 15.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 baiduboxapp/11.3.6.10 (Baidu; P2 15.4.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.110 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SogouMobileBrowser/5.23.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A346 GDTMobSDK/4.8.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B74 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/104.0.5112.104 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/105.0.5195.137 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Mobile/19E241 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F77 Safari/604.1 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 GDTMobSDK/4.10.5-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A348 SP-engine/2.16.0 main%2F1.0 baiduboxapp/11.20.0.17 (Baidu; P2 15.0.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SGInfo/750/1624/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 JXEDT/8.8.0/jxedtIphone-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/106.0.5249.162 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SP-engine/2.21.0 main%2F1.0 baiduboxapp/11.25.0.16 (Baidu; P2 15.7.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/10.9.13.779 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.17.807 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/132.0.3402.87 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.6.5.11 JsSdk/2.0 NetType/4G (News 7.6.5 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 baiduboxapp/11.3.6.10 (Baidu; P2 15.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.0 Mobile/19A348 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19B81 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.2 Mobile/19C63 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19D52 SP-engine/2.15.0 main%2F1.0 baiduboxapp/11.19.0.18 (Baidu; P2 15.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 SearchCraft/3.6.2 (Baidu; P2 15.4.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.111 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SogouMobileBrowser/5.23.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A346 GDTMobSDK/4.10.2-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B74 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/104.0.5112.105 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/105.0.5195.138 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Mobile/19E241 Safari/604.1 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F77 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 GDTMobSDK/4.8.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1 GDTMobSDK/4.10.2-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A348 baiduboxapp/11.9.0.16 (Baidu; P2 15.0.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SGInfo/828/1792/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 JXEDT/8.6.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/106.0.5249.169 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 GSA/131.0.3385.102 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.3.1.1072 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/10.9.11.769 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.15.793 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/132.0.3402.89 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/131.0.3385.105 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.9.2.22 JsSdk/2.0 NetType/WIFI (News 7.9.2 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 SP-engine/2.18.0 main%2F1.0 baiduboxapp/11.22.5.12 (Baidu; P2 15.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/30.1  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SP-engine/0.0.0 main%2F1.0 info baiduboxapp/4.21.5.10 (Baidu; P2 15.2.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 SogouMobileBrowser/5.21.8-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G82 baiduboxapp/11.2.1.11 (Baidu; P2 15.6.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.112 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A346 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B74 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/104.0.5112.106 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/105.0.5195.139 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Mobile/19E241 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F77 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 GDTMobSDK/4.10.2-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A348 SP-engine/2.20.0 main%2F1.0 baiduboxapp/11.24.5.10 (Baidu; P2 15.0.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SGInfo/1242/2688/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1 GDTMobSDK/4.8.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.113 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SP-engine/2.19.0 main%2F1.0 baiduboxapp/11.23.0.16 (Baidu; P2 15.7.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/10.9.19.815 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.16.802 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/131.0.3385.109 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.8.3.14 JsSdk/2.0 NetType/WIFI (News 7.8.3 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 baiduboxapp/11.3.1.10 (Baidu; P2 15.7)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.0 Mobile/19A348 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19B81 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.2 Mobile/19C63 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19D52 SP-engine/2.13.0 main%2F1.0 baiduboxapp/11.17.0.16 (Baidu; P2 15.3.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 baiduboxapp/11.0.0.12 (Baidu; P2 15.4.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/106.0.5249.170 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 SogouMobileBrowser/5.23.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A346 GDTMobSDK/4.8.4-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B74 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/104.0.5112.107 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/105.0.5195.140 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Mobile/19E241 Safari/604.1 GDTMobSDK/4.8.4-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F77 Safari/604.1 GDTMobSDK/4.8.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 JXEDT/8.5.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.7 Mobile/19H12 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19A348 baiduboxapp/11.12.0.18 (Baidu; P2 15.0.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/19B81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19C63 SGInfo/1125/2436/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Mobile/19D52 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19E258 JXEDT/8.7.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.5 Mobile/19F83 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/107.0.5304.114 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H117 GSA/130.0.337455237 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19A346 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/19B74 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19C56 UCBrowser/10.9.17.807 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/19D50 UCBrowser/10.9.14.779 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/132.0.3402.90 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/131.0.3385.104 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19G71 NewsArticle/7.9.2.22 JsSdk/2.0 NetType/4G (News 7.9.2 15.600000)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 SP-engine/2.22.0 main%2F1.0 baiduboxapp/11.26.1.10 (Baidu; P2 15.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/30.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Mobile/20A5356a Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Mobile/20B5072b Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.2 Mobile/20C65 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.3 Mobile/20D47 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.4 Mobile/20E247 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.5 Mobile/20F66 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/20G75 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.7 Mobile/20H115 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/21A326 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/21B74 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Mobile/21C62 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Mobile/21D50 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/21E219 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/21F79 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/21G93 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/22A3354 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/22B5074a Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/22C152 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/22D63 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Mobile/20A5375a Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Mobile/20B5072b Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Mobile/20B110 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.2 Mobile/20C7753 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.3 Mobile/20D67 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.4 Mobile/20E252 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.5 Mobile/20F75 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/20G81 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.7 Mobile/20H30 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/21A340 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/21A350 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/21A360 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/21B91 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/21B101 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Mobile/21C66 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Mobile/21D61 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/21E236 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/21F90 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/21G101 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/22A3370 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/22B5082a Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/22C161 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/22D72 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20A5356a GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20B5072b GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/116.0.5845.118 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/117.0.5938.112 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.4 Mobile/20E247 Safari/604.1 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/118.0.5993.152 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/21B74 Safari/604.1 GDTMobSDK/4.8.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/119.0.6045.120 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Mobile/21D50 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/120.0.6099.216 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/22B5074a Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/121.0.6167.159 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20A5375a SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 16.0.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20B5072b baiduboxapp/11.12.0.18 (Baidu; P2 16.1.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.2 Mobile/20C7753 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20D67 JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20E252 GDTMobSDK/4.10.2-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.5 Mobile/20F75 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21A340 SGInfo/828/1792/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/21B91 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/119.0.6045.121 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21D61 baiduboxapp/10.13.5.11 (Baidu; P2 17.3.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/22A3370 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/121.0.6167.160 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/22C161 SogouMobileBrowser/5.23.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/20A5356a Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/20B5072b Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/20C65 UCBrowser/11.0.6.831 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_3 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/20D47 UCBrowser/10.9.19.815 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/21A326 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/21B74 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/21C62 UCBrowser/11.0.5.829 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/22A3354 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/22B5074a Quark/4.3.0.1075 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/133.0.3425.112 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/132.0.3402.85 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20G75 NewsArticle/7.9.2.22 JsSdk/2.0 NetType/WIFI (News 7.9.2 16.600000)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20H115 SearchCraft/3.6.2 (Baidu; P2 16.7)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/133.0.3425.113 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/132.0.3402.86 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21F79 NewsArticle/7.9.3.18 JsSdk/2.0 NetType/4G (News 7.9.3 17.500000)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21G93 baiduboxapp/11.3.6.10 (Baidu; P2 17.6)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/134.0.3448.105 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/133.0.3425.114 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/31.0  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Mobile/20B5072b Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20C7753 SP-engine/0.0.0 main%2F1.0 info baiduboxapp/4.21.5.10 (Baidu; P2 16.2.1) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.3 Mobile/20D67 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21A340 SogouMobileBrowser/5.23.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/21B91 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21C66 baiduboxapp/11.3.5.10 (Baidu; P2 17.2.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/120.0.6099.217 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/22B5082a SGInfo/1242/2208/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20A5356a GDTMobSDK/4.8.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Mobile/20B5072b Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/116.0.5845.119 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/117.0.5938.113 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/118.0.5993.153 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/21B74 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/119.0.6045.122 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/120.0.6099.218 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/22B5074a Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.4 Mobile/20E247 Safari/604.1 GDTMobSDK/4.8.7-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.5 Mobile/20F66 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20G75 GDTMobSDK/4.10.5-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.7 Mobile/20H115 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Mobile/21D50 Safari/604.1 GDTMobSDK/4.8.4-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21E219 JXEDT/8.9.1/jxedtIphone-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/21F79 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/22C152 GDTMobSDK/4.8.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/22D63 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_0_1 like Mac OS X; en-US) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/20A5375a UCBrowser/11.3.5.1203 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1_1 like Mac OS X; en-US) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/20B5072b UCBrowser/11.2.4.1156 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0_1 like Mac OS X; en-US) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/21A340 UCBrowser/11.4.6.1234 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1_1 like Mac OS X; en-US) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/21B91 UCBrowser/11.3.5.1203 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0_1 like Mac OS X; en-US) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/22A3370 UCBrowser/11.5.7.1256 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20C7753 SGInfo/1125/2436/3 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.3 Mobile/20D67 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20E252 baiduboxapp/10.12.0.13 (Baidu; P2 16.4.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Mobile/21C66 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21D61 SearchCraft/3.6.2 (Baidu; P2 17.3.1)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/119.0.6045.123 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/22B5082a Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/22C161 SP-engine/2.24.0 main%2F1.0 baiduboxapp/12.1.0.18 (Baidu; P2 18.2.1) NABar/1.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/20A5356a Quark/4.3.2.1082 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/20B5072b Quark/4.3.3.1083 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/21A326 Quark/4.3.0.1075 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/21B74 Quark/4.3.2.1082 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/22A3354 Quark/4.3.3.1083 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X; zh-cn) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/22B5074a Quark/4.3.1.1072 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/20C65 UCBrowser/10.9.19.815 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/21C62 UCBrowser/11.0.6.831 Mobile-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X; zh-CN) AppleWebKit/537.51.1 (KHTML, like Gecko) Mobile/22C152 UCBrowser/11.5.8.1260 Mobile-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/133.0.3425.115 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/132.0.3402.87 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/134.0.3448.106 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21E219 NewsArticle/7.9.2.22 JsSdk/2.0 NetType/WIFI (News 7.9.2 17.400000)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/134.0.3448.107 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20F66 baiduboxapp/11.3.6.10 (Baidu; P2 16.5)-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/20G75 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20H115 SP-engine/2.23.0 main%2F1.0 baiduboxapp/12.0.6.12 (Baidu; P2 16.7) NABar/1.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/21F79 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21G93 JXEDT/8.7.0-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/120.0.6099.219 Mobile/15E148 Safari/604.1-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/22B5074a Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/31.1  Mobile/15E148 Safari/605.1.15-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Mobile/20B5072b Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21A340 GDTMobSDK/4.8.7-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/21B91 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/22A3370 SogouMobileBrowser/5.23.0-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/121.0.6167.161 Mobile/15E148 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/20C7753 baiduboxapp/10.13.5.11 (Baidu; P2 16.2.1)-SuperFriday_9.8.8
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Mobile/21C66 Safari/604.1-SuperFriday_9.8.9
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/22C161 SGInfo/828/1792/2 Sogousearch/Ios/7.6.6 NoHead-SuperFriday_9.8.8

@@ -1,0 +1,224 @@
+<Window x:Class="MainClient.Views.MainWindow" x:ClassModifier="internal"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ui="clr-namespace:MainClient.Controls"
+        xmlns:views="clr-namespace:MainClient.Views"
+        xmlns:md="http://materialdesigninxaml.net/winfx/xaml/themes"
+        Title="{Binding Title}" Icon="{StaticResource AppSymbol}"
+        Width="980" Height="630" MinWidth="500" MinHeight="406" SizeChanged="ResizeWorkspace"
+        WindowStartupLocation="CenterScreen" Background="{StaticResource CanvasBrush}" Foreground="{StaticResource Ink}"
+        FontFamily="{StaticResource BodyFont}" FontSize="13" TextOptions.TextFormattingMode="Ideal"
+        UseLayoutRounding="True" SnapsToDevicePixels="True">
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="40" ResizeBorderThickness="6" GlassFrameThickness="0"
+                      CornerRadius="0" UseAeroCaptionButtons="False"/>
+    </WindowChrome.WindowChrome>
+    <Window.Resources>
+        <Style x:Key="MetricCell" TargetType="Border">
+            <Setter Property="BorderBrush" Value="{StaticResource Edge}"/>
+            <Setter Property="BorderThickness" Value="1,0,0,0"/>
+            <Setter Property="Margin" Value="0,3"/>
+            <Setter Property="Padding" Value="4,0"/>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding Columns, RelativeSource={RelativeSource AncestorType=UniformGrid}}" Value="3">
+                    <Setter Property="Margin" Value="0,1"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="MetricCaption" TargetType="ContentControl">
+            <Setter Property="Focusable" Value="False"/>
+            <Setter Property="IsTabStop" Value="False"/>
+            <Setter Property="Foreground" Value="{StaticResource Muted}"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ContentControl">
+                        <StackPanel Orientation="Horizontal">
+                            <md:PackIcon Kind="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}"
+                                         Width="15" Height="15" Margin="0,0,5,0" VerticalAlignment="Center"/>
+                            <ContentPresenter VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style x:Key="MetricValue" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="{StaticResource BodyFont}"/>
+            <Setter Property="FontSize" Value="19"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{StaticResource Ink}"/>
+        </Style>
+    </Window.Resources>
+    <DockPanel x:Name="WindowSurface">
+        <ui:WindowTitleBar x:Name="TitleBar" Height="46" DockPanel.Dock="Top"/>
+        <Border x:Name="Rail" DockPanel.Dock="Left" Width="164" Background="{StaticResource RailBackground}">
+            <DockPanel>
+                <Rectangle DockPanel.Dock="Top" Height="1" Fill="{StaticResource RailTopRule}" IsHitTestVisible="False"/>
+                <Border DockPanel.Dock="Bottom" BorderBrush="{StaticResource RailRule}" BorderThickness="0,1,0,0" Margin="10,0,10,10">
+                    <Button Command="{Binding OpenDirectory}" Style="{StaticResource MaterialDesignFlatButton}"
+                            AutomationProperties.Name="应用目录" ToolTip="打开应用目录" ToolTipService.Placement="Right"
+                            Foreground="{StaticResource RailForeground}" Background="Transparent" Height="40"
+                            HorizontalContentAlignment="Left" Padding="12,0,0,0" MinWidth="0" Margin="0,8,0,0">
+                        <StackPanel Orientation="Horizontal">
+                            <md:PackIcon Kind="FolderOpenOutline" VerticalAlignment="Center" Width="20" Height="20"/>
+                            <TextBlock Text="应用目录" FontFamily="{StaticResource BodyFont}" Style="{StaticResource RailLabel}"/>
+                        </StackPanel>
+                    </Button>
+                </Border>
+                <TabControl x:Name="SettingsTabs" DockPanel.Dock="Top" Style="{StaticResource NavigationTabs}" VerticalAlignment="Top">
+                    <TabItem Header="任务设置" Tag="ClipboardListOutline">
+                        <ScrollViewer Style="{x:Null}" Focusable="False" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                            <views:TaskSettingsView/>
+                        </ScrollViewer>
+                    </TabItem>
+                    <TabItem Header="设备与代理" Tag="MonitorCellphone">
+                        <ScrollViewer Style="{x:Null}" Focusable="False" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                            <views:DeviceProxyView/>
+                        </ScrollViewer>
+                    </TabItem>
+                    <TabItem Header="系统与通知" Tag="CogOutline">
+                        <ScrollViewer Style="{x:Null}" Focusable="False" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                            <views:SystemSettingsView/>
+                        </ScrollViewer>
+                    </TabItem>
+                </TabControl>
+                <Rectangle VerticalAlignment="Bottom" Height="164" Margin="0,0,0,8" Stretch="Fill" Fill="{StaticResource RailArtwork}"
+                           IsHitTestVisible="False" Visibility="{Binding RailLabelVisibility, RelativeSource={RelativeSource AncestorType=Window}}"/>
+            </DockPanel>
+        </Border>
+
+        <DockPanel>
+            <Border x:Name="Toolbar" DockPanel.Dock="Top" Height="64" Padding="18,0" Background="White"
+                    BorderBrush="{StaticResource Edge}" BorderThickness="0,0,0,1">
+                <DockPanel>
+                    <Button DockPanel.Dock="Right" Command="{Binding Toggle}" Style="{StaticResource Action}" Margin="9,0,0,0">
+                        <StackPanel Orientation="Horizontal">
+                            <md:PackIcon VerticalAlignment="Center" Width="21" Height="21" Margin="0,0,4,0">
+                                <md:PackIcon.Style>
+                                    <Style TargetType="md:PackIcon">
+                                        <Setter Property="Kind" Value="Play"/>
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding IsRunning}" Value="True">
+                                                <Setter Property="Kind" Value="Stop"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </md:PackIcon.Style>
+                            </md:PackIcon>
+                            <TextBlock Text="{Binding StartText}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+                    <Button MinWidth="100" DockPanel.Dock="Right" Command="{Binding Clear}" Height="36" Padding="12,0"
+                            Background="White" BorderBrush="{StaticResource InputEdge}" BorderThickness="1" Foreground="{StaticResource Ink}"
+                            AutomationProperties.Name="清理进程" ToolTip="清理本实例的浏览器进程和本目录残留进程">
+                        <StackPanel Orientation="Horizontal">
+                            <md:PackIcon Kind="Broom" Width="17" Height="17" VerticalAlignment="Center"/>
+                            <TextBlock Text="清理进程" VerticalAlignment="Center" Margin="6,0,0,0"/>
+                        </StackPanel>
+                    </Button>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <TextBlock x:Name="PageTitle" Text="{Binding SelectedItem.Header, ElementName=SettingsTabs}" FontSize="19"
+                                   FontWeight="Bold" VerticalAlignment="Center"/>
+                        <Border CornerRadius="12" Margin="12,0,0,0" Padding="9,4" VerticalAlignment="Center">
+                            <Border.Style>
+                                <Style TargetType="Border">
+                                    <Setter Property="Background" Value="#EDEFFF"/>
+                                    <Setter Property="TextElement.Foreground" Value="#505DC2"/>
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding IsRunning}" Value="True">
+                                            <Setter Property="Background" Value="#E3F7F0"/>
+                                            <Setter Property="TextElement.Foreground" Value="#067658"/>
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Border.Style>
+                            <StackPanel Orientation="Horizontal">
+                                <Ellipse Width="6" Height="6" Margin="0,0,6,0" Fill="{Binding Foreground, ElementName=StatusText}"/>
+                                <TextBlock x:Name="StatusText" Text="{Binding Status}" FontSize="12"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+
+            <DockPanel x:Name="Workspace" Margin="16,14">
+                <md:Card x:Name="MetricCard" DockPanel.Dock="Top" Style="{StaticResource SectionCard}" Padding="0,8" Margin="0,0,0,12">
+                    <UniformGrid x:Name="Metrics" Columns="6">
+                        <Border Style="{StaticResource MetricCell}" BorderThickness="0">
+                            <StackPanel HorizontalAlignment="Stretch">
+                                <ContentControl Content="提交数量" Tag="SendCheckOutline" Style="{StaticResource MetricCaption}"/>
+                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                    <TextBlock Text="{Binding Submitted}" Style="{StaticResource MetricValue}"/>
+                                </Viewbox>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource MetricCell}">
+                            <StackPanel HorizontalAlignment="Stretch">
+                                <ContentControl Content="UV" Tag="AccountMultipleOutline" Style="{StaticResource MetricCaption}"/>
+                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                    <TextBlock Text="{Binding Uv}" Style="{StaticResource MetricValue}" Foreground="{StaticResource Accent}"/>
+                                </Viewbox>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource MetricCell}">
+                            <StackPanel HorizontalAlignment="Stretch">
+                                <ContentControl Content="PV" Tag="EyeOutline" Style="{StaticResource MetricCaption}"/>
+                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                    <TextBlock Text="{Binding Pv}" Style="{StaticResource MetricValue}" Foreground="{StaticResource Turquoise}"/>
+                                </Viewbox>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource MetricCell}" BorderThickness="0" x:Name="ProcessMetric">
+                            <StackPanel HorizontalAlignment="Stretch">
+                                <ContentControl Content="活动进程" Tag="LayersTripleOutline" Style="{StaticResource MetricCaption}"/>
+                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                    <TextBlock Text="{Binding Processes}" Style="{StaticResource MetricValue}"/>
+                                </Viewbox>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource MetricCell}" ToolTip="当前进程可用的逻辑处理器数量">
+                            <StackPanel HorizontalAlignment="Stretch">
+                                <ContentControl Content="CPU" Tag="Memory" Style="{StaticResource MetricCaption}"/>
+                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                    <TextBlock Text="{Binding Cpu}" Style="{StaticResource MetricValue}"/>
+                                </Viewbox>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource MetricCell}">
+                            <StackPanel HorizontalAlignment="Stretch">
+                                <ContentControl Content="运行时间" Tag="ClockOutline" Style="{StaticResource MetricCaption}"/>
+                                <Viewbox StretchDirection="DownOnly" MaxHeight="23" HorizontalAlignment="Center">
+                                    <TextBlock Style="{StaticResource MetricValue}"><Run Text="{Binding Minutes, Mode=OneWay}"/><Run
+                                        Text=" 分钟" FontSize="12" FontWeight="Normal" FontFamily="{StaticResource BodyFont}"/></TextBlock>
+                                </Viewbox>
+                            </StackPanel>
+                        </Border>
+                    </UniformGrid>
+                </md:Card>
+                <Grid SizeChanged="ResizeSettings">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <ContentPresenter x:Name="SettingsHost" Content="{Binding SelectedContent, ElementName=SettingsTabs}"
+                                      HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+                    <md:Card x:Name="LogCard" Grid.Row="1" Style="{StaticResource SectionCard}" Margin="0,12,0,0" Padding="16,11">
+                        <DockPanel>
+                            <DockPanel x:Name="LogHeader" DockPanel.Dock="Top" Margin="0,0,0,9">
+                                <ContentControl Style="{StaticResource Section}" Tag="ConsoleLine" Content="运行日志" Margin="0"/>
+                                <CheckBox x:Name="AutoScroll" Content="自动滚动" HorizontalAlignment="Right" IsChecked="True"
+                                          Foreground="{StaticResource Muted}" FontSize="12" ToolTip="有新日志时自动滚动至最后一行"/>
+                            </DockPanel>
+                            <Border DockPanel.Dock="Top" Height="1" Background="{StaticResource Edge}" Margin="0,0,0,8"/>
+                            <TextBox x:Name="LogBox" Style="{x:Null}" IsReadOnly="True" IsUndoEnabled="False"
+                                     Foreground="#374463" BorderThickness="0" Padding="0" TextWrapping="Wrap"
+                                     FontFamily="{StaticResource BodyFont}" FontSize="13" Background="Transparent"
+                                     VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"/>
+                        </DockPanel>
+                    </md:Card>
+                </Grid>
+            </DockPanel>
+        </DockPanel>
+    </DockPanel>
+</Window>

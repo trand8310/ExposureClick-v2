@@ -1,0 +1,11 @@
+<Project>
+  <!-- CefClient 是单独的进程。按应用发布，避免将其浏览器依赖平铺进主程序目录。 -->
+  <Target Name="PublishCefClient" AfterTargets="Publish" Condition="'$(MSBuildProjectName)' == 'MainClient'">
+    <PropertyGroup>
+      <_CefPublishDir>$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)', '$(PublishDir)', 'CefClient'))</_CefPublishDir>
+    </PropertyGroup>
+    <MSBuild Projects="$(MSBuildThisFileDirectory)CefClient\CefClient.csproj"
+             Targets="Publish"
+             Properties="Configuration=$(Configuration);PublishDir=$(_CefPublishDir)" />
+  </Target>
+</Project>

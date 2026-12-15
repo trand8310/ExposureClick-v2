@@ -1,0 +1,52 @@
+<UserControl x:Class="MainClient.Views.TaskSettingsView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:md="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:ui="clr-namespace:MainClient.Controls">
+    <ui:SettingsPanel FirstColumnRatio="0.64" FirstColumnMinWidth="432">
+        <md:Card Style="{StaticResource SectionCard}">
+            <StackPanel>
+                <ContentControl Style="{StaticResource Section}" Tag="Tune" Content="任务参数"/>
+                <DockPanel Style="{StaticResource Field}">
+                    <TextBlock Style="{StaticResource Caption}" Text="任务 API"/>
+                    <TextBox md:HintAssist.Hint="输入任务接口地址" Text="{Binding Settings.TaskApiUrl}"/>
+                </DockPanel>
+                <DockPanel Style="{StaticResource Field}">
+                    <TextBlock Style="{StaticResource Caption}" Text="任务标识"/>
+                    <TextBox md:HintAssist.Hint="输入任务标识" Text="{Binding Settings.TaskIdentify}" Width="162" HorizontalAlignment="Left"/>
+                </DockPanel>
+                <WrapPanel ItemWidth="196" MaxWidth="392" HorizontalAlignment="Left">
+                    <DockPanel Style="{StaticResource Field}">
+                        <TextBlock Style="{StaticResource Caption}" Text="获取间隔"/>
+                        <ui:NumberBox Value="{Binding Settings.GetTaskInterval}" Minimum="100" Maximum="60000"/>
+                        <TextBlock Style="{StaticResource Unit}" Text="毫秒"/>
+                    </DockPanel>
+                    <DockPanel Style="{StaticResource Field}">
+                        <TextBlock Style="{StaticResource Caption}" Text="UV 间隔" Width="64"/>
+                        <ui:NumberBox Value="{Binding Settings.UVInterval}" Minimum="100" Maximum="99999"/>
+                        <TextBlock Style="{StaticResource Unit}" Text="毫秒"/>
+                    </DockPanel>
+                    <DockPanel Style="{StaticResource Field}">
+                        <TextBlock Style="{StaticResource Caption}" Text="并发数量"/>
+                        <ui:NumberBox Value="{Binding Settings.MaxParallel}" Minimum="1" Width="66"/>
+                    </DockPanel>
+                    <DockPanel Style="{StaticResource Field}">
+                        <TextBlock Style="{StaticResource Caption}" Text="任务倍速" Width="64"/>
+                        <ui:NumberBox Value="{Binding Settings.Multiple}" Width="66"/>
+                    </DockPanel>
+                </WrapPanel>
+            </StackPanel>
+        </md:Card>
+        <md:Card Style="{StaticResource SectionCard}">
+            <StackPanel>
+                <ContentControl Style="{StaticResource Section}" Tag="Web" Content="浏览器选项"/>
+                <UniformGrid Rows="4" Height="156">
+                    <CheckBox Style="{StaticResource SwitchRow}" Content="隐藏模式" IsChecked="{Binding Settings.IsHiddenMode}"/>
+                    <CheckBox Style="{StaticResource SwitchRow}" Content="开启缓存" IsChecked="{Binding Settings.EnableCache}"/>
+                    <CheckBox Style="{StaticResource SwitchRow}" Content="禁止加载图片" IsEnabled="False"/>
+                    <CheckBox Style="{StaticResource SwitchRow}" Content="点击视频/广告" IsChecked="{Binding Settings.OnceClick}"/>
+                </UniformGrid>
+            </StackPanel>
+        </md:Card>
+    </ui:SettingsPanel>
+</UserControl>

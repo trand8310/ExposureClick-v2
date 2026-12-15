@@ -1,0 +1,125 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <LinearGradientBrush x:Key="TitleSurface" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#385792"/>
+        <GradientStop Offset=".28" Color="#4667AB"/>
+        <GradientStop Offset=".64" Color="#6262AF"/>
+        <GradientStop Offset="1" Color="#455993"/>
+    </LinearGradientBrush>
+
+    <!-- 装饰只在中间延展，两端渐隐，缩放时独立于文字和系统按钮。 -->
+    <LinearGradientBrush x:Key="RibbonStroke" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#0051DFFF"/>
+        <GradientStop Offset=".24" Color="#BB47E5F8"/>
+        <GradientStop Offset=".52" Color="#A09EABFF"/>
+        <GradientStop Offset=".77" Color="#BAE6A6FF"/>
+        <GradientStop Offset="1" Color="#00B18FFF"/>
+    </LinearGradientBrush>
+    <DrawingBrush x:Key="TitleArtwork" Stretch="Fill" ViewboxUnits="Absolute" Viewbox="0,0,720,48">
+        <DrawingBrush.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Geometry="M0,49 C155,59 184,-24 364,12 S542,77 720,12 V64 H0Z">
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                            <GradientStop Color="#0026C5F8"/>
+                            <GradientStop Offset=".27" Color="#663688FC"/>
+                            <GradientStop Offset=".6" Color="#5D674AFF"/>
+                            <GradientStop Offset="1" Color="#005544BA"/>
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M40,-30 L40,2 C245,100 335,21 451,5 S612,-7 710,28 L710,-30Z">
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                            <GradientStop Color="#002DB4F6"/>
+                            <GradientStop Offset=".4" Color="#573977F5"/>
+                            <GradientStop Offset=".7" Color="#816F5CFF"/>
+                            <GradientStop Offset="1" Color="#00B57FFD"/>
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M0,53 C152,49 199,-1 323,30 S511,13 578,-8 L578,70 H0Z">
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,.12" EndPoint="1,.15">
+                            <GradientStop Color="#001595CD"/>
+                            <GradientStop Offset=".34" Color="#981DD0E5"/>
+                            <GradientStop Offset=".65" Color="#4C6383FF"/>
+                            <GradientStop Offset="1" Color="#00765DF7"/>
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M220,60 C351,76 460,-48 663,14 L698,0 L210,-22Z">
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                            <GradientStop Color="#005D3BE5"/>
+                            <GradientStop Offset=".6" Color="#706B4FF9"/>
+                            <GradientStop Offset=".76" Color="#59C56DEB"/>
+                            <GradientStop Offset="1" Color="#00A04FF0"/>
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="M0,53 C152,49 199,-1 323,30 S511,13 578,-8 M0,49 C155,59 184,-24 364,12 S542,77 720,12">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="{StaticResource RibbonStroke}" Thickness=".95"/>
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <DrawingGroup Opacity=".48">
+                    <GeometryDrawing Geometry="M-10,34 C160,50 212,-5 335,24 S541,30 606,-16 M-5,31 C160,46 212,-9 339,21 S548,38 615,-15 M-5,28 C160,41 212,-13 342,18 S554,46 624,-15 M-5,25 C160,36 212,-17 345,15 S560,54 633,-15 M-5,22 C160,31 212,-21 348,12 S566,62 642,-15">
+                        <GeometryDrawing.Pen><Pen Brush="{StaticResource RibbonStroke}" Thickness=".65"/></GeometryDrawing.Pen>
+                    </GeometryDrawing>
+                </DrawingGroup>
+            </DrawingGroup>
+        </DrawingBrush.Drawing>
+    </DrawingBrush>
+
+    <Style x:Key="CaptionCommand" TargetType="ButtonBase">
+        <Setter Property="WindowChrome.IsHitTestVisibleInChrome" Value="True"/>
+        <Setter Property="Foreground" Value="#EEF3FF"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="Width" Value="42"/>
+        <Setter Property="Margin" Value="0,0,0,0"/>
+        <Setter Property="ToolTipService.InitialShowDelay" Value="550"/>
+        <Setter Property="ToolTip" Value="{Binding Path=(AutomationProperties.Name), RelativeSource={RelativeSource Self}}"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ButtonBase">
+                    <Border Background="Transparent" Padding="2,0">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="6">
+                            <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"
+                                              SnapsToDevicePixels="False" UseLayoutRounding="False"/>
+                        </Border>
+                    </Border>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+        <Style.Triggers>
+            <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Background" Value="#32FFFFFF"/>
+                <Setter Property="Foreground" Value="White"/>
+            </Trigger>
+            <Trigger Property="IsPressed" Value="True">
+                <Setter Property="Background" Value="#53FFFFFF"/>
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+    <Style x:Key="CloseCommand" TargetType="Button" BasedOn="{StaticResource CaptionCommand}">
+        <Style.Triggers>
+            <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Background" Value="#E53952"/>
+            </Trigger>
+            <Trigger Property="IsPressed" Value="True">
+                <Setter Property="Background" Value="#BF2542"/>
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+    <Style x:Key="CaptionSymbol" TargetType="Path">
+        <Setter Property="Stroke" Value="{Binding Foreground, RelativeSource={RelativeSource AncestorType=ButtonBase}}"/>
+        <Setter Property="StrokeThickness" Value="1.25"/>
+        <Setter Property="StrokeLineJoin" Value="Round"/>
+        <Setter Property="StrokeStartLineCap" Value="Round"/>
+        <Setter Property="StrokeEndLineCap" Value="Round"/>
+        <Setter Property="SnapsToDevicePixels" Value="False"/>
+        <Setter Property="HorizontalAlignment" Value="Center"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+</ResourceDictionary>

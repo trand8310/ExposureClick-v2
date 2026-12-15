@@ -1,0 +1,10 @@
+<Project>
+  <!-- 两个进程共用部署根目录。构建时保留配置隔离和原来的相对路径。 -->
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'MainClient' Or '$(MSBuildProjectName)' == 'CefClient'">
+    <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <OutputPath>$(MSBuildThisFileDirectory)Build\$(Configuration)\</OutputPath>
+    <OutputPath Condition="'$(MSBuildProjectName)' == 'CefClient'">$(OutputPath)CefClient\</OutputPath>
+  </PropertyGroup>
+</Project>

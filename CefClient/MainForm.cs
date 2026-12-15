@@ -47,12 +47,17 @@ namespace CefClient
             response.EnsureSuccessStatusCode();
             return await response.Content.ReadAsStringAsync();
         }
-        private async Task<string> GetDev(string type = "android")
+        private async Task<string> GetDev(string type = "android", string brand = "")
         {
+            var url = $"http://117.21.200.18:9000/api/getdev.php?type={type}&count=1&t={System.DateTime.Now.Ticks}";
+            if (!string.IsNullOrWhiteSpace(brand))
+            {
+                url = url + $"&brand={brand}";
+            }
             var client = new HttpClient();
             try
             {
-                HttpResponseMessage response = await client.GetAsync($"http://117.21.200.18:9000/api/getdev.php?type={type}&count=1&t={System.DateTime.Now.Ticks}");
+                HttpResponseMessage response = await client.GetAsync(url);
                 response.EnsureSuccessStatusCode();
                 string responseBody = await response.Content.ReadAsStringAsync();
                 if (response.IsSuccessStatusCode)
@@ -70,6 +75,8 @@ namespace CefClient
                 return null;
             }
         }
+
+
         private async Task<string> GetTask(string name)
         {
             var client = new HttpClient();
@@ -106,16 +113,14 @@ namespace CefClient
                 return;
             }
             //var url = "http://stat1.121o.com?from=cs";
+            var scaleFactor = DpiHelper.GetScaleFactor(this.Handle);
             Task.Factory.StartNew(async () =>
             {
                 var content = await GetTask("6_test");
                 var task = JObject.Parse(content)["task"][0];
-                var dev = JObject.Parse((await GetDev("win")))["data"][0];
-                //var dev = JObject.Parse(Properties.Resources.dev_win);
-                //dev["devicePixelRatio"] = 1.5;
-                //var args = JObject.Parse(Properties.Resources.JS_ARGS);
-                var args = new JObject();
+                var dev = JObject.Parse((await GetDev("android", "huawei")))["data"][0];
 
+                var args = new JObject();
                 args["task"] = task;
                 args["dev"] = dev;
                 args["url"] = task["url"];
@@ -124,8 +129,9 @@ namespace CefClient
                 args["isProxyMode"] = false;
                 args["isHiddenMode"] = false;
                 args["proxy_server"] = null;
-                args["os"] = 7;
-                args["showDevTools"] = false;
+                args["os"] = 1;
+                args["scaleFactor"] = scaleFactor;
+                args["showDevTools"] = true;
                 this.BeginInvoke(new MethodInvoker(() => sessions.Start(null, args, false)));
 
             });

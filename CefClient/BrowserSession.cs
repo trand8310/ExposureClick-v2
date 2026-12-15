@@ -199,9 +199,61 @@ namespace CefClient
 
 
 
-            var viewport = mobile ? new Size(devProfile.CssScreenWidth, devProfile.CssScreenHeight) : new Size(sw, sh);
-            host.SetViewport(viewport, mobile);
+            //var viewport = mobile ? new Size(devProfile.CssScreenWidth, devProfile.CssScreenHeight) : new Size(sw, sh);
+            //host.SetViewport(viewport, mobile);
+            //LogWriteLine($"ClientSize:{browser.ClientSize.ToString()}");
+
+
+
+            var scaleFactor = _args.SelectToken("scaleFactor")?.Value<float>() ?? 1.0f;
+            var screen = System.Windows.Forms.Screen.FromControl(browser);
+            var bounds = screen.Bounds;
+            var workingArea = screen.WorkingArea;
+            // 获取所属窗体
+            var form = browser.FindForm();
+            // 计算窗体标题栏和边框占用的空间
+            int extraWidth = form != null
+                ? form.Width - form.ClientSize.Width
+                : 0;
+            int extraHeight = form != null
+                ? form.Height - form.ClientSize.Height
+                : 0;
+            // 计算最大可用客户区域
+            //int maxWidth = workingArea.Width - extraWidth;
+            //int maxHeight = workingArea.Height - extraHeight;
+
+            var width = os == 1 || os == 2
+            ? devProfile.CssScreenWidth
+            : (sw - (extraWidth / scaleFactor)) / scaleFactor;
+
+            var height = os == 1 || os == 2
+                ? devProfile.CssScreenHeight - (extraHeight / scaleFactor)
+                : (sh - (extraHeight / scaleFactor)) / scaleFactor;
+
+            if (os == 1 || os == 2)
+            {
+                // 设置浏览器尺寸
+                browser.ClientSize = new System.Drawing.Size(
+                    (int)Math.Ceiling(width * scaleFactor),
+                    (int)Math.Ceiling(height * scaleFactor)
+                );
+            }
+            else
+            {
+                // 设置浏览器尺寸
+                browser.ClientSize = new System.Drawing.Size(
+                    (int)Math.Ceiling(width * scaleFactor),
+                    (int)Math.Ceiling(height * scaleFactor)
+                );
+
+            }
+
+
             LogWriteLine($"ClientSize:{browser.ClientSize.ToString()}");
+
+
+
+
 
 
             StartupTiming.HostShownTicks = Stopwatch.GetTimestamp();

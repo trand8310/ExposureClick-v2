@@ -14,8 +14,12 @@ internal sealed class CefWindowBridge(TaskRuntime runtime) : IDisposable
     {
         source = (HwndSource)PresentationSource.FromVisual(window);
         source.AddHook(WindowMessage);
+        source.DpiChanged += OnDpiChanged;
         runtime.Attach(source.Handle, action => window.Dispatcher.BeginInvoke(action), handoff);
     }
+
+    private void OnDpiChanged(object sender, HwndDpiChangedEventArgs e) =>
+        runtime.UpdateScaleFactor(e.NewDpi.DpiScaleX);
 
     private IntPtr WindowMessage(IntPtr hwnd, int msg, IntPtr wParam, IntPtr lParam, ref bool handled)
     {
@@ -27,7 +31,11 @@ internal sealed class CefWindowBridge(TaskRuntime runtime) : IDisposable
 
     public void Dispose()
     {
-        if (source != null && !source.IsDisposed) source.RemoveHook(WindowMessage);
+        if (source != null && !source.IsDisposed)
+        {
+            source.DpiChanged -= OnDpiChanged;
+            source.RemoveHook(WindowMessage);
+        }
         source = null;
     }
 }

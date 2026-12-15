@@ -683,6 +683,7 @@ namespace MainClient.Services
                                     {
                                         if (ProcessExited() || workToken.IsCancellationRequested || (proxyGroup != null && proxyGroup.IsStopped) ||
                                             (proxyDeadlineTimestamp > 0 && Stopwatch.GetTimestamp() >= proxyDeadlineTimestamp)) return (CopyDataSendResult?)null;
+                                        args["scaleFactor"] = Volatile.Read(ref scaleFactor);
                                         // 进入跨进程发送后无法证明对方没有接收，此后不再重发本条任务。
                                         sentAny = true;
                                         Interlocked.Increment(ref TotalUVCount);

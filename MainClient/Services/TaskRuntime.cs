@@ -100,9 +100,14 @@ namespace MainClient.Services
             userAgentsLoaded = LoadUserAgentDataAsync();
         }
 
+        // 主窗口初始化和 DPI 变化时更新，后台工作者只读取缓存。
+        private double scaleFactor = 1.0;
+        internal void UpdateScaleFactor(double value) => Volatile.Write(ref scaleFactor, value);
+
         public void Attach(IntPtr handle, Action<Action> postToOwner, string handoff)
         {
             selfWndHandle = handle;
+            UpdateScaleFactor(DpiHelper.GetScaleFactor(handle));
             post = postToOwner;
             restartHandoffToken = handoff;
             bool diagnosticsEnabled;
@@ -239,6 +244,7 @@ namespace MainClient.Services
             System.Configuration.ConfigurationManager.RefreshSection("appSettings");
             applicationrestart = false;
             applicationstop = false;
+
             Interlocked.Exchange(ref TotalUVCount, 0);
             Interlocked.Exchange(ref totalReadyUv, 0);
             Interlocked.Exchange(ref totalPageViews, 0);
